@@ -1,0 +1,61 @@
+{
+  "shaders": [
+    {
+      "source": "Assets/Vehicles/Peugeot504/ManualWindowGuides20261015/ManualWindowGuidedGlass.shader",
+      "file": "ManualWindowGuidedGlass.shader",
+      "shader": "Sendero/B1/ManualWindowGuidedGlass",
+      "sourceSha256": "3006528ccb06e8e086ec877522941e88a8c0468b99955f7321735b9f775d91fb",
+      "portSha256": "b6c3573bc0784002685637199a6ba9e93ead7682fb65b21dda9e5e70f43f2994",
+      "method": "Original vertex/fragment algorithms retained; renderer includes, transforms and uniform syntax changed."
+    },
+    {
+      "source": "Assets/Vehicles/Peugeot504/CabinDetail20261014/CabinDetailGlass.shader",
+      "file": "CabinDetailGlass.shader",
+      "shader": "Sendero/B1/CabinDetailGlass",
+      "sourceSha256": "71ada23076c98577ddd09f8ff42e15c54bc7a024ce5815dafbcf28691fb86629",
+      "portSha256": "a30e6f9a390b0dfa2380f1b928c585c48f5ec25ef80bda06bf42e42a1d2540a5",
+      "method": "Original vertex/fragment algorithms retained; renderer includes, transforms and uniform syntax changed."
+    },
+    {
+      "source": "Assets/Vehicles/Peugeot504/Materials/GaugeTextDepth.shader",
+      "file": "GaugeTextDepth.shader",
+      "shader": "Sendero/B1/GaugeTextDepth",
+      "sourceSha256": "3c6f07ce50a9fd6e91d823720bd091ebe74b83ab7f9c38f9d08ec05d2489566a",
+      "portSha256": "d3524bc9ea9713073b0b68336e899bada4ad7800a1834fc745643ce2a1629a96",
+      "method": "Original vertex/fragment algorithms retained; renderer includes, transforms and uniform syntax changed."
+    },
+    {
+      "source": "Assets/Vehicles/Peugeot504/GlassDirt20261015/GlassDirt.shader",
+      "file": "GlassDirt.shader",
+      "shader": "Sendero/B1/GlassDirt",
+      "sourceSha256": "7a1108fac24d8056b2fcb61f380e6093d845930bde0054698fa4fa5fcc31e175",
+      "portSha256": "eea84c75e782a20285a40dcbb2de231276275ef9e60b4dade718607e0bf68cd1",
+      "method": "Original vertex/fragment algorithms retained; renderer includes, transforms and uniform syntax changed."
+    },
+    {
+      "source": "Assets/Vehicles/Peugeot504/Materials/AgedTrunk.shader",
+      "file": "AgedTrunk.shader",
+      "shader": "Sendero/B1/AgedTrunk",
+      "sourceSha256": "d7035444ac877fc71fec89c3a21b9c1eb27cfdce8b510e886806e3c30e90674d",
+      "portSha256": "24f49a82502575b81e2756a2cf2e3889af50d11a4404d11e10d7e6b4b3a2bbb3",
+      "method": "Original grime/rust algorithm retained; URP SH/main-light replaced by Built-in Lambert lighting and native shadow passes."
+    },
+    {
+      "source": "Assets/Vehicles/Peugeot504/TrunkBugfix20261013/ContinuousNativeEnamel.shader",
+      "file": "ContinuousNativeEnamel.shader",
+      "shader": "Sendero/B1/ContinuousNativeEnamel",
+      "sourceSha256": "eb0debdbe59a0ca4a5a9d4cc8a253db08d3187bad0ccd37421ff49fcc64046ee",
+      "portSha256": "241480c97635381c76ba184524ad19d07b434efe690935d857a13fd27c9ba620",
+      "method": "Exact triplanar enamel UV1/UV2 and source surface properties; URP PBR replaced with Built-in Standard lighting."
+    },
+    {
+      "source": "Assets/ThirdParty/MirzaBeigGPUFog/Shaders/GPU Fog (URP).shader",
+      "file": "WheelDust.shader",
+      "shader": "Sendero/B1/WheelDust",
+      "sourceSha256": "8dfb5931f4cd61a650a2eb3a058afbf3a95dd71d681b642963850e18bd915a73",
+      "portSha256": "94bdca33f830572e185daa7cf33ed55606f846627deb748c77d186f9fd17cdba",
+      "method": "Original noise functions, seed/time, remaps and radial/depth alpha retained. Built-in custom forward surface lighting approximates original 0.45 lights + 0.85 SH; depth texture required on the game camera. No URP renderer feature, tessellation, shadow caster or volumetric integration."
+    }
+  ],
+  "scope": "Compatibility ports only. Source untouched. Must compile and visually verify in destination."
+}

@@ -1,0 +1,934 @@
+{
+  "materials": [
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/CabinDomeV69/AgedDomeHousing.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/CabinDomeV69/AgedDomeHousing.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ReverseLightsV72/ReverseLens_Right_V72.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ReverseLightsV72/ReverseLens_Right_V72.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Station_Steel_Steel.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Station_Steel_Steel.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Insulation_Black_RubberBlack.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Insulation_Black_RubberBlack.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Plug_NickelContacts_V52_Steel.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Plug_NickelContacts_V52_Steel.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Plug_Insulation_V52_RubberBlack.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Plug_Insulation_V52_RubberBlack.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/WheelToolsV8_20261017/Placement_GreyGhost.mat",
+      "sourceShader": "{fileID: 4800000, guid: 650dd9526735d5b46b79224bc6e94025, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/WheelToolsV8_20261017/Placement_GreyGhost.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Lead_Red_RubberRed.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Lead_Red_RubberRed.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Hinge_Steel_Steel.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Hinge_Steel_Steel.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Contact_Copper_Copper.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Contact_Copper_Copper.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Clamp_Copper_Copper.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Clamp_Copper_Copper.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Charger_Material_016_Plastic.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Charger_Material_016_Plastic.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Charger_Material_008_RedPaint.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Charger_Material_008_RedPaint.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Charger_Material_010_Plastic.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Charger_Material_010_Plastic.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Charger_Material_013_Plastic.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Charger_Material_013_Plastic.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Charger_Material_014_Plastic.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Charger_Material_014_Plastic.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Charger_Material_011_Plastic.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Charger_Material_011_Plastic.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Charger_Material_012_Plastic.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Charger_Material_012_Plastic.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Charger_Material_009_Plastic.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Charger_Material_009_Plastic.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Charger_Material_019_RedPaint.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Charger_Material_019_RedPaint.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Charger_Material_018_RedPaint.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Charger_Material_018_RedPaint.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Charger_Material_017_Plastic.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Charger_Material_017_Plastic.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Charger_Material_003_Plastic.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Charger_Material_003_Plastic.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Charger_Material_004_Plastic.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Charger_Material_004_Plastic.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Charger_Material_002_Plastic.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Charger_Material_002_Plastic.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Charger_Material_001_RedPaint.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Charger_Material_001_RedPaint.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Charger_bash_colour_Plastic.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Charger_bash_colour_Plastic.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Charger_Material_022_Plastic.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Charger_Material_022_Plastic.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Charger_Material_021_RedPaint.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Charger_Material_021_RedPaint.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Charger_Material_020_Plastic.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Charger_Material_020_Plastic.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Charger_Material_015_Plastic.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Charger_Material_015_Plastic.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Charger_Material_007_Plastic.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Charger_Material_007_Plastic.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Charger_Material_006_RedPaint.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Charger_Material_006_RedPaint.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/BatteryChargerV49_20261020/Lead_Black.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/BatteryChargerV49_20261020/Lead_Black.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Insulation_Red_RubberRed.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Insulation_Red_RubberRed.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/BatteryChargerV49_20261020/Lead_Red.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/BatteryChargerV49_20261020/Lead_Red.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ChargerManualV52_20261020/UserPanel.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ChargerManualV52_20261020/UserPanel.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Lead_Black_RubberBlack.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Lead_Black_RubberBlack.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Housing_FadedRed.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Housing_FadedRed.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/LampSocket_Plastic.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/LampSocket_Plastic.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/BatteryChargerV49_20261020/Meter_V.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/BatteryChargerV49_20261020/Meter_V.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ChargerManualV52_20261020/OnGreen.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ChargerManualV52_20261020/OnGreen.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Pole_Outlet_Outlet.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Pole_Outlet_Outlet.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ChargerManualV52_20261020/OffRed.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ChargerManualV52_20261020/OffRed.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Station_Wood_Wood.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Station_Wood_Wood.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ChargerImmersionV53_20261020/Placement_Paint.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ChargerImmersionV53_20261020/Placement_Paint.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/BatteryChargerV49_20261020/Charge_Status.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/BatteryChargerV49_20261020/Charge_Status.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/BatteryChargerV49_20261020/Meter_A.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/BatteryChargerV49_20261020/Meter_A.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/Materials/MAT_Door_Front.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/Materials/MAT_Door_Front.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/Materials/MAT_Body_DoubleSidedTrunkFix.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/Materials/MAT_Body_DoubleSidedTrunkFix.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Environment/DustRefinementV76/WheelDust_V76.mat",
+      "sourceShader": "{fileID: 4800000, guid: 94d210e0d5a1df74b830fef149216ffd, type: 3}",
+      "sourcePath": "Assets/Environment/DustRefinementV76/WheelDust_V76.mat",
+      "sourceShaderPath": "Assets/ThirdParty/MirzaBeigGPUFog/Shaders/GPU Fog (URP).shader"
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/RearLightsV71/RearLens_Right_V71.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/RearLightsV71/RearLens_Right_V71.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/CabinDomeV69/WarmFrostedLens.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/CabinDomeV69/WarmFrostedLens.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/WheelToolsV8_20261017/CrossSpanner/MAT_CrossSpanner_OriginalPBR.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/WheelToolsV8_20261017/CrossSpanner/MAT_CrossSpanner_OriginalPBR.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/EngineBay20261015/Engine_AgedAlloy.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/EngineBay20261015/Engine_AgedAlloy.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/EngineBay20261015/Engine_Rubber.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/EngineBay20261015/Engine_Rubber.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/PassengerCabin20261014/M_CabinNativeFinish_Refined.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/PassengerCabin20261014/M_CabinNativeFinish_Refined.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/CabinTintInset20261015/MAT_PolarizedCrackedWindshield_Polished_CabinDetail_TintInset20261015.mat",
+      "sourceShader": "{fileID: 4800000, guid: ed4d545b291b87e45b1ba7d27780550a, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/CabinTintInset20261015/MAT_PolarizedCrackedWindshield_Polished_CabinDetail_TintInset20261015.mat",
+      "sourceShaderPath": "Assets/Vehicles/Peugeot504/CabinDetail20261014/CabinDetailGlass.shader"
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/Materials/MAT_GaugeText.mat",
+      "sourceShader": "{fileID: 4800000, guid: 6f7d9314aa30c2344ade49f0796dcd7d, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/Materials/MAT_GaugeText.mat",
+      "sourceShaderPath": "Assets/Vehicles/Peugeot504/Materials/GaugeTextDepth.shader"
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/TrunkPolish20261013/Materials/MAT_Trunk_UnderbodyDark.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/TrunkPolish20261013/Materials/MAT_Trunk_UnderbodyDark.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/TrunkPolish20261013/Materials/MAT_Trunk_WornIvory.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/TrunkPolish20261013/Materials/MAT_Trunk_WornIvory.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/WheelServiceV7_20261017/HubCap_WornRolledSteelLip.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/WheelServiceV7_20261017/HubCap_WornRolledSteelLip.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/WheelServiceV7_20261017/HubCap_AgedGraphiteEnamel.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/WheelServiceV7_20261017/HubCap_AgedGraphiteEnamel.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/Materials/MAT_504_ControlRubber.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/Materials/MAT_504_ControlRubber.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/Materials/MAT_504_DialIvory.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/Materials/MAT_504_DialIvory.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/WheelServiceV6_20261017/Fastener_WornSteel.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/WheelServiceV6_20261017/Fastener_WornSteel.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/WheelTools20261016/WheelTools_Steel.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/WheelTools20261016/WheelTools_Steel.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/Materials/MAT_504_StereoFascia.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/Materials/MAT_504_StereoFascia.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/Materials/MAT_504_InstrumentGlass.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/Materials/MAT_504_InstrumentGlass.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/WheelServiceV3_20261017/InnerRubber.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/WheelServiceV3_20261017/InnerRubber.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/Materials/MAT_504_NeedleRed.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/Materials/MAT_504_NeedleRed.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/EngineBay20261015/Engine_Reservoir.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/EngineBay20261015/Engine_Reservoir.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/EngineBay20261015/Engine_CastIron.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/EngineBay20261015/Engine_CastIron.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/EngineBayReference20261016/EngineBay_InnerPaint.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/EngineBayReference20261016/EngineBay_InnerPaint.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/WheelServiceV6_20261017/Receiver_DarkMachinedSteel.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/WheelServiceV6_20261017/Receiver_DarkMachinedSteel.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/WheelServiceV6_20261017/WheelCenter_AgedPressedSteel.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/WheelServiceV6_20261017/WheelCenter_AgedPressedSteel.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/WheelTools20261016/WheelTools_RimSteel.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/WheelTools20261016/WheelTools_RimSteel.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/WheelUX20261016/WheelService_Guide.mat",
+      "sourceShader": "{fileID: 4800000, guid: 650dd9526735d5b46b79224bc6e94025, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/WheelUX20261016/WheelService_Guide.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/Materials/MAT_504_WheelRubber.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/Materials/MAT_504_WheelRubber.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/WheelTools20261016/WheelTools_Black.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/WheelTools20261016/WheelTools_Black.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/TrunkClosure20261014/Lid/MAT_Lid_GraphiteInwardOnly.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/TrunkClosure20261014/Lid/MAT_Lid_GraphiteInwardOnly.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/Materials/MAT_TrunkLid_DoubleSided.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/Materials/MAT_TrunkLid_DoubleSided.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/Materials/MAT_504_StereoCyan.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/Materials/MAT_504_StereoCyan.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ManualWindowGuides20261015/M_Door_Front_Right_GuidedGlass.mat",
+      "sourceShader": "{fileID: 4800000, guid: 472567e0d2c40e84c92f5022973f7e4f, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ManualWindowGuides20261015/M_Door_Front_Right_GuidedGlass.mat",
+      "sourceShaderPath": "Assets/Vehicles/Peugeot504/ManualWindowGuides20261015/ManualWindowGuidedGlass.shader"
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/Materials/MAT_Seat_Front.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/Materials/MAT_Seat_Front.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/Materials/MAT_504_ControlEngraving.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/Materials/MAT_504_ControlEngraving.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/Materials/MAT_Trunk_AgedUnified_InsideOnly.mat",
+      "sourceShader": "{fileID: 4800000, guid: 5c218c1c47769bb48bcdc6677b21b062, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/Materials/MAT_Trunk_AgedUnified_InsideOnly.mat",
+      "sourceShaderPath": "Assets/Vehicles/Peugeot504/Materials/AgedTrunk.shader"
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/RearQuarterInnerV12_20261017/M_RearRightQuarter_InwardSkin.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/RearQuarterInnerV12_20261017/M_RearRightQuarter_InwardSkin.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/Materials/MAT_504_StereoTrim.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/Materials/MAT_504_StereoTrim.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ChargerAccessV54_20261020/Terminal_Negative_Charcoal.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ChargerAccessV54_20261020/Terminal_Negative_Charcoal.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ChargerAccessV54_20261020/Terminal_Positive_Red.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ChargerAccessV54_20261020/Terminal_Positive_Red.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/Materials/MAT_HeadlampLens_Left.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/Materials/MAT_HeadlampLens_Left.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/EngineBay20261015/Battery_Positive.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/EngineBay20261015/Battery_Positive.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/Materials/MAT_Tire.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/Materials/MAT_Tire.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/Materials/MAT_504_StereoRubber.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/Materials/MAT_504_StereoRubber.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/Materials/MAT_504_KeySteel.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/Materials/MAT_504_KeySteel.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/Materials/MAT_Seat_Rear.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/Materials/MAT_Seat_Rear.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/EngineBay20261015/Engine_Steel.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/EngineBay20261015/Engine_Steel.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/GlassDirt20261015/M_GlassDirt_CustomGlass_Front_Left.mat",
+      "sourceShader": "{fileID: 4800000, guid: 1d314f1bd5527ed40a820a3e5002925e, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/GlassDirt20261015/M_GlassDirt_CustomGlass_Front_Left.mat",
+      "sourceShaderPath": "Assets/Vehicles/Peugeot504/GlassDirt20261015/GlassDirt.shader"
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/Materials/MAT_Interior_Controls.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/Materials/MAT_Interior_Controls.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/VAZ2105_Comparison20261016/MAT_plastic1.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/VAZ2105_Comparison20261016/MAT_plastic1.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/GlassDirt20261015/M_GlassDirt_CustomGlass_Rear_Right.mat",
+      "sourceShader": "{fileID: 4800000, guid: 1d314f1bd5527ed40a820a3e5002925e, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/GlassDirt20261015/M_GlassDirt_CustomGlass_Rear_Right.mat",
+      "sourceShaderPath": "Assets/Vehicles/Peugeot504/GlassDirt20261015/GlassDirt.shader"
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/Materials/MAT_HeadlampLens_Right.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/Materials/MAT_HeadlampLens_Right.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/BatteryLabelsV48_20261020/Front_MORVA.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/BatteryLabelsV48_20261020/Front_MORVA.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/BatteryLabelsV48_20261020/Top_MORVA.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/BatteryLabelsV48_20261020/Top_MORVA.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/DonorEngine20261016/MAT_VAZ_engine2.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/DonorEngine20261016/MAT_VAZ_engine2.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/Materials/MAT_504_BezelSteel.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/Materials/MAT_504_BezelSteel.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/Materials/MAT_504_IgnitionRubber.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/Materials/MAT_504_IgnitionRubber.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/Cockpit20261014/M_Handbrake_AgedRubber.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/Cockpit20261014/M_Handbrake_AgedRubber.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/TrunkClosure20261014/Lid/MAT_Lid_GraphiteWorn.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/TrunkClosure20261014/Lid/MAT_Lid_GraphiteWorn.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/VAZ2105_Comparison20261016/MAT_salon6.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/VAZ2105_Comparison20261016/MAT_salon6.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ManualWindowGuides20261015/M_Door_Rear_Left_GuidedGlass.mat",
+      "sourceShader": "{fileID: 4800000, guid: 472567e0d2c40e84c92f5022973f7e4f, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ManualWindowGuides20261015/M_Door_Rear_Left_GuidedGlass.mat",
+      "sourceShaderPath": "Assets/Vehicles/Peugeot504/ManualWindowGuides20261015/ManualWindowGuidedGlass.shader"
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/Materials/MAT_504_DialBlack.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/Materials/MAT_504_DialBlack.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/WheelService20261016/ServiceJack_Steel.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/WheelService20261016/ServiceJack_Steel.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ChargerAccessV54_20261020/Terminal_Symbol_Ivory.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ChargerAccessV54_20261020/Terminal_Symbol_Ivory.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/EngineBay20261015/Engine_YellowMark.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/EngineBay20261015/Engine_YellowMark.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/EngineBay20261015/Battery_Case.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/EngineBay20261015/Battery_Case.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/EngineRouting20261016/Routing_RadiatorMetal.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/EngineRouting20261016/Routing_RadiatorMetal.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/Materials/MAT_504_IvoryLens.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/Materials/MAT_504_IvoryLens.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/EngineRouting20261016/Routing_Fins.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/EngineRouting20261016/Routing_Fins.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/Cockpit20261014/M_Handbrake_ReleaseSteel.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/Cockpit20261014/M_Handbrake_ReleaseSteel.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/Cockpit20261014/M_Handbrake_DarkSteel.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/Cockpit20261014/M_Handbrake_DarkSteel.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/HeadlampGlass20261016/Headlamp_OriginalGlass_WarmEmission.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/HeadlampGlass20261016/Headlamp_OriginalGlass_WarmEmission.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/Materials/MAT_Trunk_AgedUnified.mat",
+      "sourceShader": "{fileID: 4800000, guid: 5c218c1c47769bb48bcdc6677b21b062, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/Materials/MAT_Trunk_AgedUnified.mat",
+      "sourceShaderPath": "Assets/Vehicles/Peugeot504/Materials/AgedTrunk.shader"
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/Materials/MAT_504_IgnitionTrim.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/Materials/MAT_504_IgnitionTrim.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/Materials/MAT_504_ClusterFascia.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/Materials/MAT_504_ClusterFascia.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/Materials/MAT_504_StereoScreen.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/Materials/MAT_504_StereoScreen.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/EngineBayFix20261016/EngineBay_AgedCharcoalLiner.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/EngineBayFix20261016/EngineBay_AgedCharcoalLiner.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/MomoV24_20261018/Momo_YellowStripe.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/MomoV24_20261018/Momo_YellowStripe.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/MomoV24_20261018/Momo_BlackFabric.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/MomoV24_20261018/Momo_BlackFabric.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/MomoV24_20261018/Momo_Bolts.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/MomoV24_20261018/Momo_Bolts.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/MomoV24_20261018/Momo_Logo.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/MomoV24_20261018/Momo_Logo.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/MomoV24_20261018/Momo_BlackMetal.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/MomoV24_20261018/Momo_BlackMetal.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/Materials/MAT_Door_Rear.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/Materials/MAT_Door_Rear.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/DonorEngine20261016/MAT_VAZ_tubes.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/DonorEngine20261016/MAT_VAZ_tubes.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/DonorEngine20261016/MAT_VAZ_wires.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/DonorEngine20261016/MAT_VAZ_wires.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/DonorEngine20261016/MAT_VAZ_engine3.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/DonorEngine20261016/MAT_VAZ_engine3.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/DonorEngine20261016/MAT_VAZ_engine1.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/DonorEngine20261016/MAT_VAZ_engine1.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/GlassDirt20261015/M_GlassDirt_CustomGlass_RearWindshield.mat",
+      "sourceShader": "{fileID: 4800000, guid: 1d314f1bd5527ed40a820a3e5002925e, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/GlassDirt20261015/M_GlassDirt_CustomGlass_RearWindshield.mat",
+      "sourceShaderPath": "Assets/Vehicles/Peugeot504/GlassDirt20261015/GlassDirt.shader"
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/TrunkRebuild20261012/Materials/MAT_Trunk_SealRubber.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/TrunkRebuild20261012/Materials/MAT_Trunk_SealRubber.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/Materials/MAT_Exterior_Details.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/Materials/MAT_Exterior_Details.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/GlassDirt20261015/M_GlassDirt_CustomGlass_Rear_Left.mat",
+      "sourceShader": "{fileID: 4800000, guid: 1d314f1bd5527ed40a820a3e5002925e, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/GlassDirt20261015/M_GlassDirt_CustomGlass_Rear_Left.mat",
+      "sourceShaderPath": "Assets/Vehicles/Peugeot504/GlassDirt20261015/GlassDirt.shader"
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/Materials/MAT_504_AmberLens.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/Materials/MAT_504_AmberLens.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ManualWindowGuides20261015/M_Door_Front_Left_GuidedGlass.mat",
+      "sourceShader": "{fileID: 4800000, guid: 472567e0d2c40e84c92f5022973f7e4f, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ManualWindowGuides20261015/M_Door_Front_Left_GuidedGlass.mat",
+      "sourceShaderPath": "Assets/Vehicles/Peugeot504/ManualWindowGuides20261015/ManualWindowGuidedGlass.shader"
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/Materials/MAT_PlateImageOverlay_V15.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/Materials/MAT_PlateImageOverlay_V15.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ManualWindowGuides20261015/M_Door_Rear_Right_GuidedGlass.mat",
+      "sourceShader": "{fileID: 4800000, guid: 472567e0d2c40e84c92f5022973f7e4f, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ManualWindowGuides20261015/M_Door_Rear_Right_GuidedGlass.mat",
+      "sourceShaderPath": "Assets/Vehicles/Peugeot504/ManualWindowGuides20261015/ManualWindowGuidedGlass.shader"
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/GlassDirt20261015/M_GlassDirt_CustomGlass_Front_Right.mat",
+      "sourceShader": "{fileID: 4800000, guid: 1d314f1bd5527ed40a820a3e5002925e, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/GlassDirt20261015/M_GlassDirt_CustomGlass_Front_Right.mat",
+      "sourceShaderPath": "Assets/Vehicles/Peugeot504/GlassDirt20261015/GlassDirt.shader"
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/TrunkBugfix20261013/VerifiedMeshes/MAT_Trunk_InnerHingesBothFaces.mat",
+      "sourceShader": "{fileID: 4800000, guid: 3929294a93681a342adbfec34131ebef, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/TrunkBugfix20261013/VerifiedMeshes/MAT_Trunk_InnerHingesBothFaces.mat",
+      "sourceShaderPath": "Assets/Vehicles/Peugeot504/TrunkBugfix20261013/ContinuousNativeEnamel.shader"
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/TrunkBugfix20261013/VerifiedMeshes/MAT_Trunk_NativeInwardOnly.mat",
+      "sourceShader": "{fileID: 4800000, guid: 3929294a93681a342adbfec34131ebef, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/TrunkBugfix20261013/VerifiedMeshes/MAT_Trunk_NativeInwardOnly.mat",
+      "sourceShaderPath": "Assets/Vehicles/Peugeot504/TrunkBugfix20261013/ContinuousNativeEnamel.shader"
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/TrunkBugfix20261013/FinalSurfaces/MAT_RightQuarter_ContinuousOldPaint.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/TrunkBugfix20261013/FinalSurfaces/MAT_RightQuarter_ContinuousOldPaint.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/Materials/MAT_Handbrake_V17.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/Materials/MAT_Handbrake_V17.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/Materials/MAT_504_StereoLabels.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/Materials/MAT_504_StereoLabels.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/CabinDomeV69/DullScrews.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/CabinDomeV69/DullScrews.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/RearLightsV71/RearLens_Left_V71.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/RearLightsV71/RearLens_Left_V71.mat",
+      "sourceShaderPath": ""
+    },
+    {
+      "destination": "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ReverseLightsV72/ReverseLens_Left_V72.mat",
+      "sourceShader": "{fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}",
+      "sourcePath": "Assets/Vehicles/Peugeot504/ReverseLightsV72/ReverseLens_Left_V72.mat",
+      "sourceShaderPath": ""
+    }
+  ]
+}

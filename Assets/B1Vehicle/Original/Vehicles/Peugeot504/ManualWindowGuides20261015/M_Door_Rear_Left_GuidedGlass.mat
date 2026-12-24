@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: M_Door_Rear_Left_GuidedGlass
+  m_Shader: {fileID: 4800000, guid: 27c00144573757d4a875b56b34d57f08, type: 3}
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs: []
+    m_Ints: []
+    m_Floats:
+    - _CrackEnabled: 0
+    - _DirtEnabled: 1
+    - _DirtSeed: 71
+    - _DirtStrength: 0.85
+    - _ExteriorFacingSign: 1
+    - _ExteriorOpacity: 0.97
+    - _InteriorCrackContrast: 1.7
+    - _InteriorOpacity: 0.72
+    - _WindowAperturePlaneCount: 0
+    - _WindowClipEnabled: 0
+    m_Colors:
+    - _CrackBounds: {r: -0.006, g: -0.000247, b: 0.012, a: 0.00443}
+    - _DirtAxisU: {r: -0, g: -1, b: -0, a: 0}
+    - _DirtAxisV: {r: 0, g: 0, b: 1, a: 0}
+    - _DirtBounds: {r: -0.009694084, g: 0.0005885142, b: 0.008822504, a: 0.004044689}
+    - _Tint: {r: 0.004, g: 0.006, b: 0.008, a: 1}
+    - _WindowClipPlaneWS: {r: 0, g: 1, b: 0, a: 0}
+  m_BuildTextureStacks: []
