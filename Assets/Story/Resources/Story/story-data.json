@@ -1,0 +1,1180 @@
+{
+  "coop": [
+    {
+      "number": 1,
+      "id": "road_radio",
+      "title": "La ruta y la noticia de la radio",
+      "sourceStartPage": 3,
+      "objective": "Seguir viajando por la ruta",
+      "completion": "Anuncio finalizado Y auto alcanza punto de pinchadura",
+      "notes": "Radio musical→interrupción→misma música reanudada, no reiniciada.",
+      "dialogue": [
+        {
+          "speaker": "RADIO / LOCUTOR",
+          "rawText": "Interrumpimos un momento la programación. Se solicita precaución a quienes circulen por esta zona: continúa la búsqueda de tres jóvenes desaparecidas. Si alguien tiene información o las reconoce, por favor comuníquese con las autoridades. Muchas gracias.",
+          "cues": [],
+          "text": "Interrumpimos un momento la programación. Se solicita precaución a quienes circulen por esta zona: continúa la búsqueda de tres jóvenes desaparecidas. Si alguien tiene información o las reconoce, por favor comuníquese con las autoridades. Muchas gracias."
+        },
+        {
+          "speaker": "AMIGO",
+          "rawText": "Che, ¿escucharon eso? Tres chicas desaparecidas justo por acá...",
+          "cues": [],
+          "text": "Che, ¿escucharon eso? Tres chicas desaparecidas justo por acá..."
+        },
+        {
+          "speaker": "CONDUCTOR",
+          "rawText": "Sí, lo escuché. Qué raro. Bueno, sigamos, que falta viaje.",
+          "cues": [],
+          "text": "Sí, lo escuché. Qué raro. Bueno, sigamos, que falta viaje."
+        }
+      ],
+      "fullSceneText": "La ruta y la noticia de la radioINTERIOR DEL AUTO · RUTA · NOCHE EN CAMINO\nLos amigos viajan desde Escobar hacia sus vacaciones. El jugador que conduce sigue la ruta; los otros están\nsentados en el mismo vehículo. Hay música sonando en la radio.\nEn cierto punto del trayecto, la misma emisora interrumpe la canción con un aviso. Habla de tres chicas\ndesaparecidas en la zona por la que justamente están circulando. Pide precaución y que se comunique\ncualquier información si alguien las ve.\nEl aviso acaba y continúa exactamente la música que sonaba antes, como si fuera una interrupción\ninformativa normal. No se explica todavía qué pasó con las chicas.\nDIÁLOGO SUGERIDO · TONO ARGENTINO\nRADIO / LOCUTOR Interrumpimos un momento la programación. Se solicita precaución a quienes\ncirculen por esta zona: continúa la búsqueda de tres jóvenes desaparecidas. Si alguien tiene información o\nlas reconoce, por favor comuníquese con las autoridades. Muchas gracias.\nAMIGO Che, ¿escucharon eso? Tres chicas desaparecidas justo por acá...\nCONDUCTOR Sí, lo escuché. Qué raro. Bueno, sigamos, que falta viaje.\nImagen y sonido: Radio musical → breve corte de noticias con tono serio → regreso a la misma canción. Paisaje\nsolitario, luces del auto y oscuridad creciente.\nMISIÓN / OBJETIVO EN PANTALLA\nSeguir viajando por la ruta.\nCONDICIÓN PARA AVANZAR\nFinalizó el anuncio y el auto alcanzó el punto previsto para la pinchadura."
+    },
+    {
+      "number": 2,
+      "id": "flat_tire",
+      "title": "La rueda se pincha",
+      "sourceStartPage": 4,
+      "objective": "Revisar rueda pinchada y comprobar falta de herramientas",
+      "completion": "Se activa búsqueda de ayuda",
+      "notes": "Auxilio sí; gato/herramientas no; se intenta grúa sin respuesta.",
+      "dialogue": [
+        {
+          "speaker": "CONDUCTOR",
+          "rawText": "Uh, no... se pinchó una goma.",
+          "cues": [],
+          "text": "Uh, no... se pinchó una goma."
+        },
+        {
+          "speaker": "AMIGO",
+          "rawText": "¿Y la de auxilio? ¿No tenemos?",
+          "cues": [],
+          "text": "¿Y la de auxilio? ¿No tenemos?"
+        },
+        {
+          "speaker": "CONDUCTOR",
+          "rawText": "Sí, la tenemos, pero no hay gato ni herramientas para cambiarla.",
+          "cues": [],
+          "text": "Sí, la tenemos, pero no hay gato ni herramientas para cambiarla."
+        },
+        {
+          "speaker": "AMIGO",
+          "rawText": "No me digas... ¿Y ahora qué hacemos?",
+          "cues": [],
+          "text": "No me digas... ¿Y ahora qué hacemos?"
+        },
+        {
+          "speaker": "OTRO AMIGO",
+          "rawText": "Probá llamar una grúa.",
+          "cues": [],
+          "text": "Probá llamar una grúa."
+        },
+        {
+          "speaker": "CONDUCTOR",
+          "rawText": "No me atienden. A esta hora, en el medio de la nada, estamos complicados.",
+          "cues": [],
+          "text": "No me atienden. A esta hora, en el medio de la nada, estamos complicados."
+        }
+      ],
+      "fullSceneText": "La rueda se pinchaBANQUINA · RUTA AISLADA\nMientras siguen viajando, una goma del auto se pincha. Los amigos deben frenar en un sitio aislado, sin\nasistencia cercana.\nDescubren que sí tienen rueda de auxilio, pero no tienen gato ni las herramientas necesarias para\ncambiarla. Por eso no pueden continuar como si nada. Tampoco logran conseguir una grúa a esa hora.\nDIÁLOGO SUGERIDO · TONO ARGENTINO\nCONDUCTOR Uh, no... se pinchó una goma.\nAMIGO ¿Y la de auxilio? ¿No tenemos?\nCONDUCTOR Sí, la tenemos, pero no hay gato ni herramientas para cambiarla.\nAMIGO No me digas... ¿Y ahora qué hacemos?\nOTRO AMIGO Probá llamar una grúa.\nCONDUCTOR No me atienden. A esta hora, en el medio de la nada, estamos complicados.\nImagen y sonido: Ruido seco de la pinchadura; el auto pierde velocidad y se detiene. Nada sobrenatural en este\nmomento.\nMISIÓN / OBJETIVO EN PANTALLA\nRevisar la rueda pinchada y comprobar que no hay herramientas.\nCONDICIÓN PARA AVANZAR\nSe activó la búsqueda de ayuda."
+    },
+    {
+      "number": 3,
+      "id": "detour_sign",
+      "title": "El cartel de la casa",
+      "sourceStartPage": 4,
+      "objective": "Tomar desvío hacia casa",
+      "completion": "Vehículo llega a tranquera",
+      "notes": "Conducción lenta con rueda dañada permitida sólo como trayecto corto.",
+      "dialogue": [
+        {
+          "speaker": "AMIGO",
+          "rawText": "Che, mirá ese cartel. Acá hay una casa.",
+          "cues": [],
+          "text": "Che, mirá ese cartel. Acá hay una casa."
+        },
+        {
+          "speaker": "OTRO AMIGO",
+          "rawText": "¿Y si vamos a preguntar si tienen un gato o una llave para cambiar la rueda?",
+          "cues": [],
+          "text": "¿Y si vamos a preguntar si tienen un gato o una llave para cambiar la rueda?"
+        },
+        {
+          "speaker": "CONDUCTOR",
+          "rawText": "Sí, puede ser. Vamos despacito por este camino a ver si hay alguien.",
+          "cues": [],
+          "text": "Sí, puede ser. Vamos despacito por este camino a ver si hay alguien."
+        },
+        {
+          "speaker": "AMIGO",
+          "rawText": "Dale, peor que quedarnos acá no va a ser.",
+          "cues": [],
+          "text": "Dale, peor que quedarnos acá no va a ser."
+        }
+      ],
+      "fullSceneText": "El cartel de la casaJUNTO A LA RUTA · ENTRADA AL DESVÍO DE TIERRA\nJusto cerca del lugar donde quedaron varados, los amigos ven la entrada a un camino de tierra. Un cartel\nanuncia una casa, por ejemplo: “Casa de Mirta” (nombre provisorio).\nComo hay una vivienda al final del desvío, deciden acercarse para preguntar si allí tienen un gato o\nherramientas. Suben o permanecen en el auto y avanzan despacio hasta la casa, aun con la rueda dañada. Es\nuna solución de jugabilidad para que el trayecto siga siendo corto.\nDIÁLOGO SUGERIDO · TONO ARGENTINO\nAMIGO Che, mirá ese cartel. Acá hay una casa.\nOTRO AMIGO ¿Y si vamos a preguntar si tienen un gato o una llave para cambiar la rueda?\nCONDUCTOR Sí, puede ser. Vamos despacito por este camino a ver si hay alguien.\nAMIGO Dale, peor que quedarnos acá no va a ser.\nImagen y sonido: Se ve un camino de tierra que desemboca en una cabaña o casa aislada; atardecer convertido en\nnoche.\nMISIÓN / OBJETIVO EN PANTALLA\nTomar el desvío de tierra hacia la casa.\nCONDICIÓN PARA AVANZAR\nEl vehículo llegó a la tranquera.\nNota de diseño: La posibilidad de mover el auto pinchado solo sirve para este trayecto corto. Se puede justificar luego en el\ndiseño sin inventar más historia."
+    },
+    {
+      "number": 4,
+      "id": "gate_claps",
+      "title": "La tranquera y los aplausos",
+      "sourceStartPage": 5,
+      "objective": "Asignado baja, aplaude, espera, aplaude de nuevo, abre; conductor cruza",
+      "completion": "Dos aplausos ordenados Y tranquera abierta Y vehículo cruzó",
+      "notes": "Elección automática de1jugador; sólo él puede salir; resto bloqueado. Nadie aparece. Puede reingresar.",
+      "dialogue": [
+        {
+          "speaker": "CONDUCTOR",
+          "rawText": "Che, bajate vos, que dormiste todo el viaje.",
+          "cues": [],
+          "text": "Che, bajate vos, que dormiste todo el viaje."
+        },
+        {
+          "speaker": "AMIGO DE LA TRANQUERA",
+          "rawText": "Bueno, ya voy...",
+          "cues": [],
+          "text": "Bueno, ya voy..."
+        },
+        {
+          "speaker": "AMIGO DESDE EL AUTO",
+          "rawText": "Aplaudí, capaz que hay alguien.",
+          "cues": [],
+          "text": "Aplaudí, capaz que hay alguien."
+        },
+        {
+          "speaker": "AMIGO DE LA TRANQUERA",
+          "rawText": "¡Buenas!",
+          "cues": [],
+          "text": "¡Buenas!"
+        },
+        {
+          "speaker": "OTRO AMIGO",
+          "rawText": "Aplaudí otra vez, boludo, capaz que no te escucharon.",
+          "cues": [],
+          "text": "Aplaudí otra vez, boludo, capaz que no te escucharon."
+        },
+        {
+          "speaker": "AMIGO DE LA TRANQUERA",
+          "rawText": "¡Buenasss!... Nada, no sale nadie.",
+          "cues": [],
+          "text": "¡Buenasss!... Nada, no sale nadie."
+        },
+        {
+          "speaker": "AMIGO DE LA TRANQUERA",
+          "rawText": "¿Y si abro la tranquera y pasamos hasta la puerta?",
+          "cues": [],
+          "text": "¿Y si abro la tranquera y pasamos hasta la puerta?"
+        },
+        {
+          "speaker": "CONDUCTOR",
+          "rawText": "Bueno, dale. Abrí, así pasamos con el auto.",
+          "cues": [],
+          "text": "Bueno, dale. Abrí, así pasamos con el auto."
+        }
+      ],
+      "fullSceneText": "La tranquera y los aplausosENTRADA DEL TERRENO · APROX. 21:00\nLa tranquera está cerrada. El juego elige automáticamente a uno de los jugadores para bajarse y pedir\npermiso. Los compañeros lo cargan diciendo que durmió durante todo el viaje.\nEn esta parte, solo el jugador asignado puede bajarse. Las demás puertas del auto están bloqueadas para\nevitar que cada uno se vaya por su lado.\nEl jugador se acerca a la tranquera y realiza una animación de aplauso una sola vez. Esperan unos segundos:\nnadie aparece. Los amigos le piden que aplauda de nuevo. Hace un segundo aplauso, algo más fuerte, y otra\nvez no responde nadie.\nAl no recibir respuesta, pregunta si puede abrir la tranquera y dejar pasar el auto. Los demás aceptan. La\nabre, deja el paso libre y el conductor cruza. Para ordenar la secuencia, el jugador que abrió puede volver al\nauto una vez abierta.\nDIÁLOGO SUGERIDO · TONO ARGENTINO\nCONDUCTOR Che, bajate vos, que dormiste todo el viaje.\nAMIGO DE LA TRANQUERA Bueno, ya voy...\nAMIGO DESDE EL AUTO Aplaudí, capaz que hay alguien.\nAMIGO DE LA TRANQUERA ¡Buenas!\nOTRO AMIGO Aplaudí otra vez, boludo, capaz que no te escucharon.\nAMIGO DE LA TRANQUERA ¡Buenasss!... Nada, no sale nadie.\nAMIGO DE LA TRANQUERA ¿Y si abro la tranquera y pasamos hasta la puerta?\nCONDUCTOR Bueno, dale. Abrí, así pasamos con el auto.\nImagen y sonido: Se oyen los aplausos aislados y el silencio del terreno. No aparece nadie.\nMISIÓN / OBJETIVO EN PANTALLA\nJugador asignado: bajarse, aplaudir una vez, esperar, aplaudir por segunda vez y abrir la tranquera.\nConductor: cruzar cuando la entrada esté libre.\nCONDICIÓN PARA AVANZAR\nSe ejecutaron los dos aplausos en orden, se abrió la tranquera y el vehículo cruzó.\nNota de diseño: La selección del jugador es automática; el comentario de que “durmió todo el viaje” es parte del guion, no\nnecesita medir realmente quién estuvo dormido."
+    },
+    {
+      "number": 5,
+      "id": "parking",
+      "title": "Estacionar junto a la casa",
+      "sourceStartPage": 6,
+      "objective": "Estacionar en marcador junto a casa",
+      "completion": "Auto detenido dentro de zona",
+      "notes": "Mantener pasajeros sin poder bajar hasta estacionar. Motor se apaga.",
+      "dialogue": [
+        {
+          "speaker": "AMIGO",
+          "rawText": "Bueno, dejalo ahí, al lado de la casa.",
+          "cues": [],
+          "text": "Bueno, dejalo ahí, al lado de la casa."
+        },
+        {
+          "speaker": "CONDUCTOR",
+          "rawText": "Ahí va. Listo, estacionado.",
+          "cues": [],
+          "text": "Ahí va. Listo, estacionado."
+        },
+        {
+          "speaker": "OTRO AMIGO",
+          "rawText": "Dale, vamos a tocar a ver si nos ayudan.",
+          "cues": [],
+          "text": "Dale, vamos a tocar a ver si nos ayudan."
+        }
+      ],
+      "fullSceneText": "Estacionar junto a la casaPATIO DE LA CASA · NOCHE\nAl entrar al terreno aparece un marcador visible de estacionamiento al lado de la casa. El conductor tiene\nque llevar el vehículo hasta allí y dejarlo correctamente ubicado.\nAntes de estacionar, los compañeros no pueden bajarse libremente. La misión se mantiene activa hasta que\nel auto está dentro del espacio señalado. Una vez estacionado, se habilita la siguiente fase.\nDIÁLOGO SUGERIDO · TONO ARGENTINO\nAMIGO Bueno, dejalo ahí, al lado de la casa.\nCONDUCTOR Ahí va. Listo, estacionado.\nOTRO AMIGO Dale, vamos a tocar a ver si nos ayudan.\nImagen y sonido: Marcador discreto en el piso o interfaz; sonido del motor apagándose.\nMISIÓN / OBJETIVO EN PANTALLA\nEstacionar el auto en el punto marcado.\nCONDICIÓN PARA AVANZAR\nEl vehículo está detenido dentro de la zona de estacionamiento."
+    },
+    {
+      "number": 6,
+      "id": "front_door_scare",
+      "title": "Los golpes en la puerta y primer gran susto",
+      "sourceStartPage": 7,
+      "objective": "Todos bajan, se reúnen,2toques, probar apertura",
+      "completion": "Todos conectados presentes Y secuencia completa Y todos ven aparición",
+      "notes": "Confinar movimiento/mirada al frente. Abre, «¿Pasamos?», ~1s, anciana DETRÁS, impacto y giro sincronizado; control devuelto después.",
+      "dialogue": [
+        {
+          "speaker": "AMIGO DE LA TRANQUERA",
+          "rawText": "Bueno, voy a tocar.",
+          "cues": [],
+          "text": "Bueno, voy a tocar."
+        },
+        {
+          "speaker": "AMIGO",
+          "rawText": "... No se escucha nada. A ver, tocá de nuevo.",
+          "cues": [],
+          "text": "... No se escucha nada. A ver, tocá de nuevo."
+        },
+        {
+          "speaker": "AMIGO DE LA TRANQUERA",
+          "rawText": "¡Hola! ¿Hay alguien?",
+          "cues": [],
+          "text": "¡Hola! ¿Hay alguien?"
+        },
+        {
+          "speaker": "OTRO AMIGO",
+          "rawText": "Probá abrir. Capaz que está abandonada.",
+          "cues": [],
+          "text": "Probá abrir. Capaz que está abandonada."
+        },
+        {
+          "speaker": "AMIGO DE LA TRANQUERA",
+          "rawText": "Pará... está abierta.",
+          "cues": [],
+          "text": "Pará... está abierta."
+        },
+        {
+          "speaker": "AMIGO",
+          "rawText": "¿Pasamos?",
+          "cues": [],
+          "text": "¿Pasamos?"
+        },
+        {
+          "speaker": "SEÑORA",
+          "rawText": "[SCREAMER] ¡¿QUÉ ESTÁN HACIENDO?! ¡¿CÓMO VAN A ABRIR LA PUERTA ASÍ?!",
+          "cues": [
+            "SCREAMER"
+          ],
+          "text": "¡¿QUÉ ESTÁN HACIENDO?! ¡¿CÓMO VAN A ABRIR LA PUERTA ASÍ?!"
+        }
+      ],
+      "fullSceneText": "Los golpes en la puerta y el primer gran sustoPUERTA PRINCIPAL · TODOS JUNTOS\nTodos los jugadores bajan y deben reunirse delante de la puerta principal. El mismo jugador que abrió la\ntranquera puede quedar encargado de tocar.\nEl grupo toca una vez. No hay respuesta. Esperan y uno de los compañeros le pide al que toca que pruebe\nde nuevo. Tocan otra vez y sigue sin contestar nadie. Entonces otro sugiere probar el picaporte porque tal\nvez la casa está abandonada.\nEl jugador prueba abrir la puerta y la puerta efectivamente se abre. Alguien pregunta “¿Pasamos?”. Después\nde aproximadamente un segundo, la anciana aparece detrás de todos con un golpe sonoro fuerte: es el\nprimer screamer importante.\nDurante esta secuencia, el grupo permanece concentrado frente a la puerta: se limita el movimiento y la\ncámara para que no miren atrás antes del susto. Al dispararse el screamer, la cámara de todos gira hacia\natrás y revela a la mujer.\nDIÁLOGO SUGERIDO · TONO ARGENTINO\nAMIGO DE LA TRANQUERA Bueno, voy a tocar.\nAMIGO ... No se escucha nada. A ver, tocá de nuevo.\nAMIGO DE LA TRANQUERA ¡Hola! ¿Hay alguien?\nOTRO AMIGO Probá abrir. Capaz que está abandonada.\nAMIGO DE LA TRANQUERA Pará... está abierta.\nAMIGO ¿Pasamos?\nSEÑORA [SCREAMER] ¡¿QUÉ ESTÁN HACIENDO?! ¡¿CÓMO VAN A ABRIR LA PUERTA ASÍ?!\nImagen y sonido: Pequeño silencio tras “¿Pasamos?”; impacto de audio y giro sincronizado de las cámaras.\nMISIÓN / OBJETIVO EN PANTALLA\nBajarse todos del auto.\nReunirse todos frente a la puerta.\nTocar dos veces, intentar abrir y activar la escena de la anciana.\nCONDICIÓN PARA AVANZAR\nEstán presentes todos los jugadores conectados de la partida; se completó la secuencia y todos vieron\nla aparición.\nNota de diseño: Es importante sincronizar el susto para que nadie lo vea antes que los demás. La cámara puede estar\ncontenida en un encuadre breve y recuperarse apenas termina el susto."
+    },
+    {
+      "number": 7,
+      "id": "apology",
+      "title": "El enojo, disculpas y rueda pinchada",
+      "sourceStartPage": 8,
+      "objective": "Completar conversación con señora",
+      "completion": "Explicación y respuesta terminadas",
+      "notes": "Primer enojo, disculpas, auxilio sin herramientas, ella calma y no puede prestar; grupo propone dormir auto.",
+      "dialogue": [
+        {
+          "speaker": "AMIGO",
+          "rawText": "¡Uy! Disculpe, señora, nos asustó. Tocamos varias veces y nadie atendió...",
+          "cues": [],
+          "text": "¡Uy! Disculpe, señora, nos asustó. Tocamos varias veces y nadie atendió..."
+        },
+        {
+          "speaker": "SEÑORA",
+          "rawText": "¿Y por eso se van a meter en mi casa? ¡¿Qué son, pelotudos?!",
+          "cues": [],
+          "text": "¿Y por eso se van a meter en mi casa? ¡¿Qué son, pelotudos?!"
+        },
+        {
+          "speaker": "OTRO AMIGO",
+          "rawText": "Tiene razón, señora. Perdón, de verdad. No quisimos faltarle el respeto.",
+          "cues": [],
+          "text": "Tiene razón, señora. Perdón, de verdad. No quisimos faltarle el respeto."
+        },
+        {
+          "speaker": "AMIGO",
+          "rawText": "Es que se nos pinchó una rueda en la ruta. Tenemos auxilio, pero no tenemos gato ni herramientas para cambiarla. Vimos el cartel y vinimos a preguntar si nos podía ayudar.",
+          "cues": [],
+          "text": "Es que se nos pinchó una rueda en la ruta. Tenemos auxilio, pero no tenemos gato ni herramientas para cambiarla. Vimos el cartel y vinimos a preguntar si nos podía ayudar."
+        },
+        {
+          "speaker": "SEÑORA",
+          "rawText": "Ah... ahora entiendo. Disculpen ustedes también, me asusté. Pensé que me querían entrar a robar.",
+          "cues": [],
+          "text": "Ah... ahora entiendo. Disculpen ustedes también, me asusté. Pensé que me querían entrar a robar."
+        },
+        {
+          "speaker": "SEÑORA",
+          "rawText": "Miren, ahora mismo no tengo ninguna herramienta para prestarles.",
+          "cues": [],
+          "text": "Miren, ahora mismo no tengo ninguna herramienta para prestarles."
+        },
+        {
+          "speaker": "AMIGO",
+          "rawText": "Uh, qué bajón... Bueno, no se preocupe. Nos quedaremos en el auto hasta mañana. A esta hora no conseguimos que nos atienda una grúa.",
+          "cues": [],
+          "text": "Uh, qué bajón... Bueno, no se preocupe. Nos quedaremos en el auto hasta mañana. A esta hora no conseguimos que nos atienda una grúa."
+        }
+      ],
+      "fullSceneText": "El enojo, las disculpas y la rueda pinchadaMISMA PUERTA · CONVERSACIÓN CON LA SEÑORA\nLa señora está muy enojada: los encontró intentando abrir su casa sin permiso. Los chicos se disculpan,\nexplican que golpearon varias veces y nadie contestó. Ella los interrumpe y vuelve a retarlos.\nFinalmente uno explica toda la situación del auto: viajaban de vacaciones, pincharon una rueda, tienen\nauxilio pero no gato ni herramientas y buscaban ayuda. Recién entonces la señora baja un cambio.\nLa mujer reconoce que se asustó porque creyó que iban a robarle. Dice que en ese momento no tiene\nherramientas para prestarles. Los amigos se desilusionan y piensan pasar la noche en el auto, ya que ninguna\ngrúa los atiende.\nDIÁLOGO SUGERIDO · TONO ARGENTINO\nAMIGO ¡Uy! Disculpe, señora, nos asustó. Tocamos varias veces y nadie atendió...\nSEÑORA ¿Y por eso se van a meter en mi casa? ¡¿Qué son, pelotudos?!\nOTRO AMIGO Tiene razón, señora. Perdón, de verdad. No quisimos faltarle el respeto.\nAMIGO Es que se nos pinchó una rueda en la ruta. Tenemos auxilio, pero no tenemos gato ni\nherramientas para cambiarla. Vimos el cartel y vinimos a preguntar si nos podía ayudar.\nSEÑORA Ah... ahora entiendo. Disculpen ustedes también, me asusté. Pensé que me querían entrar a\nrobar.\nSEÑORA Miren, ahora mismo no tengo ninguna herramienta para prestarles.\nAMIGO Uh, qué bajón... Bueno, no se preocupe. Nos quedaremos en el auto hasta mañana. A esta hora\nno conseguimos que nos atienda una grúa.\nImagen y sonido: La música de tensión baja después del enojo, pero la presencia de la señora sigue siendo\ninquietante.\nMISIÓN / OBJETIVO EN PANTALLA\nEscuchar y completar la conversación con la señora.\nCONDICIÓN PARA AVANZAR\nTerminó la explicación de la pinchadura y la respuesta de la mujer."
+    },
+    {
+      "number": 8,
+      "id": "lodging_offer",
+      "title": "Promesa del hijo e invitación a dormir",
+      "sourceStartPage": 9,
+      "objective": "Seguir señora al piso superior",
+      "completion": "Señora llega pasillo Y todos se acercan",
+      "notes": "Hijo llega mañana con herramientas, pausa, ofrece2cuartos; no aparece hijo aún.",
+      "dialogue": [
+        {
+          "speaker": "SEÑORA",
+          "rawText": "Aunque... mañana viene mi hijo. Él seguro tiene un gato y las herramientas para cambiarles la rueda.",
+          "cues": [],
+          "text": "Aunque... mañana viene mi hijo. Él seguro tiene un gato y las herramientas para cambiarles la rueda."
+        },
+        {
+          "speaker": "AMIGO",
+          "rawText": "¿En serio? Uh, sería buenísimo. Si no le molesta, esperamos acá y dormimos en el auto hasta mañana.",
+          "cues": [],
+          "text": "¿En serio? Uh, sería buenísimo. Si no le molesta, esperamos acá y dormimos en el auto hasta mañana."
+        },
+        {
+          "speaker": "SEÑORA",
+          "rawText": "Mmm... esperen un segundo.",
+          "cues": [],
+          "text": "Mmm... esperen un segundo."
+        },
+        {
+          "speaker": "SEÑORA",
+          "rawText": "Miren, tengo dos habitaciones en la planta de arriba. No son gran cosa, pero por lo menos pueden dormir en una cama y no apretados en el auto. Si quieren, se las presto por esta noche.",
+          "cues": [],
+          "text": "Miren, tengo dos habitaciones en la planta de arriba. No son gran cosa, pero por lo menos pueden dormir en una cama y no apretados en el auto. Si quieren, se las presto por esta noche."
+        },
+        {
+          "speaker": "OTRO AMIGO",
+          "rawText": "¿De verdad? Si no es molestia, nos vendría re bien.",
+          "cues": [],
+          "text": "¿De verdad? Si no es molestia, nos vendría re bien."
+        },
+        {
+          "speaker": "SEÑORA",
+          "rawText": "No, no hay problema. Vengan, que les muestro.",
+          "cues": [],
+          "text": "No, no hay problema. Vengan, que les muestro."
+        }
+      ],
+      "fullSceneText": "La promesa del hijo y la invitación a dormirPUERTA DE LA CASA · CONTINUACIÓN\nLa anciana recuerda que su hijo llega al día siguiente y probablemente tenga las herramientas que necesitan.\nLes ofrece esperar hasta mañana.\nLos amigos agradecen y contestan que pueden dormir dentro del auto para no molestar. Ella queda\npensando un momento y luego les propone algo mejor: tiene dos habitaciones arriba. No son habitaciones\nlujosas, pero hay camas y estarán mucho más cómodos que en el vehículo.\nEl grupo acepta, agradecido, y la señora les pide que la sigan para mostrarles dónde van a pasar la noche.\nDIÁLOGO SUGERIDO · TONO ARGENTINO\nSEÑORA Aunque... mañana viene mi hijo. Él seguro tiene un gato y las herramientas para cambiarles la\nrueda.\nAMIGO ¿En serio? Uh, sería buenísimo. Si no le molesta, esperamos acá y dormimos en el auto hasta\nmañana.\nSEÑORA Mmm... esperen un segundo.\nSEÑORA Miren, tengo dos habitaciones en la planta de arriba. No son gran cosa, pero por lo menos\npueden dormir en una cama y no apretados en el auto. Si quieren, se las presto por esta noche.\nOTRO AMIGO ¿De verdad? Si no es molestia, nos vendría re bien.\nSEÑORA No, no hay problema. Vengan, que les muestro.\nImagen y sonido: Pequeña pausa de la señora antes de ofrecer alojamiento; sonido ambiente de casa antigua.\nMISIÓN / OBJETIVO EN PANTALLA\nSeguir a la señora hasta el piso de arriba.\nCONDICIÓN PARA AVANZAR\nLa señora llega al pasillo de las dos habitaciones y todos los jugadores se acercan."
+    },
+    {
+      "number": 9,
+      "id": "upstairs_explanation",
+      "title": "Las dos habitaciones y organización",
+      "sourceStartPage": 9,
+      "objective": "Todos frente a2puertas, escuchar y elegir tras retirada",
+      "completion": "Todos presentes Y explicación termina",
+      "notes": "Señora señala ambos dormitorios, sábanas/colchones sin preparar; baja cocina mate.",
+      "dialogue": [
+        {
+          "speaker": "SEÑORA",
+          "rawText": "Bueno, estas son las dos habitaciones. Organícense como quieran para ver quién duerme con quién.",
+          "cues": [],
+          "text": "Bueno, estas son las dos habitaciones. Organícense como quieran para ver quién duerme con quién."
+        },
+        {
+          "speaker": "SEÑORA",
+          "rawText": "Eso sí: las camas todavía no están preparadas. Les dejé los colchones y las sábanas, así que van a tener que armarlas ustedes.",
+          "cues": [],
+          "text": "Eso sí: las camas todavía no están preparadas. Les dejé los colchones y las sábanas, así que van a tener que armarlas ustedes."
+        },
+        {
+          "speaker": "AMIGO",
+          "rawText": "Dale, no pasa nada. Muchas gracias, señora.",
+          "cues": [],
+          "text": "Dale, no pasa nada. Muchas gracias, señora."
+        },
+        {
+          "speaker": "SEÑORA",
+          "rawText": "Cualquier cosa me avisan. Yo voy a estar abajo, en la cocina, tomando unos mates.",
+          "cues": [],
+          "text": "Cualquier cosa me avisan. Yo voy a estar abajo, en la cocina, tomando unos mates."
+        },
+        {
+          "speaker": "AMIGO",
+          "rawText": "Bueno, muchas gracias de nuevo.",
+          "cues": [],
+          "text": "Bueno, muchas gracias de nuevo."
+        },
+        {
+          "speaker": "SEÑORA",
+          "rawText": "No es nada. Acomódense tranquilos.",
+          "cues": [],
+          "text": "No es nada. Acomódense tranquilos."
+        }
+      ],
+      "fullSceneText": "Las dos habitaciones y la organización del grupoPLANTA ALTA · PASILLO DE LOS DORMITORIOS\nLa mujer se detiene delante de las dos puertas. Para que continúe la conversación deben estar presentes \ntodos los jugadores. En pantalla puede aparecer “Reúnanse con la señora (2/4, 3/4...)”.\nLes muestra cuáles son los dormitorios y les pide que elijan dónde va a dormir cada uno. Aclara que solo\ndejó los colchones y las sábanas arriba: antes de acostarse tendrán que hacer sus propias camas.\nLuego dice que estará en la cocina tomando unos mates y que pueden llamarla si necesitan algo. Los chicos\nvuelven a agradecerle. Ella se aleja y los deja solos para acomodarse.\nDIÁLOGO SUGERIDO · TONO ARGENTINO\nSEÑORA Bueno, estas son las dos habitaciones. Organícense como quieran para ver quién duerme con\nquién.\nSEÑORA Eso sí: las camas todavía no están preparadas. Les dejé los colchones y las sábanas, así que\nvan a tener que armarlas ustedes.\nAMIGO Dale, no pasa nada. Muchas gracias, señora.\nSEÑORA Cualquier cosa me avisan. Yo voy a estar abajo, en la cocina, tomando unos mates.\nAMIGO Bueno, muchas gracias de nuevo.\nSEÑORA No es nada. Acomódense tranquilos.\nImagen y sonido: La cámara debe mostrar ambas puertas para que resulte claro que hay dos habitaciones.\nMISIÓN / OBJETIVO EN PANTALLA\nSeguir a la señora y reunirse todos frente a las dos habitaciones.\nElegir dormitorios después de que la mujer se retire.\nCONDICIÓN PARA AVANZAR\nT odos presentes en el pasillo; terminó la explicación de la mujer."
+    },
+    {
+      "number": 10,
+      "id": "beds",
+      "title": "Elegir habitaciones y hacer camas",
+      "sourceStartPage": 10,
+      "objective": "Entrar cuarto, asignar cama, preparar sábanas, salir pasillo",
+      "completion": "Cada jugador cama asignada+hecha Y todos fuera cuartos",
+      "notes": "Jugador elige habitación, no azar. Capacidad N2=1+1,N3=2+1,N4=2+2. Interacción varios segundos y apariencia tendida.",
+      "dialogue": [
+        {
+          "speaker": "AMIGO",
+          "rawText": "Bueno, yo me quedo en esta.",
+          "cues": [],
+          "text": "Bueno, yo me quedo en esta."
+        },
+        {
+          "speaker": "OTRO AMIGO",
+          "rawText": "Dale, entonces yo voy a la otra.",
+          "cues": [],
+          "text": "Dale, entonces yo voy a la otra."
+        },
+        {
+          "speaker": "AMIGO",
+          "rawText": "Hagamos las camas y después vemos qué hacemos.",
+          "cues": [],
+          "text": "Hagamos las camas y después vemos qué hacemos."
+        },
+        {
+          "speaker": "OTRO AMIGO",
+          "rawText": "Listo, ya está. Vamos afuera.",
+          "cues": [],
+          "text": "Listo, ya está. Vamos afuera."
+        }
+      ],
+      "fullSceneText": "Elegir habitaciones y hacer las camasDORMITORIOS · INTERACCIÓN\nCada jugador elige en cuál de los dos cuartos quiere entrar. La asignación queda guardada según la\nhabitación a la que entra. La sala no asigna equipos al azar: los propios jugadores se distribuyen, respetando\nla capacidad prevista.\nEn cada lugar para dormir hay un colchón sin preparar y las sábanas apoyadas encima. Cada jugador se\nacerca a su cama, selecciona las sábanas y realiza una interacción de unos segundos. Al terminar, la\napariencia cambia automáticamente de cama sin hacer a cama tendida.\nSolo cuando todos prepararon su cama, aparece la indicación de salir de las habitaciones. Se reúnen afuera\npara decidir qué hacer ahora.\nDIÁLOGO SUGERIDO · TONO ARGENTINO\nAMIGO Bueno, yo me quedo en esta.\nOTRO AMIGO Dale, entonces yo voy a la otra.\nAMIGO Hagamos las camas y después vemos qué hacemos.\nOTRO AMIGO Listo, ya está. Vamos afuera.\nImagen y sonido: Animación breve de acomodar sábanas o barra de progreso, seguida del cambio de modelo de la\ncama.\nMISIÓN / OBJETIVO EN PANTALLA\nElegir una habitación.\nPreparar la cama mediante la interacción con las sábanas.\nSalir del dormitorio y reunirse en el pasillo.\nCONDICIÓN PARA AVANZAR\nCada jugador tiene una cama asignada y preparada; todos terminaron y salieron del cuarto.\nNota de diseño: En una partida de cuatro hay 2 camas y 2 personas por habitación. En tres, 2 en una y 1 en otra. En dos, 1 y\n1. El juego no debe permitir superar esa distribución."
+    },
+    {
+      "number": 11,
+      "id": "parallel_assignment",
+      "title": "Se reparten tareas",
+      "sourceStartPage": 11,
+      "objective": "Cada jugador su tarea",
+      "completion": "Activar reunión sólo cuando tareas de todos terminan",
+      "notes": "N4:2valijas+1bebida+1baño. N3:2valijas+1bebida. N2:1valijas+1bebida; nunca baño en2/3.",
+      "dialogue": [
+        {
+          "speaker": "AMIGO",
+          "rawText": "Che, antes de acostarnos hay que bajar las valijas del auto.",
+          "cues": [],
+          "text": "Che, antes de acostarnos hay que bajar las valijas del auto."
+        },
+        {
+          "speaker": "OTRO AMIGO",
+          "rawText": "Dale. Yo voy con vos.",
+          "cues": [],
+          "text": "Dale. Yo voy con vos."
+        },
+        {
+          "speaker": "AMIGO DEL BAÑO",
+          "rawText": "[SOLO 4] Yo voy al baño primero, que no aguanto más.",
+          "cues": [
+            "SOLO 4"
+          ],
+          "text": "Yo voy al baño primero, que no aguanto más."
+        },
+        {
+          "speaker": "AMIGO DE LA BEBIDA",
+          "rawText": "Yo voy a ver si la señora tiene algo para tomar. Me muero de sed.",
+          "cues": [],
+          "text": "Yo voy a ver si la señora tiene algo para tomar. Me muero de sed."
+        },
+        {
+          "speaker": "AMIGO",
+          "rawText": "Listo, cuando terminemos nos vemos todos en el living.",
+          "cues": [],
+          "text": "Listo, cuando terminemos nos vemos todos en el living."
+        }
+      ],
+      "fullSceneText": "Se reparten las tareasPASILLO / SALIDA DE LOS DORMITORIOS\nCuando todos están fuera de sus habitaciones, los amigos acuerdan tareas antes de dormir. El número de\ntareas simultáneas depende de cuántos estén jugando.\nCon cuatro jugadores: dos bajan a buscar las valijas al auto, uno va al baño y uno va a la cocina a pedir algo\npara tomar.\nCon tres jugadores: dos van a buscar las valijas y uno baja a pedir agua. No se asigna el baño en esta\ndistribución.\nCon dos jugadores: uno va por las valijas y el otro por algo para tomar. No se asigna el baño en esta\ndistribución.\nEl juego muestra a cada persona su propio objetivo individual. Las acciones suceden de manera paralela; el\ngrupo vuelve a reunirse en el living después.\nDIÁLOGO SUGERIDO · TONO ARGENTINO\nAMIGO Che, antes de acostarnos hay que bajar las valijas del auto.\nOTRO AMIGO Dale. Yo voy con vos.\nAMIGO DEL BAÑO [SOLO 4] Yo voy al baño primero, que no aguanto más.\nAMIGO DE LA BEBIDA Yo voy a ver si la señora tiene algo para tomar. Me muero de sed.\nAMIGO Listo, cuando terminemos nos vemos todos en el living.\nImagen y sonido: El reparto de diálogos debe adaptarse a 2, 3 o 4 participantes; la línea del baño no aparece si no hay\njugador asignado.\nMISIÓN / OBJETIVO EN PANTALLA\nCada jugador debe completar la tarea que le asignó el juego.\nCONDICIÓN PARA AVANZAR\nSe activa la reunión en el living únicamente cuando terminaron las tareas de todos."
+    },
+    {
+      "number": 12,
+      "id": "kitchen_fridge",
+      "title": "Cocina, bebidas y susto heladera",
+      "sourceStartPage": 12,
+      "objective": "Hablar, abrir, escoger1de5, consumir, cerrar, charla, living",
+      "completion": "Bebida consumida Y susto ejecutado Y jugador llega living",
+      "notes": "Anciana sentada mate mirando fijo; sólo jugadorbebida vive escena próxima. Susto al cerrar DESPUÉS consumo; anciana detrás puerta. Escobar→Bariloche provisorio y dificultad caminar.",
+      "dialogue": [
+        {
+          "speaker": "SEÑORA",
+          "rawText": "¿Qué necesitás?",
+          "cues": [],
+          "text": "¿Qué necesitás?"
+        },
+        {
+          "speaker": "AMIGO DE LA BEBIDA",
+          "rawText": "Disculpe, señora. ¿No tendrá algo para tomar? Cualquier cosa me viene bien.",
+          "cues": [],
+          "text": "Disculpe, señora. ¿No tendrá algo para tomar? Cualquier cosa me viene bien."
+        },
+        {
+          "speaker": "SEÑORA",
+          "rawText": "Sí, querido. Abrí la heladera y agarrá lo que quieras. Tengo varias cosas. Sentite como en tu casa.",
+          "cues": [],
+          "text": "Sí, querido. Abrí la heladera y agarrá lo que quieras. Tengo varias cosas. Sentite como en tu casa."
+        },
+        {
+          "speaker": "AMIGO DE LA BEBIDA",
+          "rawText": "Gracias.",
+          "cues": [],
+          "text": "Gracias."
+        },
+        {
+          "speaker": "SEÑORA",
+          "rawText": "[APARECE DETRÁS] ¿No querés un mate mejor?",
+          "cues": [
+            "APARECE DETRÁS"
+          ],
+          "text": "¿No querés un mate mejor?"
+        },
+        {
+          "speaker": "AMIGO DE LA BEBIDA",
+          "rawText": "¡Ah! Me asustó... No, muchas gracias. Con esto estoy bien.",
+          "cues": [],
+          "text": "¡Ah! Me asustó... No, muchas gracias. Con esto estoy bien."
+        },
+        {
+          "speaker": "SEÑORA",
+          "rawText": "¿Y de dónde vienen ustedes?",
+          "cues": [],
+          "text": "¿Y de dónde vienen ustedes?"
+        },
+        {
+          "speaker": "AMIGO DE LA BEBIDA",
+          "rawText": "De Escobar. Estamos yendo de vacaciones a Bariloche.",
+          "cues": [],
+          "text": "De Escobar. Estamos yendo de vacaciones a Bariloche."
+        },
+        {
+          "speaker": "SEÑORA",
+          "rawText": "Ah, qué lindo. Yo estuve ahí hace unos años. Ahora ya no salgo mucho, me cuesta un poco caminar... Pero qué bueno que puedan irse de vacaciones.",
+          "cues": [],
+          "text": "Ah, qué lindo. Yo estuve ahí hace unos años. Ahora ya no salgo mucho, me cuesta un poco caminar... Pero qué bueno que puedan irse de vacaciones."
+        },
+        {
+          "speaker": "AMIGO DE LA BEBIDA",
+          "rawText": "Sí... Bueno, voy a acomodar las cosas, así ya me quedo tranquilo.",
+          "cues": [],
+          "text": "Sí... Bueno, voy a acomodar las cosas, así ya me quedo tranquilo."
+        },
+        {
+          "speaker": "SEÑORA",
+          "rawText": "Dale. Después les aviso para que comamos algo.",
+          "cues": [],
+          "text": "Dale. Después les aviso para que comamos algo."
+        },
+        {
+          "speaker": "AMIGO DE LA BEBIDA",
+          "rawText": "Buenísimo, muchas gracias.",
+          "cues": [],
+          "text": "Buenísimo, muchas gracias."
+        }
+      ],
+      "fullSceneText": "La cocina, las bebidas y el susto de la heladeraCOCINA · RAMA DEL JUGADOR CON SED\nEl jugador de la bebida entra en la cocina. La anciana está sentada sola a la mesa tomando mate y lo sigue\ncon la mirada, fija, de una manera incómoda. Cuando se acerca, ella le pregunta qué necesita.\nEl chico pide algo para tomar. La señora, amable, le dice que abra la heladera y agarre lo que quiera, que se\nsienta como en su casa.\nEl jugador abre la heladera. Hay cinco bebidas distintas y debe escoger una. La toma y la bebe. En cuanto\ntermina y cierra la puerta de la heladera, descubre que la anciana ahora está justo detrás de esa puerta. Un\ngolpe sonoro fuerte funciona como segundo screamer; la señora, en cambio, le habla completamente\ntranquila.\nElla pregunta si no prefería mate. Él responde que la bebida le alcanza. Después le pregunta de dónde\nvienen; él contesta Escobar y cuenta que van de vacaciones al destino que se termine eligiendo\n(provisoriamente Bariloche).\nLa anciana dice que visitó ese lugar hace unos años, pero que ahora sale poco porque le cuesta caminar. El\nchico se despide para acomodarse y ella dice que más tarde les avisará para comer. Finalmente, él recibe el\nobjetivo de volver al living y esperar a los demás.\nDIÁLOGO SUGERIDO · TONO ARGENTINO\nSEÑORA ¿Qué necesitás?\nAMIGO DE LA BEBIDA Disculpe, señora. ¿No tendrá algo para tomar? Cualquier cosa me viene bien.\nSEÑORA Sí, querido. Abrí la heladera y agarrá lo que quieras. Tengo varias cosas. Sentite como en tu\ncasa.\nAMIGO DE LA BEBIDA Gracias.\nSEÑORA [APARECE DETRÁS] ¿No querés un mate mejor?\nAMIGO DE LA BEBIDA ¡Ah! Me asustó... No, muchas gracias. Con esto estoy bien.\nSEÑORA ¿Y de dónde vienen ustedes?\nAMIGO DE LA BEBIDA De Escobar. Estamos yendo de vacaciones a Bariloche.\nSEÑORA Ah, qué lindo. Yo estuve ahí hace unos años. Ahora ya no salgo mucho, me cuesta un poco\ncaminar... Pero qué bueno que puedan irse de vacaciones.\nAMIGO DE LA BEBIDA Sí... Bueno, voy a acomodar las cosas, así ya me quedo tranquilo.\nSEÑORA Dale. Después les aviso para que comamos algo.\nAMIGO DE LA BEBIDA Buenísimo, muchas gracias.\nImagen y sonido: La anciana pasa de la mesa al lado de la heladera de manera inesperada. Efecto de impacto al\ncerrarse la puerta; después su voz vuelve a sonar serena.\nMISIÓN / OBJETIVO EN PANTALLA\nHablar con la señora en la cocina.\nAbrir la heladera y elegir una de las cinco bebidas.\nTomarla, cerrar la heladera y completar la conversación.\nRegresar al living para esperar.\nCONDICIÓN PARA AVANZAR\nLa bebida se consumió, el susto se ejecutó y el jugador llegó al living.\nNota de diseño: Los cinco tipos de bebida aún no están definidos; solo es necesario que existan cinco opciones interactivas.\nEl diálogo de Bariloche se ajusta si luego cambia el destino del viaje."
+    },
+    {
+      "number": 13,
+      "id": "luggage",
+      "title": "Buscar y subir valijas",
+      "sourceStartPage": 13,
+      "objective": "Auto→recoger equipaje→cuartos elegidos→living",
+      "completion": "Equipaje grupo en dormitorios Y responsables living",
+      "notes": "1o2 responsables segúnN; valijas grupales, no exigir viajes superfluos.",
+      "dialogue": [
+        {
+          "speaker": "AMIGO DE LAS VALIJAS",
+          "rawText": "Bueno, vamos a buscar las cosas, así dejamos todo arriba.",
+          "cues": [],
+          "text": "Bueno, vamos a buscar las cosas, así dejamos todo arriba."
+        },
+        {
+          "speaker": "OTRO AMIGO",
+          "rawText": "[SI HAY DOS] Dale, agarrá esas y yo llevo las otras.",
+          "cues": [
+            "SI HAY DOS"
+          ],
+          "text": "Dale, agarrá esas y yo llevo las otras."
+        },
+        {
+          "speaker": "AMIGO DE LAS VALIJAS",
+          "rawText": "Listo, ya las dejamos. Volvamos al living.",
+          "cues": [],
+          "text": "Listo, ya las dejamos. Volvamos al living."
+        }
+      ],
+      "fullSceneText": "Buscar y subir las valijasAUTO EN EL PATIO → HABITACIONES → LIVING\nEl jugador, o los dos jugadores, a quienes les tocó el equipaje salen de la casa y van hacia el vehículo\nestacionado. Retiran las valijas y las llevan a los dormitorios de arriba.\nLas valijas deben quedar acomodadas en las habitaciones que eligieron. El traslado tiene que ser corto y\nsencillo, sin agregar un obstáculo narrativo nuevo.\nCuando el juego registra que las valijas fueron entregadas, aparece el objetivo de bajar al living. Esa tarea\ntermina cuando quienes fueron a buscarlas llegaron allí.\nDIÁLOGO SUGERIDO · TONO ARGENTINO\nAMIGO DE LAS VALIJAS Bueno, vamos a buscar las cosas, así dejamos todo arriba.\nOTRO AMIGO [SI HAY DOS] Dale, agarrá esas y yo llevo las otras.\nAMIGO DE LAS VALIJAS Listo, ya las dejamos. Volvamos al living.\nImagen y sonido: Se oyen pasos en el patio, baúl del auto y arrastre de valijas.\nMISIÓN / OBJETIVO EN PANTALLA\nIr al auto y recoger el equipaje.\nSubir las valijas a los dormitorios.\nBajar y regresar al living.\nCONDICIÓN PARA AVANZAR\nTodo el equipaje necesario quedó en los cuartos y los responsables volvieron al living.\nNota de diseño: Con 4 o 3 jugadores hacen la tarea dos personas. Con 2 jugadores, una sola. Las valijas representan al\ngrupo; no hace falta agregar más viajes si no aportan a la historia."
+    },
+    {
+      "number": 14,
+      "id": "bathroom",
+      "title": "Baño y golpe ventana",
+      "sourceStartPage": 14,
+      "objective": "Usar inodoro, terminar, limpiar, lavar manos, living",
+      "completion": "Animación termina Y jugador living",
+      "notes": "SóloN4. Sentado→golpe ventana/mini susto→no amenaza visible ni ataque. No congelar compañeros.",
+      "dialogue": [
+        {
+          "speaker": "AMIGO DEL BAÑO",
+          "rawText": "Al fin un baño...",
+          "cues": [],
+          "text": "Al fin un baño..."
+        },
+        {
+          "speaker": "SONIDO",
+          "rawText": "¡PUM! [golpe seco contra la ventana]",
+          "cues": [
+            "golpe seco contra la ventana"
+          ],
+          "text": "¡PUM! "
+        },
+        {
+          "speaker": "AMIGO DEL BAÑO",
+          "rawText": "¡UH! ¡Me cagué todo! Mejor me voy rápido de acá...",
+          "cues": [],
+          "text": "¡UH! ¡Me cagué todo! Mejor me voy rápido de acá..."
+        },
+        {
+          "speaker": "AMIGO DEL BAÑO",
+          "rawText": "Bueno, listo. Al living.",
+          "cues": [],
+          "text": "Bueno, listo. Al living."
+        }
+      ],
+      "fullSceneText": "El baño y el golpe en la ventanaBAÑO · RAMA EXCLUSIVA DE 4 JUGADORES\nEsta escena se juega solamente en partidas de cuatro, porque allí hay una persona asignada al baño. El\npersonaje entra, se sienta en el inodoro y comienza a hacer sus necesidades.\nMientras está sentado, escucha un golpe muy fuerte que viene de la ventana. El sonido dispara un mini\nscreamer breve. No se ve una amenaza real y no ocurre ningún ataque: solo el susto.\nEl personaje reacciona diciendo “Uy, me cagué todo”, se termina de limpiar, se levanta, se lava las manos y\nsale del baño. Su nuevo objetivo es llegar al living.\nDIÁLOGO SUGERIDO · TONO ARGENTINO\nAMIGO DEL BAÑO Al fin un baño...\nSONIDO ¡PUM! [golpe seco contra la ventana]\nAMIGO DEL BAÑO ¡UH! ¡Me cagué todo! Mejor me voy rápido de acá...\nAMIGO DEL BAÑO Bueno, listo. Al living.\nImagen y sonido: Golpe de ventana potente, breve sacudida o reacción de cámara. No introducir una criatura ni\nrevelar una explicación.\nMISIÓN / OBJETIVO EN PANTALLA\nUsar el baño.\nReaccionar al golpe de la ventana.\nTerminar, higienizarse y volver al living.\nCONDICIÓN PARA AVANZAR\nLa animación terminó y el jugador llegó al living.\nNota de diseño: En partidas de 3 o 2 esta rama no se activa, para respetar el reparto planteado."
+    },
+    {
+      "number": 15,
+      "id": "no_signal",
+      "title": "Todos se reúnen: no hay señal",
+      "sourceStartPage": 15,
+      "objective": "Todas tareas listas, todos living, revisar teléfono",
+      "completion": "Todos presentes Y diálogo sin señal ejecutado",
+      "notes": "No avanzar al llegar sólo elprimero. Teléfono sin barras, intento grúa. No explicar causa sobrenatural.",
+      "dialogue": [
+        {
+          "speaker": "AMIGO",
+          "rawText": "Bueno, ya estamos todos. ¿Y ahora qué hacemos?",
+          "cues": [],
+          "text": "Bueno, ya estamos todos. ¿Y ahora qué hacemos?"
+        },
+        {
+          "speaker": "OTRO AMIGO",
+          "rawText": "Fijate si podés llamar una grúa, capaz que hay alguna por acá.",
+          "cues": [],
+          "text": "Fijate si podés llamar una grúa, capaz que hay alguna por acá."
+        },
+        {
+          "speaker": "AMIGO CON CELULAR",
+          "rawText": "Pará, a ver... No, boludo, no hay señal.",
+          "cues": [],
+          "text": "Pará, a ver... No, boludo, no hay señal."
+        },
+        {
+          "speaker": "AMIGO",
+          "rawText": "Buenísimo... Estamos en el medio de la nada.",
+          "cues": [],
+          "text": "Buenísimo... Estamos en el medio de la nada."
+        }
+      ],
+      "fullSceneText": "T odos se reúnen: no hay señalLIVING · REENCUENTRO DEL GRUPO\nLos jugadores van llegando al living a medida que terminan sus misiones. La historia principal no sigue hasta\nque estén todos y se hayan completado las tareas correspondientes a la cantidad de participantes.\nCuando se reúnen, se preguntan qué van a hacer con el auto y vuelven a intentar resolver el problema de la\ngrúa. Uno de ellos saca el celular y descubre que no hay señal.\nDIÁLOGO SUGERIDO · TONO ARGENTINO\nAMIGO Bueno, ya estamos todos. ¿Y ahora qué hacemos?\nOTRO AMIGO Fijate si podés llamar una grúa, capaz que hay alguna por acá.\nAMIGO CON CELULAR Pará, a ver... No, boludo, no hay señal.\nAMIGO Buenísimo... Estamos en el medio de la nada.\nImagen y sonido: Animación de mirar el celular; indicador sin barras de cobertura. Silencio incómodo antes de la\nnueva aparición.\nMISIÓN / OBJETIVO EN PANTALLA\nTerminar todas las tareas individuales.\nReunirse todos en el living.\nIntentar usar el teléfono para llamar una grúa.\nCONDICIÓN PARA AVANZAR\nEstán todos presentes y se ejecutó el diálogo “No hay señal”."
+    },
+    {
+      "number": 16,
+      "id": "barbecue_offer",
+      "title": "Ofrecimiento asado, fin del tramo",
+      "sourceStartPage": 15,
+      "objective": "Escuchar y aceptar ofrecimiento",
+      "completion": "Anciana termina charla Y se retira a su cuarto",
+      "notes": "Asado congelado, ensalada cocina, cosas patio; enferma sube descansar, bajará siavisan. FIN AQUÍ, no cocinar.",
+      "dialogue": [
+        {
+          "speaker": "SEÑORA",
+          "rawText": "Chicos, escúchenme. Tengo un asado congelado. ¿No quieren que lo saque para que comamos algo?",
+          "cues": [],
+          "text": "Chicos, escúchenme. Tengo un asado congelado. ¿No quieren que lo saque para que comamos algo?"
+        },
+        {
+          "speaker": "AMIGO",
+          "rawText": "¿Un asado? Uh, sí, estaría buenísimo.",
+          "cues": [],
+          "text": "¿Un asado? Uh, sí, estaría buenísimo."
+        },
+        {
+          "speaker": "SEÑORA",
+          "rawText": "Lo que pasa es que hoy me siento medio enferma y no estoy para cocinar. Les dejo la carne y en el patio tienen todo para hacerlo. En la cocina hay para preparar una ensalada también.",
+          "cues": [],
+          "text": "Lo que pasa es que hoy me siento medio enferma y no estoy para cocinar. Les dejo la carne y en el patio tienen todo para hacerlo. En la cocina hay para preparar una ensalada también."
+        },
+        {
+          "speaker": "SEÑORA",
+          "rawText": "Si lo quieren hacer ustedes, yo voy a acostarme un ratito. Cuando esté listo me avisan y bajo a comer con ustedes.",
+          "cues": [],
+          "text": "Si lo quieren hacer ustedes, yo voy a acostarme un ratito. Cuando esté listo me avisan y bajo a comer con ustedes."
+        },
+        {
+          "speaker": "AMIGO",
+          "rawText": "Sí, señora, no se preocupe. Nosotros lo preparamos.",
+          "cues": [],
+          "text": "Sí, señora, no se preocupe. Nosotros lo preparamos."
+        },
+        {
+          "speaker": "OTRO AMIGO",
+          "rawText": "Muchas gracias por todo, de verdad.",
+          "cues": [],
+          "text": "Muchas gracias por todo, de verdad."
+        },
+        {
+          "speaker": "SEÑORA",
+          "rawText": "Bueno, descansen un poco. Después me avisan.",
+          "cues": [],
+          "text": "Bueno, descansen un poco. Después me avisan."
+        }
+      ],
+      "fullSceneText": "El ofrecimiento del asado · final del tramo actualLIVING · LA SEÑORA VUELVE A APARECER\nJusto cuando comentan que no hay señal, aparece la señora en el living y les propone preparar algo para\ncomer.\nDice que tiene un asado congelado, que puede dejarles listo para descongelar, y que en la cocina hay\ningredientes para ensalada. En el patio están las cosas necesarias para hacerlo. Ella no puede preparar el\nasado porque se siente enferma y prefiere irse a acostar a su habitación.\nLa anciana explica que, si a los chicos les parece bien, ellos pueden\ncocinar. Que le avisen cuando esté listo y ella bajará a comer con ellos. El grupo acepta la idea.\nLa señora sube a su habitación y los amigos quedan en el living. Este es exactamente el punto en el que\ntermina la historia desarrollada hasta ahora. El asado todavía no empieza a prepararse en este documento.\nDIÁLOGO SUGERIDO · TONO ARGENTINO\nSEÑORA Chicos, escúchenme. Tengo un asado congelado. ¿No quieren que lo saque para que comamos\nalgo?\nAMIGO ¿Un asado? Uh, sí, estaría buenísimo.\nSEÑORA Lo que pasa es que hoy me siento medio enferma y no estoy para cocinar. Les dejo la carne y\nen el patio tienen todo para hacerlo. En la cocina hay para preparar una ensalada también.\nSEÑORA Si lo quieren hacer ustedes, yo voy a acostarme un ratito. Cuando esté listo me avisan y bajo a\ncomer con ustedes.\nAMIGO Sí, señora, no se preocupe. Nosotros lo preparamos.\nOTRO AMIGO Muchas gracias por todo, de verdad.\nSEÑORA Bueno, descansen un poco. Después me avisan.\nImagen y sonido: La mujer entra sin que el grupo la vea venir; atmósfera inquietante, pero sin screamer obligatorio en\nesta escena.\nMISIÓN / OBJETIVO EN PANTALLA\nEscuchar la propuesta de la señora en el living.\nAceptar la idea de preparar el asado.\nCONDICIÓN PARA AVANZAR\nLa señora terminó de hablar y se retiró a su cuarto. Fin del guion escrito por ahora.\nNota de diseño: En el relato oral hubo un lapsus (“la señora sube a hacer el asado”): aquí se conserva la intención repetida y\nclara: ella sube a descansar, y el asado lo prepararían los jugadores después."
+    }
+  ],
+  "solo": [
+    {
+      "number": 1,
+      "id": "road_radio",
+      "title": "Viaje y advertencia radio",
+      "sourceStartPage": 3,
+      "objective": "Conducir y escuchar",
+      "completion": "Aviso termina Y punto pinchadura",
+      "notes": "Conduce solo; misma canción continúa tras aviso3chicas.",
+      "dialogue": [
+        {
+          "speaker": "RADIO",
+          "rawText": "Atención a quienes transitan por esta zona: continúa la búsqueda de tres jóvenes desaparecidas. Si tienen información, por favor comuníquense con las autoridades.",
+          "cues": [],
+          "text": "Atención a quienes transitan por esta zona: continúa la búsqueda de tres jóvenes desaparecidas. Si tienen información, por favor comuníquense con las autoridades."
+        },
+        {
+          "speaker": "PROTAGONISTA",
+          "rawText": "Qué raro... justo por donde estoy pasando. Bueno, mejor sigo.",
+          "cues": [],
+          "text": "Qué raro... justo por donde estoy pasando. Bueno, mejor sigo."
+        }
+      ],
+      "fullSceneText": "Viaje y advertencia en la radioAUTO · RUTA DESDE ESCOBAR\nUn único protagonista viaja de vacaciones desde Escobar hacia Bariloche (destino todavía provisorio).\nManeja con música de fondo. La radio interrumpe la canción con una advertencia sobre tres chicas\ndesaparecidas en la misma zona; pide cautela y comunicar cualquier información.\nT ermina el comunicado y la emisora vuelve a la misma música que estaba sonando. El protagonista expresa\ninquietud brevemente, sin saber qué significa la noticia.\nDIÁLOGO SUGERIDO · TONO ARGENTINO\nRADIO Atención a quienes transitan por esta zona: continúa la búsqueda de tres jóvenes desaparecidas.\nSi tienen información, por favor comuníquense con las autoridades.\nPROTAGONISTA Qué raro... justo por donde estoy pasando. Bueno, mejor sigo.\nImagen y sonido: Música interrumpida brevemente; ruta oscura.\nMISIÓN / OBJETIVO EN PANTALLA\nConducir por la ruta.\nCONDICIÓN PARA AVANZAR\nEl aviso de radio finalizó y se alcanzó el lugar de la pinchadura."
+    },
+    {
+      "number": 2,
+      "id": "flat_tire_sign",
+      "title": "Pinchadura y cartel",
+      "sourceStartPage": 3,
+      "objective": "Revisar rueda y conducir desvío",
+      "completion": "Auto llega portón",
+      "notes": "Auxilio sí; sin herramientas/gato. Sin grúa. Se busca casa.",
+      "dialogue": [
+        {
+          "speaker": "PROTAGONISTA",
+          "rawText": "No, la puta madre... se pinchó. La de auxilio está, pero no tengo cómo cambiarla.",
+          "cues": [],
+          "text": "No, la puta madre... se pinchó. La de auxilio está, pero no tengo cómo cambiarla."
+        },
+        {
+          "speaker": "PROTAGONISTA",
+          "rawText": "¿Y esa casa? Capaz que tienen un gato o alguna llave. Voy a probar.",
+          "cues": [],
+          "text": "¿Y esa casa? Capaz que tienen un gato o alguna llave. Voy a probar."
+        }
+      ],
+      "fullSceneText": "Pinchadura y cartel del camino de tierraBANQUINA → DESVÍO\nSe pincha una goma. El personaje se detiene y comprueba que tiene rueda de auxilio, pero no tiene gato ni\nherramientas para cambiarla. No consigue asistencia de grúa a esta hora.\nVe el cartel de una casa, por ejemplo “Casa de Mirta”, cerca de un desvío de tierra. Decide acercarse en el\nauto lentamente a pedir herramientas.\nDIÁLOGO SUGERIDO · TONO ARGENTINO\nPROTAGONISTA No, la puta madre... se pinchó. La de auxilio está, pero no tengo cómo cambiarla.\nPROTAGONISTA ¿Y esa casa? Capaz que tienen un gato o alguna llave. Voy a probar.\nImagen y sonido: Poca iluminación, soledad y camino de tierra hacia la casa.\nMISIÓN / OBJETIVO EN PANTALLA\nRevisar la rueda; ir por el camino de tierra hasta la tranquera.\nCONDICIÓN PARA AVANZAR\nEl auto llega al portón."
+    },
+    {
+      "number": 3,
+      "id": "gate_parking",
+      "title": "Tranquera y estacionar",
+      "sourceStartPage": 4,
+      "objective": "Bajar,2aplausos espaciados, abrir, conducir, estacionar",
+      "completion": "Portón abierto Y auto estacionado",
+      "notes": "Nadie aparece. Cierre tranquera opcional/por definir. Protagonista puede bajar en portón, vuelve alauto y no sale hacia puerta antesestacionar.",
+      "dialogue": [
+        {
+          "speaker": "PROTAGONISTA",
+          "rawText": "¡Buenas!... ¿Hola?",
+          "cues": [],
+          "text": "¡Buenas!... ¿Hola?"
+        },
+        {
+          "speaker": "PROTAGONISTA",
+          "rawText": "Nada. A ver otra vez... ¡BUENAS!",
+          "cues": [],
+          "text": "Nada. A ver otra vez... ¡BUENAS!"
+        },
+        {
+          "speaker": "PROTAGONISTA",
+          "rawText": "No hay nadie. Bueno, voy a abrir y acercarme hasta la puerta.",
+          "cues": [],
+          "text": "No hay nadie. Bueno, voy a abrir y acercarme hasta la puerta."
+        },
+        {
+          "speaker": "PROTAGONISTA",
+          "rawText": "Dejo el auto acá y voy a preguntar.",
+          "cues": [],
+          "text": "Dejo el auto acá y voy a preguntar."
+        }
+      ],
+      "fullSceneText": "La tranquera: dos aplausos y entradaTRANQUERA · ALREDEDOR DE LAS 21:00\nComo está solo, no hace falta que un compañero lo elija para bajar. El juego le muestra directamente la\nmisión de pedir permiso.\nSe baja, hace un aplauso, espera y nadie responde. Dice algo y aplaude otra vez más fuerte. No aparece\nnadie. Decide abrir la tranquera, vuelve al asiento, pasa el auto y la cierra o deja la apertura según cómo\nfuncione el mapa; el cierre queda por definir.\nAparece un marcador al lado de la casa. Tiene que estacionar antes de poder bajarse y acercarse a la puerta.\nDIÁLOGO SUGERIDO · TONO ARGENTINO\nPROTAGONISTA ¡Buenas!... ¿Hola?\nPROTAGONISTA Nada. A ver otra vez... ¡BUENAS!\nPROTAGONISTA No hay nadie. Bueno, voy a abrir y acercarme hasta la puerta.\nPROTAGONISTA Dejo el auto acá y voy a preguntar.\nImagen y sonido: Dos aplausos espaciados; silencio. Marcador de estacionamiento claro.\nMISIÓN / OBJETIVO EN PANTALLA\nAplaudir una vez, esperar, aplaudir de nuevo, abrir la tranquera y cruzar con el auto.\nEstacionar en el lugar indicado.\nCONDICIÓN PARA AVANZAR\nPortón abierto y auto correctamente estacionado."
+    },
+    {
+      "number": 4,
+      "id": "front_door_scare",
+      "title": "Puerta abierta y aparición",
+      "sourceStartPage": 4,
+      "objective": "2toques, manija, aparición",
+      "completion": "Susto termina y conversación empieza",
+      "notes": "«¿Hola? ¿Puedo pasar?» / línea «Mirá,estáabierta...»→1s→anciana DETRÁS; cámara contenida antes y gira al impacto.",
+      "dialogue": [
+        {
+          "speaker": "PROTAGONISTA",
+          "rawText": "¡Buenas! ¿Hay alguien?... Nada.",
+          "cues": [],
+          "text": "¡Buenas! ¿Hay alguien?... Nada."
+        },
+        {
+          "speaker": "PROTAGONISTA",
+          "rawText": "Voy a tocar de nuevo. ¡Hola!",
+          "cues": [],
+          "text": "Voy a tocar de nuevo. ¡Hola!"
+        },
+        {
+          "speaker": "PROTAGONISTA",
+          "rawText": "Mirá, está abierta... ¿Puedo pasar?",
+          "cues": [],
+          "text": "Mirá, está abierta... ¿Puedo pasar?"
+        },
+        {
+          "speaker": "SEÑORA",
+          "rawText": "[SCREAMER] ¡¿Qué estás haciendo?! ¡¿Cómo vas a abrir la puerta de mi casa?!",
+          "cues": [
+            "SCREAMER"
+          ],
+          "text": "¡¿Qué estás haciendo?! ¡¿Cómo vas a abrir la puerta de mi casa?!"
+        }
+      ],
+      "fullSceneText": "Puerta abierta y aparición de la ancianaENTRADA DE LA CASA\nEl personaje llega a la puerta y toca una vez. No se escucha nada. Espera, toca de nuevo y sigue sin obtener\nrespuesta. Piensa que la casa tal vez está abandonada, prueba la manija y descubre que se abre.\nDice “¿Hola? ¿Puedo pasar?”. Un segundo después suena un screamer fuerte: la anciana está detrás de él. La\ncámara, que hasta ese momento quedó encuadrada hacia la puerta, gira para que él la vea.\nDIÁLOGO SUGERIDO · TONO ARGENTINO\nPROTAGONISTA ¡Buenas! ¿Hay alguien?... Nada.\nPROTAGONISTA Voy a tocar de nuevo. ¡Hola!\nPROTAGONISTA Mirá, está abierta... ¿Puedo pasar?\nSEÑORA [SCREAMER] ¡¿Qué estás haciendo?! ¡¿Cómo vas a abrir la puerta de mi casa?!\nImagen y sonido: Misma puesta en escena que el cooperativo; la cámara no permite revelar a la anciana antes de\ntiempo.\nMISIÓN / OBJETIVO EN PANTALLA\nT ocar dos veces, probar el picaporte y activar la aparición de la anciana.\nCONDICIÓN PARA AVANZAR\nT erminó el susto y empieza la conversación."
+    },
+    {
+      "number": 5,
+      "id": "lodging_offer",
+      "title": "Disculpas, rueda y promesa hijo",
+      "sourceStartPage": 5,
+      "objective": "Aceptar ayuda y seguir",
+      "completion": "Ambos llegan pasillo dormitorios",
+      "notes": "Disculpa, sin herramientas, hijo mañana, alojamiento. No inventar acompañantes.",
+      "dialogue": [
+        {
+          "speaker": "PROTAGONISTA",
+          "rawText": "Perdón, señora. T oqué varias veces y no me atendió nadie.",
+          "cues": [],
+          "text": "Perdón, señora. Toqué varias veces y no me atendió nadie."
+        },
+        {
+          "speaker": "SEÑORA",
+          "rawText": "¿Y por eso entrás? ¡Me pegaste un susto! ¡Pensé que me venías a robar!",
+          "cues": [],
+          "text": "¿Y por eso entrás? ¡Me pegaste un susto! ¡Pensé que me venías a robar!"
+        },
+        {
+          "speaker": "PROTAGONISTA",
+          "rawText": "Tiene razón, disculpe. Se me pinchó una rueda. T engo auxilio, pero no tengo un gato ni las herramientas para cambiarla.",
+          "cues": [],
+          "text": "Tiene razón, disculpe. Se me pinchó una rueda. Tengo auxilio, pero no tengo un gato ni las herramientas para cambiarla."
+        },
+        {
+          "speaker": "SEÑORA",
+          "rawText": "Ah, bueno... Ahora entiendo. Pero acá no tengo nada para prestarte en este momento.",
+          "cues": [],
+          "text": "Ah, bueno... Ahora entiendo. Pero acá no tengo nada para prestarte en este momento."
+        },
+        {
+          "speaker": "PROTAGONISTA",
+          "rawText": "Qué lástima. Bueno, dormiré en el auto. Ni la grúa me atiende.",
+          "cues": [],
+          "text": "Qué lástima. Bueno, dormiré en el auto. Ni la grúa me atiende."
+        },
+        {
+          "speaker": "SEÑORA",
+          "rawText": "Mañana viene mi hijo, y él seguro tiene con qué ayudarte. Si querés, esperalo.",
+          "cues": [],
+          "text": "Mañana viene mi hijo, y él seguro tiene con qué ayudarte. Si querés, esperalo."
+        },
+        {
+          "speaker": "PROTAGONISTA",
+          "rawText": "Si no le molesta, sí. Muchas gracias.",
+          "cues": [],
+          "text": "Si no le molesta, sí. Muchas gracias."
+        },
+        {
+          "speaker": "SEÑORA",
+          "rawText": "¿Sabés qué? T engo dos habitaciones arriba. T e puedo prestar una por esta noche. Vas a estar mejor que en el auto.",
+          "cues": [],
+          "text": "¿Sabés qué? Tengo dos habitaciones arriba. Te puedo prestar una por esta noche. Vas a estar mejor que en el auto."
+        },
+        {
+          "speaker": "PROTAGONISTA",
+          "rawText": "¿En serio? Se lo agradezco muchísimo.",
+          "cues": [],
+          "text": "¿En serio? Se lo agradezco muchísimo."
+        },
+        {
+          "speaker": "SEÑORA",
+          "rawText": "Vení, te muestro.",
+          "cues": [],
+          "text": "Vení, te muestro."
+        }
+      ],
+      "fullSceneText": "Disculpas, la rueda y la promesa del hijoENTRADA · CONVERSACIÓN\nLa mujer lo reta por querer entrar sin permiso. Él se disculpa y explica que golpeó dos veces y nadie\nrespondió. Ella insiste, enojada, en que eso no le da derecho a abrir.\nEl protagonista cuenta que venía de vacaciones, pinchó la rueda y no tiene gato ni herramientas. La señora\nse tranquiliza: pensó que quería robarle. Dice que no tiene herramientas disponibles ahora.\nEl protagonista responde que puede pasar la noche en su auto; tampoco consiguió que lo atendiera una\ngrúa. Ella explica que mañana llega su hijo y seguramente sí tenga herramientas. Luego piensa unos\nsegundos y le ofrece una de sus dos habitaciones para no dormir incómodo en el vehículo.\nDIÁLOGO SUGERIDO · TONO ARGENTINO\nPROTAGONISTA Perdón, señora. T oqué varias veces y no me atendió nadie.\nSEÑORA ¿Y por eso entrás? ¡Me pegaste un susto! ¡Pensé que me venías a robar!\nPROTAGONISTA Tiene razón, disculpe. Se me pinchó una rueda. T engo auxilio, pero no tengo un gato\nni las herramientas para cambiarla.\nSEÑORA Ah, bueno... Ahora entiendo. Pero acá no tengo nada para prestarte en este momento.\nPROTAGONISTA Qué lástima. Bueno, dormiré en el auto. Ni la grúa me atiende.\nSEÑORA Mañana viene mi hijo, y él seguro tiene con qué ayudarte. Si querés, esperalo.\nPROTAGONISTA Si no le molesta, sí. Muchas gracias.\nSEÑORA ¿Sabés qué? T engo dos habitaciones arriba. T e puedo prestar una por esta noche. Vas a estar\nmejor que en el auto.\nPROTAGONISTA ¿En serio? Se lo agradezco muchísimo.\nSEÑORA Vení, te muestro.\nImagen y sonido: El enojo pasa a una amabilidad extraña.\nMISIÓN / OBJETIVO EN PANTALLA\nAceptar la ayuda y seguir a la anciana.\nCONDICIÓN PARA AVANZAR\nAmbos llegan al pasillo de dormitorios."
+    },
+    {
+      "number": 6,
+      "id": "beds",
+      "title": "Habitación y cama",
+      "sourceStartPage": 6,
+      "objective": "Elegir1de2, preparar1cama, salir",
+      "completion": "Cama preparada Y salió",
+      "notes": "Otro dormitorio sin usar. Señora baja cocina mate. No pedir reunión N>1.",
+      "dialogue": [
+        {
+          "speaker": "SEÑORA",
+          "rawText": "Estas son las habitaciones. Elegí la que más te guste. Vas a tener que prepararte la cama, porque te dejé las sábanas encima del colchón.",
+          "cues": [],
+          "text": "Estas son las habitaciones. Elegí la que más te guste. Vas a tener que prepararte la cama, porque te dejé las sábanas encima del colchón."
+        },
+        {
+          "speaker": "PROTAGONISTA",
+          "rawText": "No se preocupe, yo la hago.",
+          "cues": [],
+          "text": "No se preocupe, yo la hago."
+        },
+        {
+          "speaker": "SEÑORA",
+          "rawText": "Cualquier cosa estoy en la cocina tomando unos mates.",
+          "cues": [],
+          "text": "Cualquier cosa estoy en la cocina tomando unos mates."
+        },
+        {
+          "speaker": "PROTAGONISTA",
+          "rawText": "Dale, gracias por todo.",
+          "cues": [],
+          "text": "Dale, gracias por todo."
+        }
+      ],
+      "fullSceneText": "La habitación y la camaPLANTA ALTA\nLa señora le muestra las mismas dos habitaciones, pero él elige solo una. Ella aclara que la cama está sin\narmar: hay colchón y sábanas encima.\nLe dice que estará abajo, en la cocina, tomando unos mates. Se despiden. El jugador entra en el cuarto\nelegido, interactúa con las sábanas, espera unos segundos y la cama cambia automáticamente al estado de\ncama preparada. Luego recibe el objetivo de salir del dormitorio.\nDIÁLOGO SUGERIDO · TONO ARGENTINO\nSEÑORA Estas son las habitaciones. Elegí la que más te guste. Vas a tener que prepararte la cama,\nporque te dejé las sábanas encima del colchón.\nPROTAGONISTA No se preocupe, yo la hago.\nSEÑORA Cualquier cosa estoy en la cocina tomando unos mates.\nPROTAGONISTA Dale, gracias por todo.\nImagen y sonido: La habitación sin elegir permanece sin usar.\nMISIÓN / OBJETIVO EN PANTALLA\nElegir uno de los dos dormitorios.\nPreparar la cama.\nSalir al pasillo.\nCONDICIÓN PARA AVANZAR\nLa cama se preparó y el jugador salió.\nNota de diseño: No tiene sentido pedir “que estén todos” porque hay un único jugador. La interacción y los tiempos de\nespera sí se conservan."
+    },
+    {
+      "number": 7,
+      "id": "luggage",
+      "title": "Valijas del auto",
+      "sourceStartPage": 7,
+      "objective": "Equipaje auto→cuarto→living",
+      "completion": "Equipaje guardado Y objetivo cocina habilitado",
+      "notes": "Primero valijas; no paralelizar con otras tareas en modo individual.",
+      "dialogue": [
+        {
+          "speaker": "PROTAGONISTA",
+          "rawText": "Antes de instalarme, mejor traigo las valijas del auto.",
+          "cues": [],
+          "text": "Antes de instalarme, mejor traigo las valijas del auto."
+        },
+        {
+          "speaker": "PROTAGONISTA",
+          "rawText": "Listo, ya dejé todo. Me muero de sed... Voy a ver si la señora tiene agua.",
+          "cues": [],
+          "text": "Listo, ya dejé todo. Me muero de sed... Voy a ver si la señora tiene agua."
+        }
+      ],
+      "fullSceneText": "Las valijas del autoPASILLO → AUTO → CUARTO → LIVING\nPara adaptar el reparto de tareas, el protagonista se dice que primero irá a buscar el equipaje. Baja al auto, \nagarra las valijas, vuelve arriba y las deja en la habitación que eligió. Se le muestra la misión de volver al\nliving.\nAl llegar al living, se activa el siguiente objetivo: pedir algo para tomar en la cocina.\nDIÁLOGO SUGERIDO · TONO ARGENTINO\nPROTAGONISTA Antes de instalarme, mejor traigo las valijas del auto.\nPROTAGONISTA Listo, ya dejé todo. Me muero de sed... Voy a ver si la señora tiene agua.\nImagen y sonido: Se mantiene el mismo recorrido físico y no se inventa otro personaje.\nMISIÓN / OBJETIVO EN PANTALLA\nRecoger valijas del auto; subirlas al dormitorio; regresar al living.\nCONDICIÓN PARA AVANZAR\nEquipaje guardado. Se habilitó el objetivo de la cocina."
+    },
+    {
+      "number": 8,
+      "id": "kitchen_fridge",
+      "title": "Heladera y screamer",
+      "sourceStartPage": 7,
+      "objective": "Hablar, escoger1de5, beber, cerrar, charla, living",
+      "completion": "Regreso living tras beber",
+      "notes": "Anciana sentada mira, permiso, bebida, cierre revela detrás puerta, charla vacaciones/dificultadcaminar/comer más tarde.",
+      "dialogue": [
+        {
+          "speaker": "SEÑORA",
+          "rawText": "¿Qué necesitás, querido?",
+          "cues": [],
+          "text": "¿Qué necesitás, querido?"
+        },
+        {
+          "speaker": "PROTAGONISTA",
+          "rawText": "Disculpe, ¿tiene algo para tomar?",
+          "cues": [],
+          "text": "Disculpe, ¿tiene algo para tomar?"
+        },
+        {
+          "speaker": "SEÑORA",
+          "rawText": "Agarrá lo que quieras de la heladera. T engo varias bebidas. Sentite como en tu casa.",
+          "cues": [],
+          "text": "Agarrá lo que quieras de la heladera. Tengo varias bebidas. Sentite como en tu casa."
+        },
+        {
+          "speaker": "SEÑORA",
+          "rawText": "[DETRÁS DE LA PUERTA] ¿No querés un mate mejor?",
+          "cues": [
+            "DETRÁS DE LA PUERTA"
+          ],
+          "text": "¿No querés un mate mejor?"
+        },
+        {
+          "speaker": "PROTAGONISTA",
+          "rawText": "¡Uh, qué susto! No, muchas gracias. Con esto estoy bien.",
+          "cues": [],
+          "text": "¡Uh, qué susto! No, muchas gracias. Con esto estoy bien."
+        },
+        {
+          "speaker": "SEÑORA",
+          "rawText": "¿Y de dónde venís?",
+          "cues": [],
+          "text": "¿Y de dónde venís?"
+        },
+        {
+          "speaker": "PROTAGONISTA",
+          "rawText": "De Escobar. Estoy yendo de vacaciones a Bariloche.",
+          "cues": [],
+          "text": "De Escobar. Estoy yendo de vacaciones a Bariloche."
+        },
+        {
+          "speaker": "SEÑORA",
+          "rawText": "Ah, qué lindo. Conocí ese lugar hace unos años. Ahora no puedo viajar tanto, me cuesta caminar, pero me alegra que puedas ir.",
+          "cues": [],
+          "text": "Ah, qué lindo. Conocí ese lugar hace unos años. Ahora no puedo viajar tanto, me cuesta caminar, pero me alegra que puedas ir."
+        },
+        {
+          "speaker": "PROTAGONISTA",
+          "rawText": "Sí, bueno. Voy a terminar de acomodarme.",
+          "cues": [],
+          "text": "Sí, bueno. Voy a terminar de acomodarme."
+        },
+        {
+          "speaker": "SEÑORA",
+          "rawText": "Dale. Después te aviso para comer algo.",
+          "cues": [],
+          "text": "Dale. Después te aviso para comer algo."
+        },
+        {
+          "speaker": "PROTAGONISTA",
+          "rawText": "Muchas gracias.",
+          "cues": [],
+          "text": "Muchas gracias."
+        }
+      ],
+      "fullSceneText": "La heladera y el screamerCOCINA\nEntra a la cocina y encuentra a la anciana sentada, tomando mate y mirándolo fijamente. Ella pregunta qué\nnecesita. Él pide una bebida y ella lo invita a elegir lo que quiera de la heladera.\nAl abrir hay cinco bebidas. Elige una, la toma y, cuando cierra la heladera, se topa inesperadamente con la\nseñora detrás de la puerta. Se oye un screamer fuerte; ella, con total calma, ofrece un mate.\nLe pregunta de dónde viene: de Escobar, con destino tentativo Bariloche. Ella comenta que visitó ese lugar\naños atrás, pero ahora camina con dificultad y sale poco. Él le agradece y dice que va a seguir\nacomodándose; ella promete avisarle más tarde para comer.\nDIÁLOGO SUGERIDO · TONO ARGENTINO\nSEÑORA ¿Qué necesitás, querido?\nPROTAGONISTA Disculpe, ¿tiene algo para tomar?\nSEÑORA Agarrá lo que quieras de la heladera. T engo varias bebidas. Sentite como en tu casa.\nSEÑORA [DETRÁS DE LA PUERTA] ¿No querés un mate mejor?\nPROTAGONISTA ¡Uh, qué susto! No, muchas gracias. Con esto estoy bien.\nSEÑORA ¿Y de dónde venís?\nPROTAGONISTA De Escobar. Estoy yendo de vacaciones a Bariloche.\nSEÑORA Ah, qué lindo. Conocí ese lugar hace unos años. Ahora no puedo viajar tanto, me cuesta\ncaminar, pero me alegra que puedas ir.\nPROTAGONISTA Sí, bueno. Voy a terminar de acomodarme.\nSEÑORA Dale. Después te aviso para comer algo.\nPROTAGONISTA Muchas gracias.\nImagen y sonido: Mismo susto de heladera que en el modo cooperativo.\nMISIÓN / OBJETIVO EN PANTALLA\nHablar con la señora.\nElegir y tomar una de las cinco bebidas.\nCerrar la heladera; completar el susto y el diálogo.\nVolver al living.\nCONDICIÓN PARA AVANZAR\nEl protagonista llegó al living tras beber."
+    },
+    {
+      "number": 9,
+      "id": "bathroom",
+      "title": "Baño y golpe ventana",
+      "sourceStartPage": 8,
+      "objective": "Inodoro, susto, terminar, higiene, living",
+      "completion": "Interacción termina Y llegó living",
+      "notes": "Opcional recomendado enPDF, usuario pide conservar todas escenas: incluir por defecto. Sin amenaza/ataque.",
+      "dialogue": [
+        {
+          "speaker": "PROTAGONISTA",
+          "rawText": "Bueno, voy al baño y después veo qué hago.",
+          "cues": [],
+          "text": "Bueno, voy al baño y después veo qué hago."
+        },
+        {
+          "speaker": "SONIDO",
+          "rawText": "¡PUM! [golpe en la ventana]",
+          "cues": [
+            "golpe en la ventana"
+          ],
+          "text": "¡PUM! "
+        },
+        {
+          "speaker": "PROTAGONISTA",
+          "rawText": "¡Uy, me cagué todo! Qué fue eso... Mejor me voy de acá.",
+          "cues": [],
+          "text": "¡Uy, me cagué todo! Qué fue eso... Mejor me voy de acá."
+        }
+      ],
+      "fullSceneText": "El baño y el golpe en la ventanaBAÑO · ADAPTACIÓN OPCIONAL RECOMENDADA\nEn el guion multijugador la escena del baño ocurre solo cuando hay cuatro participantes, porque uno recibe\nesa tarea. Para no perder la escena en el modo individual, aquí se propone que, tras beber algo, el\nprotagonista se dirija al baño.\nSe sienta en el inodoro. Mientras hace sus necesidades, algo golpea fuertemente la ventana y provoca un\nmini susto. No ocurre nada más. Él se sobresalta, termina, se limpia, se lava las manos y vuelve al living.\nEsta es la única reubicación importante en el modo individual: no modifica los hechos, solo hace posible\nque el mismo jugador vea el evento.\nDIÁLOGO SUGERIDO · TONO ARGENTINO\nPROTAGONISTA Bueno, voy al baño y después veo qué hago.\nSONIDO ¡PUM! [golpe en la ventana]\nPROTAGONISTA ¡Uy, me cagué todo! Qué fue eso... Mejor me voy de acá.\nImagen y sonido: Mini screamer sonoro, sin aparición visible ni ataque.\nMISIÓN / OBJETIVO EN PANTALLA\nUsar el baño y vivir el golpe en la ventana.\nT erminar, lavarse las manos y regresar al living.\nCONDICIÓN PARA AVANZAR\nT erminó la interacción y el personaje llegó al living.\nNota de diseño: Si preferís que el baño sea exclusivo de partidas de cuatro, esta escena se puede omitir del modo individual\nsin afectar la trama central."
+    },
+    {
+      "number": 10,
+      "id": "no_signal",
+      "title": "Celular sin señal",
+      "sourceStartPage": 9,
+      "objective": "Volverliving y revisar teléfono",
+      "completion": "Mensaje sin señal se reproduce",
+      "notes": "Pensamiento vozalta reemplaza amigos. Intentar grúa.",
+      "dialogue": [
+        {
+          "speaker": "PROTAGONISTA",
+          "rawText": "Bueno... ¿Y ahora? Capaz que puedo intentar otra vez con una grúa.",
+          "cues": [],
+          "text": "Bueno... ¿Y ahora? Capaz que puedo intentar otra vez con una grúa."
+        },
+        {
+          "speaker": "PROTAGONISTA",
+          "rawText": "No puede ser... No tengo señal. Estoy en el medio de la nada.",
+          "cues": [],
+          "text": "No puede ser... No tengo señal. Estoy en el medio de la nada."
+        }
+      ],
+      "fullSceneText": "El celular sin señalLIVING · PERSONA SOLA\nDe vuelta en el living, el protagonista se pregunta qué hacer con la rueda y la mañana siguiente. Se le ocurre\nintentar llamar una grúa de nuevo. Saca el celular y descubre que no tiene señal.\nNo hace falta una conversación entre amigos: el personaje piensa en voz alta para que el jugador comprenda\nel mismo problema.\nDIÁLOGO SUGERIDO · TONO ARGENTINO\nPROTAGONISTA Bueno... ¿Y ahora? Capaz que puedo intentar otra vez con una grúa.\nPROTAGONISTA No puede ser... No tengo señal. Estoy en el medio de la nada.\nImagen y sonido: Pequeña pausa silenciosa antes de la llegada de la señora.\nMISIÓN / OBJETIVO EN PANTALLA\nVolver al living y revisar el teléfono.\nCONDICIÓN PARA AVANZAR\nSe reproduce el mensaje “Sin señal”."
+    },
+    {
+      "number": 11,
+      "id": "barbecue_offer",
+      "title": "Asado y final disponible",
+      "sourceStartPage": 10,
+      "objective": "Escuchar y aceptar",
+      "completion": "Anciana sube habitación",
+      "notes": "Mismo final: asado/ensalada/patio, ella enferma descansa; NO comenzar cocinar.",
+      "dialogue": [
+        {
+          "speaker": "SEÑORA",
+          "rawText": "Che, tengo un asado congelado. ¿No querés que lo saque para que comamos?",
+          "cues": [],
+          "text": "Che, tengo un asado congelado. ¿No querés que lo saque para que comamos?"
+        },
+        {
+          "speaker": "PROTAGONISTA",
+          "rawText": "Uh, sí, estaría buenísimo.",
+          "cues": [],
+          "text": "Uh, sí, estaría buenísimo."
+        },
+        {
+          "speaker": "SEÑORA",
+          "rawText": "Yo hoy me siento medio enferma y no estoy para cocinar. Pero tenés todo en el patio para hacerlo y en la cocina hay cosas para la ensalada.",
+          "cues": [],
+          "text": "Yo hoy me siento medio enferma y no estoy para cocinar. Pero tenés todo en el patio para hacerlo y en la cocina hay cosas para la ensalada."
+        },
+        {
+          "speaker": "SEÑORA",
+          "rawText": "Si querés, lo preparás. Yo me acuesto un rato; cuando esté listo me avisás y bajo a comer con vos.",
+          "cues": [],
+          "text": "Si querés, lo preparás. Yo me acuesto un rato; cuando esté listo me avisás y bajo a comer con vos."
+        },
+        {
+          "speaker": "PROTAGONISTA",
+          "rawText": "Dale, señora. Yo me encargo. Muchas gracias.",
+          "cues": [],
+          "text": "Dale, señora. Yo me encargo. Muchas gracias."
+        },
+        {
+          "speaker": "SEÑORA",
+          "rawText": "Bueno, después me avisás.",
+          "cues": [],
+          "text": "Bueno, después me avisás."
+        }
+      ],
+      "fullSceneText": "El asado y el final de la historia disponibleLIVING · LA SEÑORA APARECE\nEn cuanto menciona que no hay señal, la anciana aparece y propone una comida: tiene un asado congelado,\ningredientes para ensalada en la cocina y los elementos para cocinar afuera, en el patio.\nElla cuenta que hoy se siente enferma y no puede ponerse a hacer el asado; subirá a su habitación a\ndescansar. Si él quiere prepararlo, que le avise cuando esté listo y ella bajará a comer con él.\nEl protagonista acepta agradecido. La anciana sube y él queda solo en el living. Ahí concluye esta\nadaptación, en el mismo punto que el documento principal. No se empieza a cocinar en el guion disponible.\nDIÁLOGO SUGERIDO · TONO ARGENTINO\nSEÑORA Che, tengo un asado congelado. ¿No querés que lo saque para que comamos?\nPROTAGONISTA Uh, sí, estaría buenísimo.\nSEÑORA Yo hoy me siento medio enferma y no estoy para cocinar. Pero tenés todo en el patio para\nhacerlo y en la cocina hay cosas para la ensalada.\nSEÑORA Si querés, lo preparás. Yo me acuesto un rato; cuando esté listo me avisás y bajo a comer con\nvos.\nPROTAGONISTA Dale, señora. Yo me encargo. Muchas gracias.\nSEÑORA Bueno, después me avisás.\nImagen y sonido: La aparición es repentina y genera inquietud, sin necesidad de un screamer extra.\nMISIÓN / OBJETIVO EN PANTALLA\nEscuchar el ofrecimiento y aceptarlo.\nCONDICIÓN PARA AVANZAR\nLa anciana subió a su habitación. Fin del tramo escrito."
+    }
+  ]
+}

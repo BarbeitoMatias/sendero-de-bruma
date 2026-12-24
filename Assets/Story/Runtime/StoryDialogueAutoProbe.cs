@@ -1,0 +1,38 @@
+#if UNITY_EDITOR
+using System;using System.IO;using System.Linq;using System.Collections;using System.Collections.Generic;using System.Reflection;using UnityEngine;
+namespace Sendero.Story {
+ public sealed class StoryDialogueAutoProbe:MonoBehaviour {
+  [Serializable]class PhraseSeen {public int scene,line,phrase;public string text;public bool player,fullyRevealed;public float readableSeconds;}
+  [Serializable]class Report {public bool finished,passed;public string error,scope="Real Unity Play, normal cadence without E/Confirm for dialogue. Authored conversations prepared using director Talk; queue test alone accelerated. No complete manual or Internet claim.";public List<string> checks=new List<string>();public List<PhraseSeen> phrases=new List<PhraseSeen>();public float minimumReadableSeconds=999;}
+  const BindingFlags Flags=BindingFlags.Instance|BindingFlags.NonPublic;
+  StoryDirector d;SenderoIronbarkDialogue ui;Report report=new Report();string path;System.Collections.IList conversations;
+  IEnumerator Start(){path=Path.Combine(Application.dataPath,"../Evidence/dialogue-auto-play.json");d=StoryDirector.Instance;ui=d.bindings.dialogue;conversations=(System.Collections.IList)typeof(StoryDirector).GetField("conversations",Flags).GetValue(d);var stack=new Stack<IEnumerator>();stack.Push(Run());while(stack.Count>0){object value=null;try{var top=stack.Peek();if(!top.MoveNext()){stack.Pop();continue;}value=top.Current;}catch(Exception e){report.error=e.ToString();break;}if(value is IEnumerator nested)stack.Push(nested);else yield return value;}report.finished=true;report.passed=string.IsNullOrEmpty(report.error);Save();}
+  IEnumerator Run(){Need(d.StartStory(StoryMode.Solo),"Solo start");d.verificationLineSeconds=0;Need(!d.waitForDialogueInput,"Scene must default to automatic");yield return null;
+   Prepare(StoryPhase.Tasks);var c=Talk(6,0,3,"",0);yield return Watch(c,false,"dialogue-auto-npc","dialogue-auto-protagonist");Check("All NPC phrases finish before automatic protagonist answer; following NPC turn follows the entire reply. No option/E/Confirm used; text fully revealed plus reading hold each time.");
+   Prepare(StoryPhase.Breakdown);c=Talk(2,0,1,"breakdown",0);d.State.step=1;yield return Watch(c,false);Need(d.State.phase==StoryPhase.Detour,"Callback missing after final puncture phrase");Check("Puncture thought split by authored punctuation; end callback only after all phrases, not first phrase.");
+   Prepare(StoryPhase.Travel);d.State.radioFinished=false;typeof(StoryDirector).GetMethod("PauseRadio",Flags).Invoke(d,null);c=Talk(1,0,1,"radio",-1);yield return Watch(c,true);Need(d.State.radioFinished&&!RadioPaused,"Radio callback/resume did not wait for final phrase");Check("Radio notice shown phrase by phrase with station paused throughout the notice, then resumed after the last phrase.");
+   Prepare(StoryPhase.Tasks);d.verificationLineSeconds=.15f;var first=Talk(2,0,1,"",-1);var second=Talk(6,1,2,"",-1);yield return new WaitForSecondsRealtime(.22f);Need(first.active&&second.active&&second.age==0,"Hidden shared dialogue consumed reading time");float deadline=Time.unscaledTime+5;while(first.active&&Time.unscaledTime<deadline){Need(second.age==0&&second.active,"Queued dialogue advanced hidden");yield return null;}Need(!first.active,"First queue head failed to finish");while(second.active&&Time.unscaledTime<deadline)yield return null;Need(!second.active,"Queued dialogue failed to resume");Check("Two shared conversations remain ordered; hidden queue head does not age or fire early.");
+   Prepare(StoryPhase.Tasks);d.verificationLineSeconds=0;var shared=Talk(6,0,1,"",-1);yield return new WaitForSecondsRealtime(.6f);Need(shared.age>.5f,"Shared test did not age");var personal=Talk(6,1,2,"",0);yield return new WaitForSecondsRealtime(.15f);Need(shared.age==0&&personal.age>0,"Interrupted shared dialogue retained elapsed writing time");Check("A personal interruption resets hidden shared reading time so a restarted presentation cannot be cut short.");
+   Prepare(StoryPhase.Tasks);d.waitForDialogueInput=true;c=Talk(6,1,2,"",0);yield return Wait(()=>ui.IsResponse,2,"Manual response option");yield return new WaitForSecondsRealtime(.2f);Need(!c.responseSpoken,"Manual option expired");ui.Confirm();yield return Wait(()=>c.responseSpoken&&!ui.IsResponse,2,"Manual reply spoken");Need(c.line==1&&c.active,"Manual reply skipped");yield return new WaitForSecondsRealtime(4);Need(c.active,"Manual turn expired while reading");d.waitForDialogueInput=false;yield return null;yield return null;yield return Watch(c,false);Check("Manual setting remains usable; choosing a reply speaks it. Returning to automatic resets reading time and finishes the same turn.");
+  }
+  IEnumerator Watch(StoryConversation c,bool radio,string npcCapture="",string playerCapture=""){
+   int previous=-1;PhraseSeen row=null;float fullAt=-1,deadline=Time.unscaledTime+100;bool npcShot=false,playerShot=false;int observed=0;
+   while(c.active&&Time.unscaledTime<deadline){int token=c.line*256+c.phrase;if(token!=previous){if(row!=null)FinishRow(row,fullAt);previous=token;row=new PhraseSeen{scene=c.scene,line=c.line,phrase=c.phrase,text=d.ConversationText(c),player=c.responseSpoken};report.phrases.Add(row);fullAt=-1;observed++;Save();}
+    // Director may update just after this coroutine. Check a phrase only when its UI is presented.
+    if(ui.CurrentText==row.text&&!ui.IsResponse){Need(!ui.choiceAvailable&&ui.optionPanel.alpha==0,"Automatic dialogue displayed a response button");if(ui.IsFullyRevealed&&fullAt<0){fullAt=Time.unscaledTime;row.fullyRevealed=true;}}
+    if(radio)Need(RadioPaused,"Station resumed in the middle of radio phrases");
+    if(row.fullyRevealed&&!row.player&&!npcShot&&!string.IsNullOrEmpty(npcCapture)){ScreenCapture.CaptureScreenshot(Path.Combine(Application.dataPath,"../Evidence/"+npcCapture+".png"));npcShot=true;}
+    if(row.fullyRevealed&&row.player&&!playerShot&&!string.IsNullOrEmpty(playerCapture)){ScreenCapture.CaptureScreenshot(Path.Combine(Application.dataPath,"../Evidence/"+playerCapture+".png"));playerShot=true;}
+    int oldLine=c.line,oldPhrase=c.phrase;d.ReceiveCommand(0,"advance",c.key,d.ConversationCommandValue(c));Need(c.line==oldLine&&c.phrase==oldPhrase,"Manual packet skipped automatic text");yield return null;
+   }
+   Need(!c.active,"Automatic dialogue timed out");if(row!=null)FinishRow(row,fullAt);Need(observed>0,"No phrases observed");
+  }
+  void FinishRow(PhraseSeen row,float fullAt){Need(row.fullyRevealed&&fullAt>=0,"Phrase skipped before typewriter finished: "+row.text);row.readableSeconds=Time.unscaledTime-fullAt;report.minimumReadableSeconds=Mathf.Min(report.minimumReadableSeconds,row.readableSeconds);Need(row.readableSeconds>=1.1f,"Insufficient reading hold: "+row.readableSeconds+" "+row.text);Save();}
+  bool RadioPaused=>(bool)typeof(StoryDirector).GetField("radioPaused",Flags).GetValue(d);
+  void Prepare(StoryPhase phase){conversations.Clear();ui.Hide();d.State.phase=phase;d.State.step=0;}
+  StoryConversation Talk(int scene,int start,int end,string after,int owner)=>(StoryConversation)typeof(StoryDirector).GetMethod("Talk",Flags).Invoke(d,new object[]{scene,start,end,after,owner});
+  IEnumerator Wait(Func<bool> predicate,float seconds,string label){float end=Time.unscaledTime+seconds;while(!predicate()&&Time.unscaledTime<end)yield return null;Need(predicate(),label);}
+  void Need(bool value,string message){if(!value)throw new Exception(message);}void Check(string text){report.checks.Add(text);Save();}void Save(){File.WriteAllText(path,JsonUtility.ToJson(report,true));}
+ }
+}
+#endif
