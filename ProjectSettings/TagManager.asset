@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Clickable
+  - Fence
+  - IntroSubTexts
+  - DialogueCam
+  - NPC Text
+  - PickupItem
+  - Bag
+  - Flashlight
+  - Binoculars
+  - Matchbox
+  - Gas
+  - Wood
+  - Anemometer
+  - Compass
+  - Salt
+  - Napkin
+  - Pepper
+  - Ketchup
+  - Fire
+  - RV
+  - Zombie
+  - Spark
+  - Dust
+  - Spray
+  - Mug
+  - Bucket
+  - Casserole
+  - FridgeFood
+  - Box
+  - SteamManager
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - PostProcessing
+  - RV
+  - IgnorePlayer
+  - Chars
+  - OnlyPlayer
+  - UIObject3D
+  - Gas
+  - Floor
+  - No Post
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - SenderoPlayerShadow
+  - B1 Exterior Paint
+  - B1 Cabin Interior
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Cursor
+    uniqueID: 2845692075
+    locked: 0

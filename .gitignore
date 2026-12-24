@@ -1,0 +1,39 @@
+# Archivos de Unity que se regeneran al abrir el proyecto.
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild/
+/[Bb]uilds/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/.vs/
+/.vscode/
+/.idea/
+/*.csproj
+/*.sln
+/*.suo
+/*.user
+/*.pidb
+/*.booproj
+/*.opendb
+/*.VC.db
+
+# Copias históricas y órdenes locales del asistente. No son dependencias del juego.
+/Evidence/
+
+# Credenciales y configuración privada.
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.keystore
+*.jks
+*.mobileprovision
+credentials.json
+service-account*.json
+auth.json
+.DS_Store
+Thumbs.db

@@ -1,0 +1,15 @@
+# Preserve exact bytes, including Unity GUIDs and serialized resources.
+* -text
+*.cs diff=csharp
+*.png filter=lfs diff=lfs merge=lfs -text
+*.jpg filter=lfs diff=lfs merge=lfs -text
+*.jpeg filter=lfs diff=lfs merge=lfs -text
+*.fbx filter=lfs diff=lfs merge=lfs -text
+*.ogg filter=lfs diff=lfs merge=lfs -text
+*.wav filter=lfs diff=lfs merge=lfs -text
+*.ttf filter=lfs diff=lfs merge=lfs -text
+*.otf filter=lfs diff=lfs merge=lfs -text
+*.webm filter=lfs diff=lfs merge=lfs -text
+"Assets/B1Vehicle/Original/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Housing_UV_Wear.asset" filter=lfs diff=lfs merge=lfs -text
+"Assets/Scenes/First Scene.unity" filter=lfs diff=lfs merge=lfs -text
+"Assets/ScratchCabin/Lighting/Color0.texture2D" filter=lfs diff=lfs merge=lfs -text
