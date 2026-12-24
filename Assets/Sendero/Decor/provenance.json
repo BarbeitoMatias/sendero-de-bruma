@@ -1,0 +1,84 @@
+{
+    "sources": [
+        {
+            "key": "Tranquera",
+            "scene": "Ironbark/Trail Start",
+            "path": "TRAIL GATE",
+            "prefab": "Assets/Sendero/Decor/Tranquera.prefab"
+        },
+        {
+            "key": "Cerco",
+            "scene": "Ironbark/Trail Start",
+            "path": "Fence & Signs/Fence_1_1 (4)",
+            "prefab": "Assets/Sendero/Decor/Cerco.prefab"
+        },
+        {
+            "key": "Cartel advertencia",
+            "scene": "Ironbark/Trail Start",
+            "path": "Old Scene Stuff/Barriers & Signs/warning_sign",
+            "prefab": "Assets/Sendero/Decor/Cartel advertencia.prefab"
+        },
+        {
+            "key": "Cartel sendero",
+            "scene": "Ironbark/Trail Start",
+            "path": "Misc Boards/Trail_Blue_Sign (1)",
+            "prefab": "Assets/Sendero/Decor/Cartel sendero.prefab"
+        },
+        {
+            "key": "Cartel no estacionar",
+            "scene": "Ironbark/Trail Start",
+            "path": "Fence & Signs/NO PARKING SIGNS (1)",
+            "prefab": "Assets/Sendero/Decor/Cartel no estacionar.prefab"
+        },
+        {
+            "key": "Roca",
+            "scene": "Ironbark/Watchtower",
+            "path": "Outside Tower/Rocks/Rock_05",
+            "prefab": "Assets/Sendero/Decor/Roca.prefab"
+        },
+        {
+            "key": "Roca baja",
+            "scene": "Ironbark/Watchtower",
+            "path": "Outside Tower/Rocks/Rock_03",
+            "prefab": "Assets/Sendero/Decor/Roca baja.prefab"
+        },
+        {
+            "key": "Barril oxidado",
+            "scene": "Scratch Creek/Parsonage",
+            "path": "Cabaña principal · Scratch Creek (Parsonage)/Basement/BasementPropsHouse/SM_BarrelA (1)",
+            "prefab": "Assets/Sendero/Decor/Barril oxidado.prefab"
+        },
+        {
+            "key": "Barril viejo",
+            "scene": "Scratch Creek/Parsonage",
+            "path": "Cabaña principal · Scratch Creek (Parsonage)/Basement/BasementPropsHouse/SM_BarrelB",
+            "prefab": "Assets/Sendero/Decor/Barril viejo.prefab"
+        },
+        {
+            "key": "Pallet",
+            "scene": "Scratch Creek/Parsonage",
+            "path": "Cabaña principal · Scratch Creek (Parsonage)/Basement/BasementPropsHouse/SM_Pallet",
+            "prefab": "Assets/Sendero/Decor/Pallet.prefab"
+        },
+        {
+            "key": "Balde",
+            "scene": "Scratch Creek/Parsonage",
+            "path": "Cabaña principal · Scratch Creek (Parsonage)/Basement/BasementPropsHouse/SM_Bucket",
+            "prefab": "Assets/Sendero/Decor/Balde.prefab"
+        },
+        {
+            "key": "Bolsa",
+            "scene": "Scratch Creek/Parsonage",
+            "path": "Cabaña principal · Scratch Creek (Parsonage)/Basement/BasementPropsHouse/SM_TrashbagB",
+            "prefab": "Assets/Sendero/Decor/Bolsa.prefab"
+        },
+        {
+            "key": "Garrafa",
+            "scene": "Scratch Creek/Parsonage",
+            "path": "Cabaña principal · Scratch Creek (Parsonage)/Basement/BasementPropsHouse/SM_PropaneTank_01",
+            "prefab": "Assets/Sendero/Decor/Garrafa.prefab"
+        }
+    ],
+    "placements": [],
+    "origin": "Original recovered Ironbark and Scratch Creek art. New layout and runtime behaviours."
+}

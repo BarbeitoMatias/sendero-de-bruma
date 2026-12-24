@@ -1,0 +1,13 @@
+// New optional darkness preset. Runtime values/material clones restored on disable.
+using UnityEngine;using UnityEngine.UI;using UnityEngine.EventSystems;
+public sealed class SenderoNightToggle:MonoBehaviour {
+ public enum NightMode{Original,Intense,Extreme}
+ public NightMode mode;public float ScreenExposure=>mode==NightMode.Extreme?.60f:1;
+ public Button button;public Text label;public bool intense;public Light moon;
+ float originalAmbient,originalMoon;Color originalFog,originalSky,originalEquator,originalGround;Material originalSkybox,skyInstance;bool captured;
+ void OnEnable(){if(!Application.isPlaying)return;originalAmbient=RenderSettings.ambientIntensity;originalFog=RenderSettings.fogColor;originalSky=RenderSettings.ambientSkyColor;originalEquator=RenderSettings.ambientEquatorColor;originalGround=RenderSettings.ambientGroundColor;originalMoon=moon?moon.intensity:0;originalSkybox=RenderSettings.skybox;if(originalSkybox){skyInstance=new Material(originalSkybox);RenderSettings.skybox=skyInstance;}captured=true;button.onClick.AddListener(Toggle);Apply();}
+ void Update(){if(Input.GetKeyDown(KeyCode.N)&&!SenderoJuliaGreeting.ConversationActive)Toggle();}
+ public void Toggle(){mode=(NightMode)(((int)mode+1)%3);intense=mode!=NightMode.Original;Apply();if(EventSystem.current)EventSystem.current.SetSelectedGameObject(null);}
+ void Apply(){if(!captured)return;float level=mode==NightMode.Extreme?.10f:mode==NightMode.Intense?.55f:1;RenderSettings.ambientIntensity=originalAmbient*level;RenderSettings.fogColor=originalFog*new Color(level,level,level,1);RenderSettings.ambientSkyColor=originalSky*level;RenderSettings.ambientEquatorColor=originalEquator*level;RenderSettings.ambientGroundColor=originalGround*level;if(moon)moon.intensity=originalMoon*(mode==NightMode.Extreme?.12f:mode==NightMode.Intense?.65f:1);if(skyInstance){if(skyInstance.HasProperty("_Exposure"))skyInstance.SetFloat("_Exposure",originalSkybox.GetFloat("_Exposure")*level);else if(skyInstance.HasProperty("_Tint"))skyInstance.SetColor("_Tint",originalSkybox.GetColor("_Tint")*level);}if(label)label.text=mode==NightMode.Extreme?"NOCHE: EXTREMA  [N]":mode==NightMode.Intense?"NOCHE: INTENSA  [N]":"NOCHE: ORIGINAL  [N]";}
+ void OnDisable(){if(button)button.onClick.RemoveListener(Toggle);if(!captured)return;RenderSettings.ambientIntensity=originalAmbient;RenderSettings.fogColor=originalFog;RenderSettings.ambientSkyColor=originalSky;RenderSettings.ambientEquatorColor=originalEquator;RenderSettings.ambientGroundColor=originalGround;if(moon)moon.intensity=originalMoon;RenderSettings.skybox=originalSkybox;if(skyInstance)Destroy(skyInstance);captured=false;}
+}

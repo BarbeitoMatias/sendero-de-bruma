@@ -1,0 +1,698 @@
+{
+  "doors": [
+    {
+      "sourceId": 41740,
+      "path": "Doors and windows/otherROOM DOOR FRAME (2)/DoorBathroom",
+      "duration": 0.5,
+      "openEuler": {
+        "x": 0.0,
+        "y": -90.0,
+        "z": 0.0
+      },
+      "closedEuler": null,
+      "sliding": false,
+      "closedPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "openPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "openSounds": [
+        "Assets/ScratchCabin/Original/AudioClip/open1.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open2.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open3.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open4.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open5.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open6.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open7.ogg"
+      ],
+      "closeSounds": [
+        "Assets/ScratchCabin/Original/AudioClip/close1.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close2.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close3.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close4.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close5.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close6.ogg"
+      ],
+      "originalLocked": false,
+      "originalOpenable": true,
+      "useInitialPose": true
+    },
+    {
+      "sourceId": 41837,
+      "path": "Doors and windows/ROOM DOOR FRAME/ROOM DOOR",
+      "duration": 0.5,
+      "openEuler": {
+        "x": 0.0,
+        "y": -270.0,
+        "z": 0.0
+      },
+      "closedEuler": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "sliding": false,
+      "closedPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "openPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "openSounds": [
+        "Assets/ScratchCabin/Original/AudioClip/open1.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open2.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open3.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open4.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open5.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open6.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open7.ogg"
+      ],
+      "closeSounds": [
+        "Assets/ScratchCabin/Original/AudioClip/close1.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close2.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close3.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close4.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close5.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close6.ogg"
+      ],
+      "originalLocked": false,
+      "originalOpenable": false,
+      "useInitialPose": false
+    },
+    {
+      "sourceId": 41892,
+      "path": "Doors and windows/DoorWhite",
+      "duration": 0.5,
+      "openEuler": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "closedEuler": null,
+      "sliding": false,
+      "closedPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "openPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "openSounds": [
+        "Assets/ScratchCabin/Original/AudioClip/open1.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open2.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open3.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open4.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open5.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open6.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open7.ogg"
+      ],
+      "closeSounds": [
+        "Assets/ScratchCabin/Original/AudioClip/close1.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close2.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close3.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close4.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close5.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close6.ogg"
+      ],
+      "originalLocked": false,
+      "originalOpenable": false,
+      "audioFallback": "Original other wooden house door clips; this door had empty source clip arrays",
+      "useInitialPose": true
+    },
+    {
+      "sourceId": 41910,
+      "path": "Doors and windows/Julia ROOM DOOR/DoorBathroom",
+      "duration": 0.5,
+      "openEuler": {
+        "x": 0.0,
+        "y": -90.0,
+        "z": 0.0
+      },
+      "closedEuler": null,
+      "sliding": false,
+      "closedPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "openPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "openSounds": [
+        "Assets/ScratchCabin/Original/AudioClip/open1.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open2.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open3.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open4.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open5.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open6.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open7.ogg"
+      ],
+      "closeSounds": [
+        "Assets/ScratchCabin/Original/AudioClip/close1.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close2.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close3.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close4.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close5.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close6.ogg"
+      ],
+      "originalLocked": false,
+      "originalOpenable": false,
+      "useInitialPose": true
+    },
+    {
+      "sourceId": 41948,
+      "path": "Doors and windows/FrontDoorFrame/DoorMain",
+      "duration": 0.5,
+      "openEuler": {
+        "x": 0.0,
+        "y": -270.0,
+        "z": 0.0
+      },
+      "closedEuler": {
+        "x": 0.0,
+        "y": -180.0,
+        "z": 0.0
+      },
+      "sliding": false,
+      "closedPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "openPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "openSounds": [
+        "Assets/ScratchCabin/Original/AudioClip/open1.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open2.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open3.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open4.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open5.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open6.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open7.ogg"
+      ],
+      "closeSounds": [
+        "Assets/ScratchCabin/Original/AudioClip/close1.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close2.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close3.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close4.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close5.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close6.ogg"
+      ],
+      "originalLocked": false,
+      "originalOpenable": false,
+      "useInitialPose": false
+    },
+    {
+      "sourceId": 41979,
+      "path": "Doors and windows/otherROOM DOOR FRAME/DoorBathroom",
+      "duration": 0.5,
+      "openEuler": {
+        "x": 0.0,
+        "y": -90.0,
+        "z": 0.0
+      },
+      "closedEuler": null,
+      "sliding": false,
+      "closedPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "openPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "openSounds": [
+        "Assets/ScratchCabin/Original/AudioClip/open1.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open2.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open3.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open4.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open5.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open6.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open7.ogg"
+      ],
+      "closeSounds": [
+        "Assets/ScratchCabin/Original/AudioClip/close1.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close2.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close3.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close4.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close5.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close6.ogg"
+      ],
+      "originalLocked": false,
+      "originalOpenable": true,
+      "useInitialPose": true
+    },
+    {
+      "sourceId": 41993,
+      "path": "Doors and windows/BATHROOM DOOR (1)/DoorBathroom",
+      "duration": 0.5,
+      "openEuler": {
+        "x": 0.0,
+        "y": -90.0,
+        "z": 0.0
+      },
+      "closedEuler": null,
+      "sliding": false,
+      "closedPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "openPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "openSounds": [
+        "Assets/ScratchCabin/Original/AudioClip/open1.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open2.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open3.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open4.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open5.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open6.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open7.ogg"
+      ],
+      "closeSounds": [
+        "Assets/ScratchCabin/Original/AudioClip/close1.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close2.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close3.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close4.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close5.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close6.ogg"
+      ],
+      "originalLocked": false,
+      "originalOpenable": true,
+      "useInitialPose": true
+    },
+    {
+      "sourceId": 42007,
+      "path": "Doors and windows/ROOM DOOR FRAME/DoorBathroom",
+      "duration": 0.5,
+      "openEuler": {
+        "x": 0.0,
+        "y": -90.0,
+        "z": 0.0
+      },
+      "closedEuler": null,
+      "sliding": false,
+      "closedPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "openPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "openSounds": [
+        "Assets/ScratchCabin/Original/AudioClip/open1.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open2.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open3.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open4.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open5.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open6.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open7.ogg"
+      ],
+      "closeSounds": [
+        "Assets/ScratchCabin/Original/AudioClip/close1.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close2.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close3.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close4.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close5.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close6.ogg"
+      ],
+      "originalLocked": false,
+      "originalOpenable": true,
+      "useInitialPose": true
+    },
+    {
+      "sourceId": 42010,
+      "path": "Doors and windows/BasementDoorFrame/DoorBasement",
+      "duration": 0.5,
+      "openEuler": {
+        "x": 0.0,
+        "y": -90.0,
+        "z": 0.0
+      },
+      "closedEuler": null,
+      "sliding": false,
+      "closedPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "openPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "openSounds": [
+        "Assets/ScratchCabin/Original/AudioClip/open1.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open2.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open3.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open4.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open5.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open6.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open7.ogg"
+      ],
+      "closeSounds": [
+        "Assets/ScratchCabin/Original/AudioClip/close1.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close2.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close3.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close4.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close5.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close6.ogg"
+      ],
+      "originalLocked": true,
+      "originalOpenable": false,
+      "useInitialPose": true
+    },
+    {
+      "sourceId": 42046,
+      "path": "Doors and windows/otherROOM DOOR FRAME/other ROOM DOOR",
+      "duration": 0.5,
+      "openEuler": {
+        "x": 0.0,
+        "y": -270.0,
+        "z": 0.0
+      },
+      "closedEuler": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "sliding": false,
+      "closedPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "openPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "openSounds": [
+        "Assets/ScratchCabin/Original/AudioClip/open1.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open2.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open3.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open4.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open5.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open6.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open7.ogg"
+      ],
+      "closeSounds": [
+        "Assets/ScratchCabin/Original/AudioClip/close1.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close2.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close3.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close4.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close5.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close6.ogg"
+      ],
+      "originalLocked": false,
+      "originalOpenable": false,
+      "useInitialPose": false
+    },
+    {
+      "sourceId": 42093,
+      "path": "Doors and windows/otherROOM DOOR FRAME (1)/DoorBathroom",
+      "duration": 0.5,
+      "openEuler": {
+        "x": 0.0,
+        "y": -90.0,
+        "z": 0.0
+      },
+      "closedEuler": null,
+      "sliding": false,
+      "closedPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "openPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "openSounds": [
+        "Assets/ScratchCabin/Original/AudioClip/open1.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open2.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open3.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open4.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open5.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open6.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open7.ogg"
+      ],
+      "closeSounds": [
+        "Assets/ScratchCabin/Original/AudioClip/close1.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close2.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close3.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close4.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close5.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close6.ogg"
+      ],
+      "originalLocked": false,
+      "originalOpenable": true,
+      "useInitialPose": true
+    },
+    {
+      "sourceId": 42106,
+      "path": "Doors and windows/BackDoorFrame/Backdoor White",
+      "duration": 0.5,
+      "openEuler": {
+        "x": 0.0,
+        "y": -90.0,
+        "z": 0.0
+      },
+      "closedEuler": null,
+      "sliding": false,
+      "closedPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "openPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "openSounds": [
+        "Assets/ScratchCabin/Original/AudioClip/open1.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open2.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open3.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open4.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open5.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open6.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open7.ogg"
+      ],
+      "closeSounds": [
+        "Assets/ScratchCabin/Original/AudioClip/close1.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close2.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close3.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close4.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close5.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close6.ogg"
+      ],
+      "originalLocked": false,
+      "originalOpenable": false,
+      "useInitialPose": true
+    },
+    {
+      "sourceId": 42107,
+      "path": "Doors and windows/otherROOM DOOR FRAME (2)/other ROOM DOOR",
+      "duration": 0.5,
+      "openEuler": {
+        "x": 0.0,
+        "y": -270.0,
+        "z": 0.0
+      },
+      "closedEuler": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "sliding": false,
+      "closedPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "openPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "openSounds": [
+        "Assets/ScratchCabin/Original/AudioClip/open1.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open2.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open3.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open4.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open5.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open6.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open7.ogg"
+      ],
+      "closeSounds": [
+        "Assets/ScratchCabin/Original/AudioClip/close1.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close2.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close3.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close4.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close5.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close6.ogg"
+      ],
+      "originalLocked": false,
+      "originalOpenable": false,
+      "useInitialPose": false
+    },
+    {
+      "sourceId": 42149,
+      "path": "Doors and windows/otherROOM DOOR FRAME (1)/other ROOM DOOR",
+      "duration": 0.5,
+      "openEuler": {
+        "x": 0.0,
+        "y": -270.0,
+        "z": 0.0
+      },
+      "closedEuler": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "sliding": false,
+      "closedPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "openPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "openSounds": [
+        "Assets/ScratchCabin/Original/AudioClip/open1.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open2.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open3.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open4.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open5.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open6.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open7.ogg"
+      ],
+      "closeSounds": [
+        "Assets/ScratchCabin/Original/AudioClip/close1.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close2.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close3.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close4.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close5.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close6.ogg"
+      ],
+      "originalLocked": false,
+      "originalOpenable": false,
+      "useInitialPose": false
+    },
+    {
+      "sourceId": 42190,
+      "path": "Doors and windows/RoomBathroomDoorFrame/DoorRoombathroom",
+      "duration": 0.5,
+      "openEuler": {
+        "x": 0.0,
+        "y": -60.0,
+        "z": 0.0
+      },
+      "closedEuler": null,
+      "sliding": false,
+      "closedPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "openPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "openSounds": [
+        "Assets/ScratchCabin/Original/AudioClip/open1.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open2.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open3.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open4.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open5.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open6.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open7.ogg"
+      ],
+      "closeSounds": [
+        "Assets/ScratchCabin/Original/AudioClip/close1.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close2.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close3.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close4.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close5.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close6.ogg"
+      ],
+      "originalLocked": false,
+      "originalOpenable": true,
+      "useInitialPose": true
+    },
+    {
+      "sourceId": 42242,
+      "path": "Doors and windows/BATHROOM DOOR/DoorBathroom",
+      "duration": 0.5,
+      "openEuler": {
+        "x": 0.0,
+        "y": -90.0,
+        "z": 0.0
+      },
+      "closedEuler": null,
+      "sliding": false,
+      "closedPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "openPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "openSounds": [
+        "Assets/ScratchCabin/Original/AudioClip/open1.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open2.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open3.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open4.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open5.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open6.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/open7.ogg"
+      ],
+      "closeSounds": [
+        "Assets/ScratchCabin/Original/AudioClip/close1.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close2.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close3.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close4.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close5.ogg",
+        "Assets/ScratchCabin/Original/AudioClip/close6.ogg"
+      ],
+      "originalLocked": false,
+      "originalOpenable": true,
+      "useInitialPose": true
+    }
+  ],
+  "origin": "Decoded local original level6 MonoBehaviour payload, exact local poses and durations; chapter locks overridden for free exploration"
+}

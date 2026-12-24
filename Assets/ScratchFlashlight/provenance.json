@@ -1,0 +1,217 @@
+{
+  "sourcePrefab": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\GameObject\\Flashlight.prefab",
+  "resources": [
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\AnimationClip\\Walk.anim",
+      "destination": "Assets/ScratchFlashlight/Original/AnimationClip/Walk.anim",
+      "sourceSha256": "8a17f4902e67725bc782b6a6bc8c82f61bad4f1b193760952771ac5d29d4a0fc",
+      "destinationSha256": "8a17f4902e67725bc782b6a6bc8c82f61bad4f1b193760952771ac5d29d4a0fc",
+      "verifiedSourceUnchanged": true
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\Mesh\\Flashlight_02_Glass_LOD3.asset",
+      "destination": "Assets/ScratchFlashlight/Original/Mesh/Flashlight_02_Glass_LOD3.asset",
+      "sourceSha256": "7fca4bff110aa359645483cd0de9d5ab4b783ff4e1a5280f741f41b6ab0af44c",
+      "destinationSha256": "7fca4bff110aa359645483cd0de9d5ab4b783ff4e1a5280f741f41b6ab0af44c",
+      "verifiedSourceUnchanged": true
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\Mesh\\Flashlight_02_Main_LOD0.asset",
+      "destination": "Assets/ScratchFlashlight/Original/Mesh/Flashlight_02_Main_LOD0.asset",
+      "sourceSha256": "405f90fcbbcc60c5c5e5f6fab0d4a659d849077206ed712ff661821e3d04f6db",
+      "destinationSha256": "405f90fcbbcc60c5c5e5f6fab0d4a659d849077206ed712ff661821e3d04f6db",
+      "verifiedSourceUnchanged": true
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\Mesh\\Flashlight_02_Button_LOD0.asset",
+      "destination": "Assets/ScratchFlashlight/Original/Mesh/Flashlight_02_Button_LOD0.asset",
+      "sourceSha256": "226586e3367f58f14d0f1e0bae6a7541a5133cca15b57aa05fd520110e654ea1",
+      "destinationSha256": "226586e3367f58f14d0f1e0bae6a7541a5133cca15b57aa05fd520110e654ea1",
+      "verifiedSourceUnchanged": true
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\Material\\M_Flashlight_02_Glass.mat",
+      "destination": "Assets/ScratchFlashlight/Original/Material/M_Flashlight_02_Glass.mat",
+      "sourceSha256": "cfa42f49144a8eeb0b0cc91638e68907ffa7e91d296a769f26b5c468a6adec4a",
+      "destinationSha256": "e658006477298cc8c11601bd18f45b72f35821f2ca12ffd6d7fec493d268debe",
+      "verifiedSourceUnchanged": true
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\Texture2D\\FlashlightCookie.texture2D",
+      "destination": "Assets/ScratchFlashlight/Original/Texture2D/FlashlightCookie.texture2D",
+      "sourceSha256": "eff9718f0b1c25e656d6df6369c3aac7f81243b806668fbd83eaa313bdb3ca3f",
+      "destinationSha256": "42ca945fa222d23d9fdf4ddbd3377238ccf015a34966687c1265cc72faf4a47e",
+      "verifiedSourceUnchanged": true
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\Texture2D\\T_Flashlight_02_Dirty_Emission.texture2D",
+      "destination": "Assets/ScratchFlashlight/Original/Texture2D/T_Flashlight_02_Dirty_Emission.texture2D",
+      "sourceSha256": "3ed8d5b204a58d7facbfc17adac8cf06b3a0e3027797a3135ddd24216d1b698c",
+      "destinationSha256": "045743cc178652dd09c3309dfa3603022252656d2cd0741f6970bd48c1be09e3",
+      "verifiedSourceUnchanged": true
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\Material\\M_Flashlight_02_Clean.mat",
+      "destination": "Assets/ScratchFlashlight/Original/Material/M_Flashlight_02_Clean.mat",
+      "sourceSha256": "c6b03f7c3344d51882bff729be6d33d41871dbb76e517f1713d8304b4fa0077c",
+      "destinationSha256": "5fb65856ae3f4dba5ea2ed979fdfced169470a315d7af605066d55122f65405d",
+      "verifiedSourceUnchanged": true
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\Mesh\\Flashlight_02_Main_LOD1.asset",
+      "destination": "Assets/ScratchFlashlight/Original/Mesh/Flashlight_02_Main_LOD1.asset",
+      "sourceSha256": "dbd89bfc52ef95c0fc4b70e9b79c17cd97d0f86283ea10be953cece1b883f196",
+      "destinationSha256": "dbd89bfc52ef95c0fc4b70e9b79c17cd97d0f86283ea10be953cece1b883f196",
+      "verifiedSourceUnchanged": true
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\Texture2D\\T_Flashlight_02_Clean_Normal.texture2D",
+      "destination": "Assets/ScratchFlashlight/Original/Texture2D/T_Flashlight_02_Clean_Normal.texture2D",
+      "sourceSha256": "f6c6102debf03a3170d992a13df51ff20f2eefdfa7067992cfe5d97995224024",
+      "destinationSha256": "60260811f272695489bf2ea2d957c00f2cb31689d80bc85b580b4c564b309d86",
+      "verifiedSourceUnchanged": true
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\Mesh\\Flashlight_02_Main_LOD3.asset",
+      "destination": "Assets/ScratchFlashlight/Original/Mesh/Flashlight_02_Main_LOD3.asset",
+      "sourceSha256": "2104632daf447bc9bdc0c5f841342683048ac43f735e3f952c8aa9b3e0617ae1",
+      "destinationSha256": "2104632daf447bc9bdc0c5f841342683048ac43f735e3f952c8aa9b3e0617ae1",
+      "verifiedSourceUnchanged": true
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\Texture2D\\T_Flashlight_02_Dirty_AO.texture2D",
+      "destination": "Assets/ScratchFlashlight/Original/Texture2D/T_Flashlight_02_Dirty_AO.texture2D",
+      "sourceSha256": "25d4fe3d0225afa683e9221ae52c34edd8a5ee1f084a0bff76f27191de3b25d6",
+      "destinationSha256": "1752764c4df198d3e3abe2e9c2e978ddd75d10c6c1194724a09c76a0e6730d3a",
+      "verifiedSourceUnchanged": true
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\Mesh\\Flashlight_02_Main_LOD2.asset",
+      "destination": "Assets/ScratchFlashlight/Original/Mesh/Flashlight_02_Main_LOD2.asset",
+      "sourceSha256": "d7d825bebe60fe177b19c80d1acb839cc758a0d785e1414738687b60d27ab8b9",
+      "destinationSha256": "d7d825bebe60fe177b19c80d1acb839cc758a0d785e1414738687b60d27ab8b9",
+      "verifiedSourceUnchanged": true
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\Mesh\\Flashlight_02_Glass_LOD0.asset",
+      "destination": "Assets/ScratchFlashlight/Original/Mesh/Flashlight_02_Glass_LOD0.asset",
+      "sourceSha256": "3f1bc95491eeb42889a9d9efc98aaae36a89c38f78c1a218bce9c4a926f2d5a2",
+      "destinationSha256": "3f1bc95491eeb42889a9d9efc98aaae36a89c38f78c1a218bce9c4a926f2d5a2",
+      "verifiedSourceUnchanged": true
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\Mesh\\Flashlight_02_Glass_LOD2.asset",
+      "destination": "Assets/ScratchFlashlight/Original/Mesh/Flashlight_02_Glass_LOD2.asset",
+      "sourceSha256": "014b90d146af636ee0e81e2f87c22eacf2aaa4ac5ab7ecf69169aeab8fef0603",
+      "destinationSha256": "014b90d146af636ee0e81e2f87c22eacf2aaa4ac5ab7ecf69169aeab8fef0603",
+      "verifiedSourceUnchanged": true
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\Mesh\\Flashlight_02_Button_LOD3.asset",
+      "destination": "Assets/ScratchFlashlight/Original/Mesh/Flashlight_02_Button_LOD3.asset",
+      "sourceSha256": "06134f7dbcd5ca44f89eb0e426d6ad4c5d579d1d230c42e124bfaeecc195d0ba",
+      "destinationSha256": "06134f7dbcd5ca44f89eb0e426d6ad4c5d579d1d230c42e124bfaeecc195d0ba",
+      "verifiedSourceUnchanged": true
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\AudioClip\\click1.ogg",
+      "destination": "Assets/ScratchFlashlight/Original/AudioClip/click1.ogg",
+      "sourceSha256": "4ae2a3b5a93b02958e4def117055d4bec54d84058fdaa52470abc32053be23df",
+      "destinationSha256": "4ae2a3b5a93b02958e4def117055d4bec54d84058fdaa52470abc32053be23df",
+      "verifiedSourceUnchanged": true
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\Texture2D\\T_Flashlight_02_Clean_AO.texture2D",
+      "destination": "Assets/ScratchFlashlight/Original/Texture2D/T_Flashlight_02_Clean_AO.texture2D",
+      "sourceSha256": "e31dda1ceb56cf4b548385b58496a7efd4b9c808336ad88c6cb06ec3cb821c69",
+      "destinationSha256": "994144b37adbd5752eefaf876c7d83e27c356547220b8759f741956b73fd72a0",
+      "verifiedSourceUnchanged": true
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\Mesh\\Flashlight_02_Glass_LOD1.asset",
+      "destination": "Assets/ScratchFlashlight/Original/Mesh/Flashlight_02_Glass_LOD1.asset",
+      "sourceSha256": "7519733893318eff8e7313178e9beeddc5738feea052122ccb5b9e516b4340ac",
+      "destinationSha256": "7519733893318eff8e7313178e9beeddc5738feea052122ccb5b9e516b4340ac",
+      "verifiedSourceUnchanged": true
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\Mesh\\Flashlight_02_Button_LOD1.asset",
+      "destination": "Assets/ScratchFlashlight/Original/Mesh/Flashlight_02_Button_LOD1.asset",
+      "sourceSha256": "112c3d2577b76a1bbd8e4cf5570bb21b69fb7f34c5baefb9768e75055fbedf0c",
+      "destinationSha256": "112c3d2577b76a1bbd8e4cf5570bb21b69fb7f34c5baefb9768e75055fbedf0c",
+      "verifiedSourceUnchanged": true
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\Texture2D\\T_Flashlight_02_Dirty_BaseMap.texture2D",
+      "destination": "Assets/ScratchFlashlight/Original/Texture2D/T_Flashlight_02_Dirty_BaseMap.texture2D",
+      "sourceSha256": "ddfb89040d19652f8edd366957b03b5001424f7df970d53a6c2f33ee631ddb24",
+      "destinationSha256": "d44cdd954b4bfd80f803b8ad88974e89098f09d43d218445c14c2a29fff9629b",
+      "verifiedSourceUnchanged": true
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\Mesh\\Flashlight_02_Button_LOD2.asset",
+      "destination": "Assets/ScratchFlashlight/Original/Mesh/Flashlight_02_Button_LOD2.asset",
+      "sourceSha256": "cbcac4cb212567bd0ed43efc6aedff8c2a25c5e19874d9a102c005fb8f0f29a1",
+      "destinationSha256": "cbcac4cb212567bd0ed43efc6aedff8c2a25c5e19874d9a102c005fb8f0f29a1",
+      "verifiedSourceUnchanged": true
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\Texture2D\\T_Flashlight_02_Clean_Emission.texture2D",
+      "destination": "Assets/ScratchFlashlight/Original/Texture2D/T_Flashlight_02_Clean_Emission.texture2D",
+      "sourceSha256": "e4c8ba2fc5c5c4da47f3fc78bbcf0ccbcaa0fcda3236c9333d65d9139b265d06",
+      "destinationSha256": "86a2358529a49f3e69ed562cb407aa346f979fea4d84e1e4852a8c3c7fe3ddb6",
+      "verifiedSourceUnchanged": true
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\Texture2D\\T_Flashlight_02_Dirty_Normal.texture2D",
+      "destination": "Assets/ScratchFlashlight/Original/Texture2D/T_Flashlight_02_Dirty_Normal.texture2D",
+      "sourceSha256": "b6907f20ecce87d03a6a6fe031bc71566147945a1901e5e9b4117ded9d2144d2",
+      "destinationSha256": "729472b793d1cc069e7bafa9702fab2d16ced3ae39799ec89fd55d9b7c25a209",
+      "verifiedSourceUnchanged": true
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\Texture2D\\T_Flashlight_02_Dirty_MetallicSmoothness.texture2D",
+      "destination": "Assets/ScratchFlashlight/Original/Texture2D/T_Flashlight_02_Dirty_MetallicSmoothness.texture2D",
+      "sourceSha256": "4648788ad4443c11857e1760f9e2ae5ad921d0739e3d92c6a86368aca36c1595",
+      "destinationSha256": "bfcbc50b481a6f79a5e84e77ec4a0d28146ac2e17b13375268ddcc424e3e8350",
+      "verifiedSourceUnchanged": true
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\Texture2D\\T_Flashlight_02_Clean_MetallicSmoothness.texture2D",
+      "destination": "Assets/ScratchFlashlight/Original/Texture2D/T_Flashlight_02_Clean_MetallicSmoothness.texture2D",
+      "sourceSha256": "e4589fd9d7270468945aada38b954e50294c4677bc10339d82a6799d92705949",
+      "destinationSha256": "4ed9f7675b1fcaab4c6440d285c66f19073e7863d405a8ce752edc47868119b7",
+      "verifiedSourceUnchanged": true
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\Texture2D\\T_Flashlight_02_Clear_BaseMap.texture2D",
+      "destination": "Assets/ScratchFlashlight/Original/Texture2D/T_Flashlight_02_Clear_BaseMap.texture2D",
+      "sourceSha256": "0943d7424b8a5b1665ca0e8b864f3a916c0634f469e04a36d252b9303d6fa44e",
+      "destinationSha256": "ec9048c5c236fca4eb8b032ae9f87e7fcba268fd09d883c0138c14b6ae01cfe1",
+      "verifiedSourceUnchanged": true
+    }
+  ],
+  "originalObjects": 19,
+  "adaptations": [
+    "Visual-only original SM model and LODs, Light/cookie, SelfLight and toggle audio. Disabled legacy CL model omitted.",
+    "Local owner originally disabled VLB/flare; these components are omitted along with network/item physics/scripts.",
+    "Materials normalized to Unity2021 Built-in Standard. Local adapter will preserve recovered bob, mouse rotation, button and click behaviour."
+  ],
+  "namespace": "43d83008-3840-4768-8879-5459af29d513",
+  "verifiedOriginalFiles": 27,
+  "sourcePrefabSha256": "41a271c42abc300348381070e94f91447cb80a7c6f3d94409dc73e19b00b28ee",
+  "runtimeIntegration": [
+    "Original Scratch model, LOD, textures, cookie, button, warm .98 intensity/14.0666m beam and click1 retained. Source files unchanged.",
+    "User-requested fixed camera-space pose replaces recovered bob, perlin, clamped mouse sway and landing shake. The object does not rotate independently when looking around; beam aims at screen-centre ray12m.",
+    "Viewmodel position and scale compensate the service camera FOV mathematically, preserving screen placement during repair zoom. Dropped object restores full original scale.",
+    "New local Rigidbody/BoxCollider drop with Q/button and normal E-ray recovery. F toggles in hand, including with the jack or wrench. Drop state is per Play session.",
+    "PlayerObjectInteraction adds a reusable pickup predicate and prioritizes dropped-light recovery while carrying small tools. VehicleWheelItem requires both hands: light must be dropped before wheel pickup; light cannot be recovered while carrying a wheel.",
+    "No humanoid hand IK or player animations were added. Original static body preference preserved. Tool carries and repair poses remain the copied B1 systems."
+  ],
+  "historicalMotionIntegration": [
+    "Original active SM flashlight meshes/LOD, textures, cookie, button, click1 and warm spot values recovered.",
+    "SenderoScratchFlashlight adapts original Flashlight/BaseItem offset, bob, perlin, clamped mouse rotation, landing shake and button movement to existing local FlashLight contract. No Netcode, drop physics, VLB or flare added.",
+    "Source .98 intensity,14.0666m range,96/77.19744deg beam; local self-light .3/range10 on flashlight-only layer28. Full player shadow layer29 and flashlight layer28 excluded from beam to avoid self-occlusion.",
+    "Copied materials converted to Unity2021 Built-in Standard; original source files unchanged. Old Ironbark light archived inactive."
+  ]
+}

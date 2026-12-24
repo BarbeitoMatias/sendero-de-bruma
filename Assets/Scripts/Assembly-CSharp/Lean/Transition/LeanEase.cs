@@ -1,0 +1,43 @@
+namespace Lean.Transition
+{
+	public enum LeanEase
+	{
+		Linear = 0,
+		Smooth = 100,
+		Accelerate = 200,
+		Decelerate = 250,
+		Elastic = 300,
+		Back = 400,
+		Bounce = 500,
+		SineIn = 1000,
+		SineOut = 1001,
+		SineInOut = 1002,
+		QuadIn = 1100,
+		QuadOut = 1101,
+		QuadInOut = 1102,
+		CubicIn = 1200,
+		CubicOut = 1201,
+		CubicInOut = 1202,
+		QuartIn = 1300,
+		QuartOut = 1301,
+		QuartInOut = 1302,
+		QuintIn = 1400,
+		QuintOut = 1401,
+		QuintInOut = 1402,
+		ExpoIn = 1500,
+		ExpoOut = 1501,
+		ExpoInOut = 1502,
+		CircIn = 1600,
+		CircOut = 1601,
+		CircInOut = 1602,
+		BackIn = 1700,
+		BackOut = 1701,
+		BackInOut = 1702,
+		ElasticIn = 1800,
+		ElasticOut = 1801,
+		ElasticInOut = 1802,
+		BounceIn = 1900,
+		BounceOut = 1901,
+		BounceInOut = 1902
+	}
+}
