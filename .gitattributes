@@ -13,3 +13,7 @@
 "Assets/B1Vehicle/Original/Vehicles/Peugeot504/ChargerSimpleV58_20261021/Wear/Housing_UV_Wear.asset" filter=lfs diff=lfs merge=lfs -text
 "Assets/Scenes/First Scene.unity" filter=lfs diff=lfs merge=lfs -text
 "Assets/ScratchCabin/Lighting/Color0.texture2D" filter=lfs diff=lfs merge=lfs -text
+
+# Original B1 reference resources exceeding regular Git size limits.
+"ArchivoB1/Peugeot504/BatteryChargerV49_20261020/Source/CarBatteryCharger.fbx" filter=lfs diff=lfs merge=lfs -text
+"ArchivoB1/Peugeot504/ChargerSimpleV58_20261021/Wear/Housing_UV_Wear.asset" filter=lfs diff=lfs merge=lfs -text

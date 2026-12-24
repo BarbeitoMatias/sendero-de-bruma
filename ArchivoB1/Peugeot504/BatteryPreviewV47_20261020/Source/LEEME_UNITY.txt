@@ -1,0 +1,19 @@
+BATERIA MOURA INSPIRADA / KM 66 — Modelo 3D original (no oficial)
+
+Archivos:
+- Bateria_Moura_Argentina_KM66.glb (se entrega aparte): mejor calidad de material, texturas embebidas.
+- Bateria_Moura_Argentina_KM66.obj: importación directa en Unity, junto a .mtl + PNG.
+- etiqueta_moura_industria_argentina.png: textura 1536x724, editable/reemplazable.
+
+Medidas aproximadas, basadas en ficha Moura M26AD: 242 mm largo x 175 mm ancho x 190 mm alto (más borne y manija).
+Coordenadas en metros. Modelo simplificado de batería de 12V y 60Ah.
+Etiqueta creada a modo de arte conceptual, no es etiqueta oficial ni reproducción exacta del producto.
+
+Unity:
+1. Importar OBJ, MTL, PNG juntos dentro de Assets/Models/BateriaMoura/.
+2. Si el material de etiqueta no se asigna automáticamente, crear un material y colocar la PNG en Base Map del material de la etiqueta.
+3. Ajustar escala/orientación si es necesario.
+4. Collider tipo Box Collider alrededor de carcasa.
+5. Agrupar bornes y cuerpo para interacción en juego.
+
+Uso: Geometría y etiqueta creados para esta solicitud. El nombre MOURA puede estar protegido por marcas comerciales; revisar autorizaciones cuando corresponda antes de publicar comercialmente.

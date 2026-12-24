@@ -1,0 +1,85 @@
+# Material definitions for native Unity OBJ import.
+newmtl Carcasa
+Kd 0.0863 0.1098 0.1490
+Ka 0.0000 0.0000 0.0000
+Ks 0.025 0.025 0.025
+Ns 20.000
+illum 2
+
+newmtl Tapa
+Kd 0.1412 0.1804 0.2588
+Ka 0.0000 0.0000 0.0000
+Ks 0.025 0.025 0.025
+Ns 20.000
+illum 2
+
+newmtl Borde_Tapa
+Kd 0.2196 0.2667 0.3294
+Ka 0.0000 0.0000 0.0000
+Ks 0.025 0.025 0.025
+Ns 20.000
+illum 2
+
+newmtl Plastico_Azul
+Kd 0.0941 0.2431 0.4784
+Ka 0.0000 0.0000 0.0000
+Ks 0.025 0.025 0.025
+Ns 20.000
+illum 2
+
+newmtl Goma
+Kd 0.0588 0.0706 0.0824
+Ka 0.0000 0.0000 0.0000
+Ks 0.025 0.025 0.025
+Ns 20.000
+illum 2
+
+newmtl Metal
+Kd 0.5608 0.5882 0.5961
+Ka 0.0000 0.0000 0.0000
+Ks 0.025 0.025 0.025
+Ns 20.000
+illum 2
+
+newmtl Metal_Oscuro
+Kd 0.3412 0.3569 0.3608
+Ka 0.0000 0.0000 0.0000
+Ks 0.025 0.025 0.025
+Ns 20.000
+illum 2
+
+newmtl Bornes
+Kd 0.6353 0.6549 0.6431
+Ka 0.0000 0.0000 0.0000
+Ks 0.025 0.025 0.025
+Ns 20.000
+illum 2
+
+newmtl Borne_Rojo
+Kd 0.8275 0.1333 0.1569
+Ka 0.0000 0.0000 0.0000
+Ks 0.025 0.025 0.025
+Ns 20.000
+illum 2
+
+newmtl Marfil
+Kd 0.8667 0.8863 0.8941
+Ka 0.0000 0.0000 0.0000
+Ks 0.025 0.025 0.025
+Ns 20.000
+illum 2
+
+newmtl Amarillo
+Kd 0.9686 0.7373 0.1098
+Ka 0.0000 0.0000 0.0000
+Ks 0.025 0.025 0.025
+Ns 20.000
+illum 2
+
+newmtl Etiqueta_Moura
+Kd 1.000 1.000 1.000
+Ka 0 0 0
+Ks 0.02 0.02 0.02
+map_Kd etiqueta_moura_industria_argentina.png
+illum 2
+

@@ -20,7 +20,7 @@ Se conservan el renderizado Built-in, los shaders recuperados y la configuració
 - Batería desmontable, bornes, cargadores, cables y pinzas, carga/descarga y arranque.
 - Integraciones con interacción, manos/objetos, personaje, efectos y conducción multijugador existentes.
 
-Los scripts y recursos del auto están en `Assets/B1Vehicle/Original` y sus ajustes para este escenario en `Assets/B1Vehicle/Integration`. Las conexiones concretas están guardadas en la escena principal: copiar solamente la carpeta de scripts no transfiere el auto completo. Consultar [la guía del auto](Documentacion/Auto-completo.md).
+Los scripts y recursos del auto están en `Assets/B1Vehicle/Original` y sus ajustes para este escenario en `Assets/B1Vehicle/Integration`. Las conexiones concretas están guardadas en la escena principal: copiar solamente la carpeta de scripts no transfiere el auto completo. Consultar [la guía del auto](Documentacion/Auto-completo.md). Además, `ArchivoB1/Peugeot504` conserva la carpeta original completa del vehículo B1 con sus 51 scripts, modelos y variantes históricas, separada de las adaptaciones jugables.
 
 **La historia deshabilita temporalmente ciertas herramientas e interacciones para respetar su progresión.** Para explorar el sistema de mantenimiento, elegir exploración libre antes de empezar la historia. Que una herramienta no se pueda usar durante una misión no significa que falte su implementación.
 
@@ -34,7 +34,7 @@ La documentación de la historia y sus revisiones está en `Documentacion/Histor
 
 ## Contenido y verificación de la copia
 
-Se incluyen **todos** los archivos de `Assets`, `Packages`, `ProjectSettings` y `Documentacion`, junto con sus `.meta`. `Library`, `Temp`, registros, configuraciones personales y copias históricas de `Evidence` no son necesarios para reconstruir el proyecto y no se publican. Los archivos originales de esas carpetas se conservan localmente.
+Se incluyen **todos** los archivos de `Assets`, `Packages`, `ProjectSettings` y `Documentacion`, junto con sus `.meta`, además del archivo original del auto en `ArchivoB1`. `Library`, `Temp`, registros, configuraciones personales y copias históricas de `Evidence` no son necesarios para reconstruir el proyecto y no se publican. Los archivos originales de esas carpetas se conservan localmente.
 
 `Transferencia/manifest.json` registra rutas, tamaños y SHA-256 del contenido transferido. Para comparar una copia descargada se incluye `Tools/verify-transfer.ps1`. Es una comprobación de integridad de archivos, no una prueba de jugabilidad.
 

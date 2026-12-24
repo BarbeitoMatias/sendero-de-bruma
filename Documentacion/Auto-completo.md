@@ -2,7 +2,7 @@
 
 ## Qué se transfiere
 
-El proyecto incluye la escena serializada y los recursos del Peugeot 504: mallas, texturas, materiales, sonidos, clips, componentes físicos, controles de ocupantes y sistemas de mantenimiento. La transferencia conserva todos los archivos presentes del proyecto Sendero de Bruma; no afirma recuperar archivos de otras versiones B1 que ya no estén disponibles en esta copia.
+El proyecto incluye la escena serializada y los recursos del Peugeot 504: mallas, texturas, materiales, sonidos, clips, componentes físicos, controles de ocupantes y sistemas de mantenimiento. La transferencia conserva todos los archivos presentes del proyecto Sendero de Bruma. Además, `ArchivoB1/Peugeot504` contiene la carpeta original completa disponible del auto B1, con 51 scripts y sus variantes históricas. Esta carpeta de referencia no se importa automáticamente en Unity; la versión jugable sigue en la escena principal.
 
 | Sistema | Componentes principales |
 | --- | --- |

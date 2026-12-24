@@ -1,0 +1,32 @@
+{
+  "source_blend": "peugeot_504_MAIN_READY_V19.blend",
+  "final_export": true,
+  "export_file": "Peugeot504.fbx",
+  "unity_axis_forward": "-Z",
+  "unity_axis_up": "Y",
+  "global_scale": 1.0,
+  "root_object": "Peugeot504",
+  "root_scale": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "object_count": 53,
+  "mesh_object_count": 24,
+  "empty_count": 29,
+  "triangle_count": 481751,
+  "material_count": 10,
+  "texture_count": 25,
+  "textures_folder": "Textures",
+  "animations_exported": false,
+  "custom_properties_exported": true,
+  "steps_1_2_3_status": "PASS",
+  "steps_4_5_6_status": "PASS",
+  "steps_7_8_status": "PASS",
+  "step09_final_export_status": "PASS",
+  "max_occupants": 4,
+  "entry_doors": 4,
+  "front_wheel_max_steer_deg": 26.0,
+  "trunk_open_angle_deg": 63.0,
+  "main_car_gameplay_ready": true
+}

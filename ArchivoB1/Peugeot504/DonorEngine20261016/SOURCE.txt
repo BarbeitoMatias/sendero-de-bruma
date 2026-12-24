@@ -1,0 +1,9 @@
+Engine extracted from user-supplied local archive:
+C:/Users/Barbeitoo/Downloads/objtos/autos/vaz-2105.zip
+SHA256 B0839279929C79627CFE1D8B4790CB6E2EF5F49E36BCC2A567AD6BD3A0263905
+Archive source: source/2105portfolio_sketch.blend
+
+Only selected engine meshes were imported into the Peugeot504, not the donor body/interior/wheels. Native active mesh: VAZ2105_DonorEngine_V3.asset. Isolated standard FBX is also retained. Original archive and extracted source blend remain unchanged.
+Source selection/extraction/texture-binding records: work/donor-engine-20261016/.
+Fit/verification and recovery notes: work/donor-engine-fit-20261016/Verification.md.
+Source authorship/license metadata was not supplied by the local archive; no license or new ownership is inferred here.

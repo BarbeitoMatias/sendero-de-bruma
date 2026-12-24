@@ -1,0 +1,16 @@
+PEUGEOT 504 - INSTALACION EN OTRO PROYECTO UNITY
+
+Requisitos: Unity 6 con Universal Render Pipeline (URP) y el paquete Input System activo.
+
+1. En el proyecto de destino, usa Assets > Import Package > Custom Package y elige el archivo .unitypackage.
+2. Arrastra Assets/Vehicles/Peugeot504/Prefabs/Peugeot504_Vehicle al escenario.
+3. Agrega un jugador con CharacterController, Camera y el componente LakeFirstPerson incluido en el paquete. Asigna la camara al campo Eyes de LakeFirstPerson y desactiva Use Prototype Movement Bounds en ese componente para poder caminar libremente en otro mapa. El sistema del auto encuentra este jugador automaticamente.
+4. Para entrar o salir usa E mientras apuntas a la puerta o zona de salida. Las puertas, baul, radio, bocina y botones del tablero funcionan a traves de los controles del prefab.
+5. La tecla I enciende o apaga el motor con una pulsacion. No hace falta mantenerla presionada.
+
+El paquete incluye scripts de compatibilidad del jugador porque el sistema de ocupantes y el baul los usan. No incluye escena, personaje visual, clips de animacion ni controladores de animacion. Por eso las animaciones del personaje dentro del auto no forman parte de esta entrega. Si el proyecto de destino ya define clases con los mismos nombres, habra que integrarlas o renombrarlas antes de importar los scripts de compatibilidad.
+
+Para usar el baul con objetos cargables, agrega PlayerObjectInteraction al jugador y HorrorGrabbable a cada objeto. PlayerObjectInteraction tiene dependencias de scripts de compatibilidad incluidos en el paquete.
+
+Este prefab usa sus propias mallas, materiales, texturas y audio. Conserva la estructura de carpetas que crea el paquete para que Unity mantenga todas las referencias.
+
