@@ -1,0 +1,419 @@
+#ifndef RECOVERED_UNIFORM__OpacityCipValue
+#define RECOVERED_UNIFORM__OpacityCipValue
+float _OpacityCipValue;
+#endif
+#ifndef RECOVERED_UNIFORM__UV
+#define RECOVERED_UNIFORM__UV
+float _UV;
+#endif
+#ifndef RECOVERED_UNIFORM__Brightness
+#define RECOVERED_UNIFORM__Brightness
+float _Brightness;
+#endif
+#ifndef RECOVERED_UNIFORM__Contrast
+#define RECOVERED_UNIFORM__Contrast
+float _Contrast;
+#endif
+#ifndef RECOVERED_UNIFORM__Desaturation
+#define RECOVERED_UNIFORM__Desaturation
+float _Desaturation;
+#endif
+#ifndef RECOVERED_UNIFORM__Roughness
+#define RECOVERED_UNIFORM__Roughness
+float _Roughness;
+#endif
+#ifndef RECOVERED_UNIFORM__LightColor0
+#define RECOVERED_UNIFORM__LightColor0
+float4 _LightColor0;
+#endif
+#ifndef RECOVERED_UNIFORM__Metallic
+#define RECOVERED_UNIFORM__Metallic
+float _Metallic;
+#endif
+#ifndef RECOVERED_UNIFORM__WorldSpaceCameraPos
+#define RECOVERED_UNIFORM__WorldSpaceCameraPos
+float3 _WorldSpaceCameraPos;
+#endif
+#ifndef RECOVERED_UNIFORM__ProjectionParams
+#define RECOVERED_UNIFORM__ProjectionParams
+float4 _ProjectionParams;
+#endif
+#ifndef RECOVERED_UNIFORM_unity_ProbeVolumeParams
+#define RECOVERED_UNIFORM_unity_ProbeVolumeParams
+float4 unity_ProbeVolumeParams;
+#endif
+#ifndef RECOVERED_UNIFORM_unity_ProbeVolumeSizeInv
+#define RECOVERED_UNIFORM_unity_ProbeVolumeSizeInv
+float3 unity_ProbeVolumeSizeInv;
+#endif
+#ifndef RECOVERED_UNIFORM_unity_ProbeVolumeMin
+#define RECOVERED_UNIFORM_unity_ProbeVolumeMin
+float3 unity_ProbeVolumeMin;
+#endif
+#ifndef RECOVERED_UNIFORM_unity_ProbeVolumeWorldToObject
+#define RECOVERED_UNIFORM_unity_ProbeVolumeWorldToObject
+float4x4 unity_ProbeVolumeWorldToObject;
+#endif
+#ifndef RECOVERED_UNIFORM_unity_SpecCube0_BoxMax
+#define RECOVERED_UNIFORM_unity_SpecCube0_BoxMax
+float4 unity_SpecCube0_BoxMax;
+#endif
+#ifndef RECOVERED_UNIFORM_unity_SpecCube0_BoxMin
+#define RECOVERED_UNIFORM_unity_SpecCube0_BoxMin
+float4 unity_SpecCube0_BoxMin;
+#endif
+#ifndef RECOVERED_UNIFORM_unity_SpecCube0_ProbePosition
+#define RECOVERED_UNIFORM_unity_SpecCube0_ProbePosition
+float4 unity_SpecCube0_ProbePosition;
+#endif
+#ifndef RECOVERED_UNIFORM_unity_SpecCube0_HDR
+#define RECOVERED_UNIFORM_unity_SpecCube0_HDR
+float4 unity_SpecCube0_HDR;
+#endif
+#ifndef RECOVERED_UNIFORM_unity_SpecCube1_BoxMax
+#define RECOVERED_UNIFORM_unity_SpecCube1_BoxMax
+float4 unity_SpecCube1_BoxMax;
+#endif
+#ifndef RECOVERED_UNIFORM_unity_SpecCube1_BoxMin
+#define RECOVERED_UNIFORM_unity_SpecCube1_BoxMin
+float4 unity_SpecCube1_BoxMin;
+#endif
+#ifndef RECOVERED_UNIFORM_unity_SpecCube1_ProbePosition
+#define RECOVERED_UNIFORM_unity_SpecCube1_ProbePosition
+float4 unity_SpecCube1_ProbePosition;
+#endif
+#ifndef RECOVERED_UNIFORM_unity_SpecCube1_HDR
+#define RECOVERED_UNIFORM_unity_SpecCube1_HDR
+float4 unity_SpecCube1_HDR;
+#endif
+#ifndef RECOVERED_UNIFORM__WorldSpaceLightPos0
+#define RECOVERED_UNIFORM__WorldSpaceLightPos0
+float4 _WorldSpaceLightPos0;
+#endif
+#ifndef RECOVERED_UNIFORM_unity_OcclusionMaskSelector
+#define RECOVERED_UNIFORM_unity_OcclusionMaskSelector
+float4 unity_OcclusionMaskSelector;
+#endif
+#ifndef RECOVERED_UNIFORM__LightShadowData
+#define RECOVERED_UNIFORM__LightShadowData
+float4 _LightShadowData;
+#endif
+#ifndef RECOVERED_UNIFORM_unity_ShadowFadeCenterAndType
+#define RECOVERED_UNIFORM_unity_ShadowFadeCenterAndType
+float4 unity_ShadowFadeCenterAndType;
+#endif
+#ifndef RECOVERED_UNIFORM_unity_MatrixV
+#define RECOVERED_UNIFORM_unity_MatrixV
+float4x4 unity_MatrixV;
+#endif
+#ifndef RECOVERED_UNIFORM_unity_FogColor
+#define RECOVERED_UNIFORM_unity_FogColor
+float4 unity_FogColor;
+#endif
+#ifndef RECOVERED_UNIFORM_unity_FogParams
+#define RECOVERED_UNIFORM_unity_FogParams
+float4 unity_FogParams;
+#endif
+#ifndef RECOVERED_DECL_Material_Texture2D_0
+#define RECOVERED_DECL_Material_Texture2D_0
+Texture2D<float4> Material_Texture2D_0;
+#endif
+#ifndef RECOVERED_DECL_samplerMaterial_Texture2D_0
+#define RECOVERED_DECL_samplerMaterial_Texture2D_0
+SamplerState samplerMaterial_Texture2D_0;
+#endif
+#ifndef RECOVERED_DECL__MainTex
+#define RECOVERED_DECL__MainTex
+Texture2D<float4> _MainTex;
+#endif
+#ifndef RECOVERED_DECL_sampler_MainTex
+#define RECOVERED_DECL_sampler_MainTex
+SamplerState sampler_MainTex;
+#endif
+#ifndef RECOVERED_DECL_Material_Texture2D_5
+#define RECOVERED_DECL_Material_Texture2D_5
+Texture2D<float4> Material_Texture2D_5;
+#endif
+#ifndef RECOVERED_DECL_samplerMaterial_Texture2D_5
+#define RECOVERED_DECL_samplerMaterial_Texture2D_5
+SamplerState samplerMaterial_Texture2D_5;
+#endif
+#ifndef RECOVERED_DECL__ShadowMapTexture
+#define RECOVERED_DECL__ShadowMapTexture
+Texture2D<float4> _ShadowMapTexture;
+#endif
+#ifndef RECOVERED_DECL_sampler_ShadowMapTexture
+#define RECOVERED_DECL_sampler_ShadowMapTexture
+SamplerState sampler_ShadowMapTexture;
+#endif
+#ifndef RECOVERED_DECL_unity_SpecCube0
+#define RECOVERED_DECL_unity_SpecCube0
+TextureCube<float4> unity_SpecCube0;
+#endif
+#ifndef RECOVERED_DECL_samplerunity_SpecCube0
+#define RECOVERED_DECL_samplerunity_SpecCube0
+SamplerState samplerunity_SpecCube0;
+#endif
+#ifndef RECOVERED_DECL_unity_SpecCube1
+#define RECOVERED_DECL_unity_SpecCube1
+TextureCube<float4> unity_SpecCube1;
+#endif
+#ifndef RECOVERED_DECL_unity_ProbeVolumeSH
+#define RECOVERED_DECL_unity_ProbeVolumeSH
+Texture3D<float4> unity_ProbeVolumeSH;
+#endif
+#ifndef RECOVERED_DECL_samplerunity_ProbeVolumeSH
+#define RECOVERED_DECL_samplerunity_ProbeVolumeSH
+SamplerState samplerunity_ProbeVolumeSH;
+#endif
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// 3Dmigoto declarations
+#define cmp -
+
+
+void RecoveredPS(
+  float4 v0 : SV_POSITION0,
+  float2 v1 : TEXCOORD0,
+  float w1 : TEXCOORD5,
+  float4 v2 : TEXCOORD1,
+  float4 v3 : TEXCOORD2,
+  float4 v4 : TEXCOORD3,
+  float4 v5 : TEXCOORD6,
+  float4 v6 : TEXCOORD7,
+  uint v7 : SV_InstanceID0,
+  out float4 o0 : SV_Target0)
+{
+  float4 r0,r1,r2,r3,r4,r5,r6,r7,r8,r9,r10,r11,r12;
+  uint4 bitmask, uiDest;
+  float4 fDest;
+
+  r0.x = v2.w;
+  r0.y = v3.w;
+  r0.z = v4.w;
+  r1.xyz = (float4(_WorldSpaceCameraPos.x,_WorldSpaceCameraPos.y,_WorldSpaceCameraPos.z,0.0)).xyz + -r0.xyz;
+  r0.w = dot(r1.xyz, r1.xyz);
+  r0.w = rsqrt(r0.w);
+  r2.xyz = r1.xyz * r0.www;
+  r3.xy = (float4(_UV,0.0,0.0,0.0)).xx * v1.xy;
+  r4.xyzw = Material_Texture2D_0.Sample(samplerMaterial_Texture2D_0, r3.xy).xyzw;
+  r4.x = r4.x * r4.w;
+  r4.xy = r4.xy * float2(2,2) + float2(-1,-1);
+  r1.w = dot(r4.xy, r4.xy);
+  r1.w = min(1, r1.w);
+  r1.w = 1 + -r1.w;
+  r4.z = sqrt(r1.w);
+  r5.xyzw = _MainTex.Sample(sampler_MainTex, r3.xy).xyzw;
+  r3.xyzw = Material_Texture2D_5.Sample(samplerMaterial_Texture2D_5, r3.xy).xyzw;
+  r5.xyz = (float4(_Brightness,_Contrast,_Desaturation,_Metallic)).xxx * r5.xyz;
+  r5.xyz = log2(r5.xyz);
+  r5.xyz = (float4(_Brightness,_Contrast,_Desaturation,_Metallic)).yyy * r5.xyz;
+  r5.xyz = exp2(r5.xyz);
+  r1.w = dot(r5.xyz, float3(0.298999995,0.587000012,0.114));
+  r6.xyz = r1.www + -r5.xyz;
+  r5.xyz = (float4(_Brightness,_Contrast,_Desaturation,_Metallic)).zzz * r6.xyz + r5.xyz;
+  r1.w = 1 + -r3.y;
+  r2.w = -(float4(_Roughness,0.0,_OpacityCipValue,0.0)).z + r3.x;
+  r2.w = cmp(r2.w < 0);
+  if (r2.w != 0) discard;
+  r3.x = (float4(unity_MatrixV[0][0],unity_MatrixV[1][0],unity_MatrixV[2][0],unity_MatrixV[3][0])).z;
+  r3.y = (float4(unity_MatrixV[0][1],unity_MatrixV[1][1],unity_MatrixV[2][1],unity_MatrixV[3][1])).z;
+  r3.z = (float4(unity_MatrixV[0][2],unity_MatrixV[1][2],unity_MatrixV[2][2],unity_MatrixV[3][2])).z;
+  r2.w = dot(r1.xyz, r3.xyz);
+  r3.xyz = -(float4(unity_ShadowFadeCenterAndType.x,unity_ShadowFadeCenterAndType.y,unity_ShadowFadeCenterAndType.z,unity_ShadowFadeCenterAndType.w)).xyz + r0.xyz;
+  r3.x = dot(r3.xyz, r3.xyz);
+  r3.x = sqrt(r3.x);
+  r3.x = r3.x + -r2.w;
+  r2.w = (float4(unity_ShadowFadeCenterAndType.x,unity_ShadowFadeCenterAndType.y,unity_ShadowFadeCenterAndType.z,unity_ShadowFadeCenterAndType.w)).w * r3.x + r2.w;
+  r2.w = saturate(r2.w * (float4(_LightShadowData.x,_LightShadowData.y,_LightShadowData.z,_LightShadowData.w)).z + (float4(_LightShadowData.x,_LightShadowData.y,_LightShadowData.z,_LightShadowData.w)).w);
+  r3.x = cmp((float4(unity_ProbeVolumeParams.x,unity_ProbeVolumeParams.y,unity_ProbeVolumeParams.z,unity_ProbeVolumeParams.w)).x == 1.000000);
+  if (r3.x != 0) {
+    r3.x = cmp((float4(unity_ProbeVolumeParams.x,unity_ProbeVolumeParams.y,unity_ProbeVolumeParams.z,unity_ProbeVolumeParams.w)).y == 1.000000);
+    r3.yzw = (float4(unity_ProbeVolumeWorldToObject[0][1],unity_ProbeVolumeWorldToObject[1][1],unity_ProbeVolumeWorldToObject[2][1],unity_ProbeVolumeWorldToObject[3][1])).xyz * v3.www;
+    r3.yzw = (float4(unity_ProbeVolumeWorldToObject[0][0],unity_ProbeVolumeWorldToObject[1][0],unity_ProbeVolumeWorldToObject[2][0],unity_ProbeVolumeWorldToObject[3][0])).xyz * v2.www + r3.yzw;
+    r3.yzw = (float4(unity_ProbeVolumeWorldToObject[0][2],unity_ProbeVolumeWorldToObject[1][2],unity_ProbeVolumeWorldToObject[2][2],unity_ProbeVolumeWorldToObject[3][2])).xyz * v4.www + r3.yzw;
+    r3.yzw = (float4(unity_ProbeVolumeWorldToObject[0][3],unity_ProbeVolumeWorldToObject[1][3],unity_ProbeVolumeWorldToObject[2][3],unity_ProbeVolumeWorldToObject[3][3])).xyz + r3.yzw;
+    r3.xyz = r3.xxx ? r3.yzw : r0.xyz;
+    r3.xyz = -(float4(unity_ProbeVolumeMin.x,unity_ProbeVolumeMin.y,unity_ProbeVolumeMin.z,0.0)).xyz + r3.xyz;
+    r3.yzw = (float4(unity_ProbeVolumeSizeInv.x,unity_ProbeVolumeSizeInv.y,unity_ProbeVolumeSizeInv.z,0.0)).xyz * r3.xyz;
+    r3.y = r3.y * 0.25 + 0.75;
+    r4.w = (float4(unity_ProbeVolumeParams.x,unity_ProbeVolumeParams.y,unity_ProbeVolumeParams.z,unity_ProbeVolumeParams.w)).z * 0.5 + 0.75;
+    r3.x = max(r4.w, r3.y);
+    r3.xyzw = unity_ProbeVolumeSH.Sample(samplerunity_ProbeVolumeSH, r3.xzw).xyzw;
+  } else {
+    r3.xyzw = float4(1,1,1,1);
+  }
+  r3.x = saturate(dot(r3.xyzw, (float4(unity_OcclusionMaskSelector.x,unity_OcclusionMaskSelector.y,unity_OcclusionMaskSelector.z,unity_OcclusionMaskSelector.w)).xyzw));
+  r3.yz = v5.xy / v5.ww;
+  r6.xyzw = _ShadowMapTexture.Sample(sampler_ShadowMapTexture, r3.yz).xyzw;
+  r3.x = -r6.x + r3.x;
+  r2.w = r2.w * r3.x + r6.x;
+  r3.x = dot(v2.xyz, r4.xyz);
+  r3.y = dot(v3.xyz, r4.xyz);
+  r3.z = dot(v4.xyz, r4.xyz);
+  r3.w = dot(r3.xyz, r3.xyz);
+  r3.w = rsqrt(r3.w);
+  r3.xyz = r3.xyz * r3.www;
+  r3.w = -r1.w * (float4(_Roughness,0.0,_OpacityCipValue,0.0)).x + 1;
+  r4.x = dot(-r2.xyz, r3.xyz);
+  r4.x = r4.x + r4.x;
+  r4.xyz = r3.xyz * -r4.xxx + -r2.xyz;
+  r6.xyz = (float4(_LightColor0.x,_LightColor0.y,_LightColor0.z,_LightColor0.w)).xyz * r2.www;
+  r2.w = cmp(0 < (float4(unity_SpecCube0_ProbePosition.x,unity_SpecCube0_ProbePosition.y,unity_SpecCube0_ProbePosition.z,unity_SpecCube0_ProbePosition.w)).w);
+  if (r2.w != 0) {
+    r2.w = dot(r4.xyz, r4.xyz);
+    r2.w = rsqrt(r2.w);
+    r7.xyz = r4.xyz * r2.www;
+    r8.xyz = (float4(unity_SpecCube0_BoxMax.x,unity_SpecCube0_BoxMax.y,unity_SpecCube0_BoxMax.z,unity_SpecCube0_BoxMax.w)).xyz + -r0.xyz;
+    r8.xyz = r8.xyz / r7.xyz;
+    r9.xyz = (float4(unity_SpecCube0_BoxMin.x,unity_SpecCube0_BoxMin.y,unity_SpecCube0_BoxMin.z,unity_SpecCube0_BoxMin.w)).xyz + -r0.xyz;
+    r9.xyz = r9.xyz / r7.xyz;
+    r10.xyz = cmp(float3(0,0,0) < r7.xyz);
+    r8.xyz = r10.xyz ? r8.xyz : r9.xyz;
+    r2.w = min(r8.x, r8.y);
+    r2.w = min(r2.w, r8.z);
+    r8.xyz = -(float4(unity_SpecCube0_ProbePosition.x,unity_SpecCube0_ProbePosition.y,unity_SpecCube0_ProbePosition.z,unity_SpecCube0_ProbePosition.w)).xyz + r0.xyz;
+    r7.xyz = r7.xyz * r2.www + r8.xyz;
+  } else {
+    r7.xyz = r4.xyz;
+  }
+  r2.w = -r3.w * 0.699999988 + 1.70000005;
+  r2.w = r3.w * r2.w;
+  r2.w = 6 * r2.w;
+  r7.xyzw = unity_SpecCube0.SampleLevel(samplerunity_SpecCube0, r7.xyz, r2.w).xyzw;
+  r4.w = -1 + r7.w;
+  r4.w = (float4(unity_SpecCube0_HDR.x,unity_SpecCube0_HDR.y,unity_SpecCube0_HDR.z,unity_SpecCube0_HDR.w)).w * r4.w + 1;
+  r4.w = (float4(unity_SpecCube0_HDR.x,unity_SpecCube0_HDR.y,unity_SpecCube0_HDR.z,unity_SpecCube0_HDR.w)).x * r4.w;
+  r8.xyz = r4.www * r7.xyz;
+  r5.w = cmp((float4(unity_SpecCube0_BoxMin.x,unity_SpecCube0_BoxMin.y,unity_SpecCube0_BoxMin.z,unity_SpecCube0_BoxMin.w)).w < 0.999989986);
+  if (r5.w != 0) {
+    r5.w = cmp(0 < (float4(unity_SpecCube1_ProbePosition.x,unity_SpecCube1_ProbePosition.y,unity_SpecCube1_ProbePosition.z,unity_SpecCube1_ProbePosition.w)).w);
+    if (r5.w != 0) {
+      r5.w = dot(r4.xyz, r4.xyz);
+      r5.w = rsqrt(r5.w);
+      r9.xyz = r5.www * r4.xyz;
+      r10.xyz = (float4(unity_SpecCube1_BoxMax.x,unity_SpecCube1_BoxMax.y,unity_SpecCube1_BoxMax.z,unity_SpecCube1_BoxMax.w)).xyz + -r0.xyz;
+      r10.xyz = r10.xyz / r9.xyz;
+      r11.xyz = (float4(unity_SpecCube1_BoxMin.x,unity_SpecCube1_BoxMin.y,unity_SpecCube1_BoxMin.z,unity_SpecCube1_BoxMin.w)).xyz + -r0.xyz;
+      r11.xyz = r11.xyz / r9.xyz;
+      r12.xyz = cmp(float3(0,0,0) < r9.xyz);
+      r10.xyz = r12.xyz ? r10.xyz : r11.xyz;
+      r5.w = min(r10.x, r10.y);
+      r5.w = min(r5.w, r10.z);
+      r0.xyz = -(float4(unity_SpecCube1_ProbePosition.x,unity_SpecCube1_ProbePosition.y,unity_SpecCube1_ProbePosition.z,unity_SpecCube1_ProbePosition.w)).xyz + r0.xyz;
+      r4.xyz = r9.xyz * r5.www + r0.xyz;
+    }
+    r9.xyzw = unity_SpecCube1.SampleLevel(samplerunity_SpecCube0, r4.xyz, r2.w).xyzw;
+    r0.x = -1 + r9.w;
+    r0.x = (float4(unity_SpecCube1_HDR.x,unity_SpecCube1_HDR.y,unity_SpecCube1_HDR.z,unity_SpecCube1_HDR.w)).w * r0.x + 1;
+    r0.x = (float4(unity_SpecCube1_HDR.x,unity_SpecCube1_HDR.y,unity_SpecCube1_HDR.z,unity_SpecCube1_HDR.w)).x * r0.x;
+    r0.xyz = r0.xxx * r9.xyz;
+    r4.xyz = r4.www * r7.xyz + -r0.xyz;
+    r8.xyz = (float4(unity_SpecCube0_BoxMin.x,unity_SpecCube0_BoxMin.y,unity_SpecCube0_BoxMin.z,unity_SpecCube0_BoxMin.w)).www * r4.xyz + r0.xyz;
+  }
+  r0.xyz = float3(-0.220916301,-0.220916301,-0.220916301) + r5.xyz;
+  r0.xyz = (float4(_Brightness,_Contrast,_Desaturation,_Metallic)).www * r0.xyz + float3(0.220916301,0.220916301,0.220916301);
+  r2.w = -(float4(_Brightness,_Contrast,_Desaturation,_Metallic)).w * 0.779083729 + 0.779083729;
+  r4.xyz = r5.xyz * r2.www;
+  r1.xyz = r1.xyz * r0.www + (float4(_WorldSpaceLightPos0.x,_WorldSpaceLightPos0.y,_WorldSpaceLightPos0.z,_WorldSpaceLightPos0.w)).xyz;
+  r0.w = dot(r1.xyz, r1.xyz);
+  r0.w = max(0.00100000005, r0.w);
+  r0.w = rsqrt(r0.w);
+  r1.xyz = r1.xyz * r0.www;
+  r0.w = dot(r3.xyz, r2.xyz);
+  r2.x = saturate(dot(r3.xyz, (float4(_WorldSpaceLightPos0.x,_WorldSpaceLightPos0.y,_WorldSpaceLightPos0.z,_WorldSpaceLightPos0.w)).xyz));
+  r2.y = saturate(dot(r3.xyz, r1.xyz));
+  r1.x = saturate(dot((float4(_WorldSpaceLightPos0.x,_WorldSpaceLightPos0.y,_WorldSpaceLightPos0.z,_WorldSpaceLightPos0.w)).xyz, r1.xyz));
+  r1.y = r1.x * r1.x;
+  r1.y = dot(r1.yy, r3.ww);
+  r1.y = -0.5 + r1.y;
+  r1.z = 1 + -r2.x;
+  r2.z = r1.z * r1.z;
+  r2.z = r2.z * r2.z;
+  r1.z = r2.z * r1.z;
+  r1.z = r1.y * r1.z + 1;
+  r2.z = 1 + -abs(r0.w);
+  r3.x = r2.z * r2.z;
+  r3.x = r3.x * r3.x;
+  r2.z = r3.x * r2.z;
+  r1.y = r1.y * r2.z + 1;
+  r1.y = r1.z * r1.y;
+  r1.y = r1.y * r2.x;
+  r1.z = r3.w * r3.w;
+  r1.z = max(0.00200000009, r1.z);
+  r3.x = 1 + -r1.z;
+  r3.y = abs(r0.w) * r3.x + r1.z;
+  r3.x = r2.x * r3.x + r1.z;
+  r0.w = r3.x * abs(r0.w);
+  r0.w = r2.x * r3.y + r0.w;
+  r0.w = 9.99999975e-006 + r0.w;
+  r0.w = 0.5 / r0.w;
+  r3.x = r1.z * r1.z;
+  r3.y = r2.y * r3.x + -r2.y;
+  r2.y = r3.y * r2.y + 1;
+  r3.x = 0.318309873 * r3.x;
+  r2.y = r2.y * r2.y + 1.00000001e-007;
+  r2.y = r3.x / r2.y;
+  r0.w = r2.y * r0.w;
+  r0.w = 3.14159274 * r0.w;
+  r0.w = max(9.99999975e-005, r0.w);
+  r0.w = sqrt(r0.w);
+  r0.w = r0.w * r2.x;
+  r1.z = 0.280000001 * r1.z;
+  r1.z = -r1.z * r3.w + 1;
+  r2.x = dot(r0.xyz, r0.xyz);
+  r2.x = cmp(r2.x != 0.000000);
+  r2.x = r2.x ? 1.000000 : 0;
+  r0.w = r2.x * r0.w;
+  r1.w = r1.w * (float4(_Roughness,0.0,_OpacityCipValue,0.0)).x + -r2.w;
+  r1.w = saturate(1 + r1.w);
+  r2.xyw = r6.xyz * r1.yyy;
+  r3.xyz = r0.www * r6.xyz;
+  r0.w = 1 + -r1.x;
+  r1.x = r0.w * r0.w;
+  r1.x = r1.x * r1.x;
+  r0.w = r1.x * r0.w;
+  r5.xyz = float3(1,1,1) + -r0.xyz;
+  r5.xyz = r5.xyz * r0.www + r0.xyz;
+  r3.xyz = r5.xyz * r3.xyz;
+  r2.xyw = r4.xyz * r2.xyw + r3.xyz;
+  r1.xyz = r1.zzz * r8.xyz;
+  r3.xyz = r1.www + -r0.xyz;
+  r0.xyz = r2.zzz * r3.xyz + r0.xyz;
+  r0.xyz = r1.xyz * r0.xyz + r2.xyw;
+  r0.w = w1.x / (float4(_ProjectionParams.x,_ProjectionParams.y,_ProjectionParams.z,_ProjectionParams.w)).y;
+  r0.w = 1 + -r0.w;
+  r0.w = (float4(_ProjectionParams.x,_ProjectionParams.y,_ProjectionParams.z,_ProjectionParams.w)).z * r0.w;
+  r0.w = max(0, r0.w);
+  r0.w = (float4(unity_FogParams.x,unity_FogParams.y,unity_FogParams.z,unity_FogParams.w)).x * r0.w;
+  r0.w = -r0.w * r0.w;
+  r0.w = exp2(r0.w);
+  r0.xyz = -(float4(unity_FogColor.x,unity_FogColor.y,unity_FogColor.z,unity_FogColor.w)).xyz + r0.xyz;
+  o0.xyz = r0.www * r0.xyz + (float4(unity_FogColor.x,unity_FogColor.y,unity_FogColor.z,unity_FogColor.w)).xyz;
+  o0.w = 1;
+  return;
+}

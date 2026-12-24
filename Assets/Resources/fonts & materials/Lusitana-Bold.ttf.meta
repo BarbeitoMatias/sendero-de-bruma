@@ -1,0 +1,26 @@
+fileFormatVersion: 2
+guid: 48679f9faed38494f92b5759677cf47f
+timeCreated: 1793149690
+licenseType: Free
+TrueTypeFontImporter:
+  serializedVersion: 4
+  externalObjects: {}
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Lusitana
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 003965cb5af08d243a19a65587b3cd3b, type: 3}
+  customCharacters:
+  fontRenderingMode: 0
+  output:
+    hasEmptyFontData: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData:
+  assetBundleName:
+  assetBundleVariant:

@@ -1,0 +1,233 @@
+{
+  "actors": [
+    {
+      "label": "Julia",
+      "source": "Assets/GameObject/Miss Julia.prefab",
+      "root": "Miss Julia",
+      "objects": 69,
+      "components": 71
+    },
+    {
+      "label": "Marcus",
+      "source": "Assets/GameObject/FirstPersonController.prefab",
+      "root": "FirstPersonController/PlayerVisual/MarcusReed",
+      "objects": 67,
+      "components": 69
+    }
+  ],
+  "resources": [
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\Material\\miss julia body.mat",
+      "destination": "Assets/ScratchActors/Original/Material/miss julia body.mat",
+      "sourceSha256": "b0960cb7e616de1fdc15fd767d4a39e5dfda1422a98a422335faaf6439249573",
+      "destinationSha256": "3ada5f4972bd7376b770afc73024b871d5ea014f4c6617fc71c392229fc0870f",
+      "sourceGuid": "b5f238cd9beea0c42bee51fe160cff00",
+      "destinationGuid": "86212d7a056d5b299bbc5cb944f84bc5",
+      "verifiedSourceUnchanged": true
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\AnimationClip\\elderly-idle (1).anim",
+      "destination": "Assets/ScratchActors/Original/AnimationClip/elderly-idle (1).anim",
+      "sourceSha256": "bc9ac79606feb2b2601a0a6348071e309c8a4c1f5180962a4bd91ea97b04f237",
+      "destinationSha256": "bc9ac79606feb2b2601a0a6348071e309c8a4c1f5180962a4bd91ea97b04f237",
+      "sourceGuid": "b9b24b903352b104c9f22ed500334b40",
+      "destinationGuid": "5c29a210efed5f04b7303e0e4f5e1a7a",
+      "verifiedSourceUnchanged": true
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\Mesh\\char4_shoes.asset",
+      "destination": "Assets/ScratchActors/Original/Mesh/char4_shoes.asset",
+      "sourceSha256": "e919fbafc684bdb1dfea1fcfa04e2503859e38b47b593b6dde2818275988a32c",
+      "destinationSha256": "e919fbafc684bdb1dfea1fcfa04e2503859e38b47b593b6dde2818275988a32c",
+      "sourceGuid": "aed2e09ddb9791842b069f71db71a473",
+      "destinationGuid": "38219cbc0bc55bbba3b610ab0a17e61d",
+      "verifiedSourceUnchanged": true
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\Material\\new boyfirned.mat",
+      "destination": "Assets/ScratchActors/Original/Material/new boyfirned.mat",
+      "sourceSha256": "31cb4caeee09bfbedfaf2771bd253b3148ed52816d27e14a719307d3c87e23fa",
+      "destinationSha256": "0707062c9d068de5a4f547152edcd5cb4ff363990c4be0fb5de9a18437920953",
+      "sourceGuid": "b4f931214ee1c5f4eb55bba51e5e7f5f",
+      "destinationGuid": "ab955020ec295d0fb7aa83070a27c18c",
+      "verifiedSourceUnchanged": true
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\Material\\miss julia face.mat",
+      "destination": "Assets/ScratchActors/Original/Material/miss julia face.mat",
+      "sourceSha256": "63128ce2d0b8d7cd1b79864ca55a543083775a81daea6898115744a888893a90",
+      "destinationSha256": "c1c7eee4aa9e7fadf3a9ecc6360c2fbaebf0e154c00e582f076aaf04c255ab20",
+      "sourceGuid": "334ebe9b230af1646808ab9f137bb76f",
+      "destinationGuid": "24af1ef04a90556a9e5adf15c30b0929",
+      "verifiedSourceUnchanged": true
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\Avatar\\MissJuliaAvatar.asset",
+      "destination": "Assets/ScratchActors/Original/Avatar/MissJuliaAvatar.asset",
+      "sourceSha256": "177da0dcfe5b63eb5fed9aa1dd18fabd00f308a314558f3f3b592458b835006d",
+      "destinationSha256": "177da0dcfe5b63eb5fed9aa1dd18fabd00f308a314558f3f3b592458b835006d",
+      "sourceGuid": "d5cedf2fb4ae6974dbcc644f55fd9d6a",
+      "destinationGuid": "90c40ccdb07852f1aec443dd744bf715",
+      "verifiedSourceUnchanged": true
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\Avatar\\MarcusReedAvatar.asset",
+      "destination": "Assets/ScratchActors/Original/Avatar/MarcusReedAvatar.asset",
+      "sourceSha256": "3646631389f0995a189daca03ff90d8e12f267c94694ee82de447b4329df7fca",
+      "destinationSha256": "3646631389f0995a189daca03ff90d8e12f267c94694ee82de447b4329df7fca",
+      "sourceGuid": "2ea103a67b1703a469cc8a103c9bf35b",
+      "destinationGuid": "4127b4889e415c71aa699889c93ca697",
+      "verifiedSourceUnchanged": true
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\AnimatorController\\Player.controller",
+      "destination": "Assets/ScratchActors/Original/AnimatorController/Player.controller",
+      "sourceSha256": "1de510db4437b0cbaff6d8deac0ef412b2bf4e63d291c633e64e6707408ecbf2",
+      "destinationSha256": "dc8275d26f908faea7f953676111bd6c5bce76e36b80a5c94f0fb8dbbaee8af7",
+      "sourceGuid": "9936bb214e3a9b042b25b2049ccb7001",
+      "destinationGuid": "3e024df31a2c572c8df766c1ce822b7f",
+      "verifiedSourceUnchanged": true
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\Mesh\\MissJulia.asset",
+      "destination": "Assets/ScratchActors/Original/Mesh/MissJulia.asset",
+      "sourceSha256": "a34f5f9df44fe632b708849d797994c43f4490978cc12f0ed05cb1d9f9a60db4",
+      "destinationSha256": "a34f5f9df44fe632b708849d797994c43f4490978cc12f0ed05cb1d9f9a60db4",
+      "sourceGuid": "1a779affc4f495247a3618044bbf77fa",
+      "destinationGuid": "986984a2dfd3564b9d54f48617d6c84d",
+      "verifiedSourceUnchanged": true
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\Texture2D\\Marcus Reed.texture2D",
+      "destination": "Assets/ScratchActors/Original/Texture2D/Marcus Reed.texture2D",
+      "sourceSha256": "2bdd4492da30bd74c7735c654417b6c7e2cc144266750db96c22158dc50d4e08",
+      "destinationSha256": "7b6043fe7f88cb9d6e3c33a77d189c7e676c801eca0f668430d7937a848bff72",
+      "sourceGuid": "f4917a51a7e5fca4596671a4c7c471fb",
+      "destinationGuid": "969a67139b5c556598e4214c09fcb90e",
+      "verifiedSourceUnchanged": true
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\Texture2D\\MissJuliaBody_C.texture2D",
+      "destination": "Assets/ScratchActors/Original/Texture2D/MissJuliaBody_C.texture2D",
+      "sourceSha256": "de88beec5c613790383f0947b1ff1f27dddf853ca70f9ca528bb47d5f45775e4",
+      "destinationSha256": "53ad13b443e066ba3b0292474290b612f9208124314005d606debe1bd792fe81",
+      "sourceGuid": "e549fbbf253dbb149a4762d89336bdd6",
+      "destinationGuid": "70d4190e48f65cef926bc3b9b3bd4e48",
+      "verifiedSourceUnchanged": true
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\AnimationClip\\Looking Marcus.anim",
+      "destination": "Assets/ScratchActors/Original/AnimationClip/Looking Marcus.anim",
+      "sourceSha256": "cbe34f5e6aad77cbc0388210564759fe27c4d3fbaea07bede8d2ebad42404a80",
+      "destinationSha256": "cbe34f5e6aad77cbc0388210564759fe27c4d3fbaea07bede8d2ebad42404a80",
+      "sourceGuid": "0da0d3bd84f79b748b12ca5c6a995c4a",
+      "destinationGuid": "a92a617ba1c35b6d8d5be26d16c09795",
+      "verifiedSourceUnchanged": true
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\AnimationClip\\CrouchFixed.anim",
+      "destination": "Assets/ScratchActors/Original/AnimationClip/CrouchFixed.anim",
+      "sourceSha256": "456b037be3e89a77dc1c8052c9c698e70f4aaf2d905341c81db9f55f0b4d1fa0",
+      "destinationSha256": "456b037be3e89a77dc1c8052c9c698e70f4aaf2d905341c81db9f55f0b4d1fa0",
+      "sourceGuid": "2ddb476a1bbe3e747b5eb84c4d178c5e",
+      "destinationGuid": "6bbf696d803e562eb106c64f530ec0bd",
+      "verifiedSourceUnchanged": true
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\Texture2D\\MissJuliaFace_C.texture2D",
+      "destination": "Assets/ScratchActors/Original/Texture2D/MissJuliaFace_C.texture2D",
+      "sourceSha256": "441ee87c144867af1d2f252efa0f337f1526a6b4c24ec3edbfd113ec9aacf605",
+      "destinationSha256": "628fe7fa4056da272673f763c13db37a191ec4a0c489c5ef10355e050d76d56b",
+      "sourceGuid": "fe7a2b3cd6b0b9c43ba2bcb8322442cd",
+      "destinationGuid": "2b3a5fde785d5958b6049c0f27b80fcd",
+      "verifiedSourceUnchanged": true
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\AnimationClip\\Tired Run Player.anim",
+      "destination": "Assets/ScratchActors/Original/AnimationClip/Tired Run Player.anim",
+      "sourceSha256": "ab82137f7797f00bb5569c103c9f858ffe5135facbb8ae8079ddcc1bbf702ca4",
+      "destinationSha256": "ab82137f7797f00bb5569c103c9f858ffe5135facbb8ae8079ddcc1bbf702ca4",
+      "sourceGuid": "98afe2858bdb27d42bdddb3f3a5af7da",
+      "destinationGuid": "3a807cb2c5ec5319adb093a39b67a38b",
+      "verifiedSourceUnchanged": true
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\AnimationClip\\Walk Player.anim",
+      "destination": "Assets/ScratchActors/Original/AnimationClip/Walk Player.anim",
+      "sourceSha256": "f6e8ec58b16c29886c934d61b72abba16ae78c91cbddc5e8e8311c03b5344cdd",
+      "destinationSha256": "f6e8ec58b16c29886c934d61b72abba16ae78c91cbddc5e8e8311c03b5344cdd",
+      "sourceGuid": "81e4ca10e7395024096d2e622f5bd71f",
+      "destinationGuid": "884c062f3c635769a7b3552480ec946b",
+      "verifiedSourceUnchanged": true
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\AnimationClip\\Jump.anim",
+      "destination": "Assets/ScratchActors/Original/AnimationClip/Jump.anim",
+      "sourceSha256": "b4a700ff3721ac2e704599037fb908ea3be63702c20ff33463c74e98e0165e4f",
+      "destinationSha256": "b4a700ff3721ac2e704599037fb908ea3be63702c20ff33463c74e98e0165e4f",
+      "sourceGuid": "353632dc5cc6b374599fd87ecde5080d",
+      "destinationGuid": "9ad0e31852ca5b45b5aa3ae5450fa378",
+      "verifiedSourceUnchanged": true
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\AnimationClip\\Crouch Walk Forward.anim",
+      "destination": "Assets/ScratchActors/Original/AnimationClip/Crouch Walk Forward.anim",
+      "sourceSha256": "4460f58a4f50bac440c48772c3778685d52632a1b7b07139fefc2286bada9327",
+      "destinationSha256": "4460f58a4f50bac440c48772c3778685d52632a1b7b07139fefc2286bada9327",
+      "sourceGuid": "7d82300bf1e4b7a4ba3d1c6fd6e72608",
+      "destinationGuid": "720b7052dfe75044a7680e08bdc95422",
+      "verifiedSourceUnchanged": true
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\AnimationClip\\Idle_Stance_01.anim",
+      "destination": "Assets/ScratchActors/Original/AnimationClip/Idle_Stance_01.anim",
+      "sourceSha256": "ee0ad3bcb8e1a46344690e06f4b45a601115027da42200e6f0d5f9d242644ea6",
+      "destinationSha256": "ee0ad3bcb8e1a46344690e06f4b45a601115027da42200e6f0d5f9d242644ea6",
+      "sourceGuid": "88c0b67aca3ede4448b85f4f2a39bbde",
+      "destinationGuid": "78f55c3c0e9c589cb9194b0608a292ee",
+      "verifiedSourceUnchanged": true
+    }
+  ],
+  "namespace": "c6751c8e-3e94-4d2a-a83d-1c3761d57262",
+  "adaptations": [
+    "Original Marcus and Julia meshes, textures, skeletons and weights retained. Material copies converted to Built-in Standard.",
+    "Player Animator removed at user request after sampling recovered idle pose. Static model scale1.03. Original standing eye restored at root+.75m; added crouch eye pivot removed.",
+    "Complete original body retained in Edit and shadow. Derived local-camera mesh omits head, collar and central shirt/waist clipping triangle indices only. Vertices, UVs, weights and original source mesh unchanged.",
+    "Julia retains recovered idle and Walk clips in a newly composed two-state controller. No recovered NPC AI or networking is claimed."
+  ],
+  "npcIdle": "Original/AnimationClip/elderly-idle (1).anim",
+  "verifiedOriginalFiles": 19,
+  "integrationAssets": [
+    {
+      "path": "Assets/ScratchActors/Integration/Marcus static camera final.asset",
+      "kind": "Current derived first-person triangle-index mesh; full source model kept."
+    },
+    {
+      "path": "Assets/ScratchActors/Integration/Julia idle original.controller",
+      "kind": "New two-state controller: original elderly-idle (1) and original Walk."
+    }
+  ],
+  "runtimeIntegration": [
+    "SenderoScratchBody remains static at user request; no player animation or camera changes in this revision.",
+    "Two separate instances of the recovered Julia model/avatar/materials/bones, sharing the same original idle and Walk clips. No new art or copied mesh files added.",
+    "First encounter retains original3+4 knock arrival and visible lateral approach beside the entrance frame. Previous instant reveal has been disabled.",
+    "Second encounter corrected to dining/lamp/broom side of Frame_Wide (1). Player approaches +X from dining toward room, NPC emerges from viewer-left (world+Z), trigger .90m before crossing. First encounter prerequisite and same dialogue retained.",
+    "Each has independent collider/Animator/scare audio/footsteps and once-per-Play state. Both say the same exact existing lines and move aside after the reply.",
+    "Shared original-style text UI assigns its active conversation owner only when that NPC begins. Global conversation lock serializes control/cursor ownership.",
+    "Transitions use CrossFadeInFixedTime so recovered Walk can become visible during the short approach. Clip poses, weights, bones, meshes and original source files unchanged."
+  ],
+  "historicalAdaptationsBeforeHouseRevision": [
+    "Visual-only prefab copies retain complete bone hierarchies, skinned meshes and avatars. Original scripts, camera, physics/network/IK, quest and NPC AI are omitted; they are not functional recovered systems in this map.",
+    "Marcus uses the recovered Player controller and its parameter contract. Root motion disabled; existing Sendero movement remains authoritative.",
+    "Julia omits BUCK AI locomotion controller; recovered elderly idle motion will be used in a new single-state idle controller. Greeting and access logic are new.",
+    "Three original albedo materials normalized to Unity2021 arrays and Built-in Standard; original textures, UVs and values retained."
+  ],
+  "historicalRuntimeIntegrationBeforeHouseRevision": [
+    "SenderoJuliaGreeting: new Spanish text dialogue, one reply, permission and front-door opening. No synthesized or recovered voice is claimed.",
+    "SenderoScratchBody: new local adapter reads original movement and drives original Scratch Player animator parameter contract; root motion disabled. Original networking and object/hand IK are not transplanted.",
+    "Original FirstPersonController receives only a read-only IsCrouching property. Its scene crouch centers are aligned to preserve the original capsule bottom while resizing. An isolated camera-height pivot follows original animated head translation only while crouching and checks nearby surfaces.",
+    "Full male mesh retained in Edit; a derived local-camera mesh excludes head/neck, with original complete shadow. Body hidden while seated or in original car service view; no driving/grab/flashlight hand IK was added.",
+    "Original flashlight intensity/colour remain; shadow-only character layer29 is excluded from that light. Environment lights retain full character shadows."
+  ],
+  "currentSecondEncounter": "Dining side next to lantern and broom; green reference route dining-to-room with right turn; previous right/room-side placement superseded."
+}
