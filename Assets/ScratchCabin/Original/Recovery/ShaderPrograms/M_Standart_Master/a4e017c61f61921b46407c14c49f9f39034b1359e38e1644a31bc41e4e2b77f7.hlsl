@@ -1,0 +1,99 @@
+#ifndef RECOVERED_UNIFORM__WorldSpaceLightPos0
+#define RECOVERED_UNIFORM__WorldSpaceLightPos0
+float4 _WorldSpaceLightPos0;
+#endif
+#ifndef RECOVERED_UNIFORM_unity_LightShadowBias
+#define RECOVERED_UNIFORM_unity_LightShadowBias
+float4 unity_LightShadowBias;
+#endif
+#ifndef RECOVERED_UNIFORM_UnityInstancing_PerDraw0
+#define RECOVERED_UNIFORM_UnityInstancing_PerDraw0
+struct unity_Builtins0Array_RecoveredType { float4x4 unity_ObjectToWorldArray; float4x4 unity_WorldToObjectArray; float2 unity_LODFadeArray; float2 _RecoveredPadding136; };
+cbuffer UnityInstancing_PerDraw0 { unity_Builtins0Array_RecoveredType unity_Builtins0Array[2] : packoffset(c0); };
+#endif
+#ifndef RECOVERED_UNIFORM_UnityDrawCallInfo
+#define RECOVERED_UNIFORM_UnityDrawCallInfo
+cbuffer UnityDrawCallInfo { int unity_BaseInstanceID : packoffset(c0.x); };
+#endif
+#ifndef RECOVERED_UNIFORM_unity_MatrixVP
+#define RECOVERED_UNIFORM_unity_MatrixVP
+float4x4 unity_MatrixVP;
+#endif
+float4 RecoveredVSCB4(uint index) { uint instanceIndex=index/9; uint fieldIndex=index%9; switch(fieldIndex) {
+case 0: return float4(unity_Builtins0Array[instanceIndex].unity_ObjectToWorldArray[0][0],unity_Builtins0Array[instanceIndex].unity_ObjectToWorldArray[1][0],unity_Builtins0Array[instanceIndex].unity_ObjectToWorldArray[2][0],unity_Builtins0Array[instanceIndex].unity_ObjectToWorldArray[3][0]);
+case 1: return float4(unity_Builtins0Array[instanceIndex].unity_ObjectToWorldArray[0][1],unity_Builtins0Array[instanceIndex].unity_ObjectToWorldArray[1][1],unity_Builtins0Array[instanceIndex].unity_ObjectToWorldArray[2][1],unity_Builtins0Array[instanceIndex].unity_ObjectToWorldArray[3][1]);
+case 2: return float4(unity_Builtins0Array[instanceIndex].unity_ObjectToWorldArray[0][2],unity_Builtins0Array[instanceIndex].unity_ObjectToWorldArray[1][2],unity_Builtins0Array[instanceIndex].unity_ObjectToWorldArray[2][2],unity_Builtins0Array[instanceIndex].unity_ObjectToWorldArray[3][2]);
+case 3: return float4(unity_Builtins0Array[instanceIndex].unity_ObjectToWorldArray[0][3],unity_Builtins0Array[instanceIndex].unity_ObjectToWorldArray[1][3],unity_Builtins0Array[instanceIndex].unity_ObjectToWorldArray[2][3],unity_Builtins0Array[instanceIndex].unity_ObjectToWorldArray[3][3]);
+case 4: return float4(unity_Builtins0Array[instanceIndex].unity_WorldToObjectArray[0][0],unity_Builtins0Array[instanceIndex].unity_WorldToObjectArray[1][0],unity_Builtins0Array[instanceIndex].unity_WorldToObjectArray[2][0],unity_Builtins0Array[instanceIndex].unity_WorldToObjectArray[3][0]);
+case 5: return float4(unity_Builtins0Array[instanceIndex].unity_WorldToObjectArray[0][1],unity_Builtins0Array[instanceIndex].unity_WorldToObjectArray[1][1],unity_Builtins0Array[instanceIndex].unity_WorldToObjectArray[2][1],unity_Builtins0Array[instanceIndex].unity_WorldToObjectArray[3][1]);
+case 6: return float4(unity_Builtins0Array[instanceIndex].unity_WorldToObjectArray[0][2],unity_Builtins0Array[instanceIndex].unity_WorldToObjectArray[1][2],unity_Builtins0Array[instanceIndex].unity_WorldToObjectArray[2][2],unity_Builtins0Array[instanceIndex].unity_WorldToObjectArray[3][2]);
+case 7: return float4(unity_Builtins0Array[instanceIndex].unity_WorldToObjectArray[0][3],unity_Builtins0Array[instanceIndex].unity_WorldToObjectArray[1][3],unity_Builtins0Array[instanceIndex].unity_WorldToObjectArray[2][3],unity_Builtins0Array[instanceIndex].unity_WorldToObjectArray[3][3]);
+case 8: return float4(unity_Builtins0Array[instanceIndex].unity_LODFadeArray.x,unity_Builtins0Array[instanceIndex].unity_LODFadeArray.y,0.0,0.0);
+default: return 0; } }
+// 3Dmigoto declarations
+#define cmp -
+
+
+void RecoveredVS(
+  float4 v0 : POSITION0,
+  float4 v1 : TANGENT0,
+  float3 v2 : NORMAL0,
+  float4 v3 : TEXCOORD0,
+  float4 v4 : TEXCOORD1,
+  float4 v5 : TEXCOORD2,
+  float4 v6 : TEXCOORD3,
+  float4 v7 : COLOR0,
+  uint v8 : SV_InstanceID0,
+  out float4 o0 : SV_POSITION0,
+  out float3 o1 : TEXCOORD1,
+  out uint o2 : SV_InstanceID0)
+{
+// Needs manual fix for instruction:
+// unknown dcl_: dcl_input_sgv v8.x, instance_id
+  float4 r0,r1,r2;
+  uint4 bitmask, uiDest;
+  float4 fDest;
+
+  r0.x = (int)v8.x + asint((float4(asfloat(unity_BaseInstanceID),0.0,0.0,0.0)).x);
+  r0.x = (int)r0.x * 9;
+  r0.yzw = RecoveredVSCB4(r0.x+1).xyz * v0.yyy;
+  r0.yzw = RecoveredVSCB4(r0.x+0).xyz * v0.xxx + r0.yzw;
+  r0.yzw = RecoveredVSCB4(r0.x+2).xyz * v0.zzz + r0.yzw;
+  o1.xyz = RecoveredVSCB4(r0.x+3).xyz * v0.www + r0.yzw;
+  r1.xyzw = RecoveredVSCB4(r0.x+1).xyzw * v0.yyyy;
+  r1.xyzw = RecoveredVSCB4(r0.x+0).xyzw * v0.xxxx + r1.xyzw;
+  r1.xyzw = RecoveredVSCB4(r0.x+2).xyzw * v0.zzzz + r1.xyzw;
+  r1.xyzw = RecoveredVSCB4(r0.x+3).xyzw * v0.wwww + r1.xyzw;
+  r0.y = cmp((float4(unity_LightShadowBias.x,unity_LightShadowBias.y,unity_LightShadowBias.z,unity_LightShadowBias.w)).z != 0.000000);
+  if (r0.y != 0) {
+    r2.x = dot(v2.xyz, RecoveredVSCB4(r0.x+4).xyz);
+    r2.y = dot(v2.xyz, RecoveredVSCB4(r0.x+5).xyz);
+    r2.z = dot(v2.xyz, RecoveredVSCB4(r0.x+6).xyz);
+    r0.x = dot(r2.xyz, r2.xyz);
+    r0.x = rsqrt(r0.x);
+    r0.xyz = r2.xyz * r0.xxx;
+    r2.xyz = -r1.xyz * (float4(_WorldSpaceLightPos0.x,_WorldSpaceLightPos0.y,_WorldSpaceLightPos0.z,_WorldSpaceLightPos0.w)).www + (float4(_WorldSpaceLightPos0.x,_WorldSpaceLightPos0.y,_WorldSpaceLightPos0.z,_WorldSpaceLightPos0.w)).xyz;
+    r0.w = dot(r2.xyz, r2.xyz);
+    r0.w = rsqrt(r0.w);
+    r2.xyz = r2.xyz * r0.www;
+    r0.w = dot(r0.xyz, r2.xyz);
+    r0.w = -r0.w * r0.w + 1;
+    r0.w = sqrt(r0.w);
+    r0.w = (float4(unity_LightShadowBias.x,unity_LightShadowBias.y,unity_LightShadowBias.z,unity_LightShadowBias.w)).z * r0.w;
+    r1.xyz = -r0.xyz * r0.www + r1.xyz;
+  }
+  r0.xyzw = (float4(unity_MatrixVP[0][1],unity_MatrixVP[1][1],unity_MatrixVP[2][1],unity_MatrixVP[3][1])).xyzw * r1.yyyy;
+  r0.xyzw = (float4(unity_MatrixVP[0][0],unity_MatrixVP[1][0],unity_MatrixVP[2][0],unity_MatrixVP[3][0])).xyzw * r1.xxxx + r0.xyzw;
+  r0.xyzw = (float4(unity_MatrixVP[0][2],unity_MatrixVP[1][2],unity_MatrixVP[2][2],unity_MatrixVP[3][2])).xyzw * r1.zzzz + r0.xyzw;
+  r0.xyzw = (float4(unity_MatrixVP[0][3],unity_MatrixVP[1][3],unity_MatrixVP[2][3],unity_MatrixVP[3][3])).xyzw * r1.wwww + r0.xyzw;
+  r1.x = (float4(unity_LightShadowBias.x,unity_LightShadowBias.y,unity_LightShadowBias.z,unity_LightShadowBias.w)).x / r0.w;
+  r1.x = min(0, r1.x);
+  r1.x = max(-1, r1.x);
+  r0.z = r1.x + r0.z;
+  r1.x = min(r0.z, r0.w);
+  r1.x = r1.x + -r0.z;
+  o0.z = (float4(unity_LightShadowBias.x,unity_LightShadowBias.y,unity_LightShadowBias.z,unity_LightShadowBias.w)).y * r1.x + r0.z;
+  o0.xyw = r0.xyw;
+  o2.x = v8.x;
+  return;
+}
