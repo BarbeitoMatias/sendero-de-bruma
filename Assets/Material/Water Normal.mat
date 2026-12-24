@@ -1,0 +1,140 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Water Normal
+  m_Shader: {fileID: 4800000, guid: 6046cd5e7f655414aaca54cebf5d238f, type: 3}
+  m_ValidKeywords:
+  - _BUMPMODE_SINGLE
+  - _DEPTHFOG_ON
+  - _FOAM_ON
+  - _WHITECAPS_ON
+  m_InvalidKeywords:
+  - _ALPHABLEND_ON
+  - _DISPLACEMENTMODE_OFF
+  - _DISTORTIONQUALITY_LOW
+  - _NORMALMAP
+  - _REFLECTIONTYPE_NONE
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 3000
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _BumpMap:
+        m_Texture: {fileID: 2800000, guid: cc752b2d6db90474fa922b0fc1d0db57, type: 3}
+        m_Scale: {x: 0.1, y: 0.1}
+        m_Offset: {x: 0, y: 0}
+      _BumpMapLarge:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _CapsMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _CausticsTex:
+        m_Texture: {fileID: 2800000, guid: 706a09afcd3923a478644e00595e808d, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Cube:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _DisplacementTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _FlowMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _FoamTex:
+        m_Texture: {fileID: 2800000, guid: b3a4aafdd04f01d4a93c787c985ca65b, type: 3}
+        m_Scale: {x: 0.5, y: 0.5}
+        m_Offset: {x: 0, y: 0}
+      _ReflectionTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      _Amplitude: 0.05
+      _BumpLargeStrength: 1
+      _BumpMode: 0
+      _BumpScale: 1
+      _BumpStrength: 1
+      _CapsIntensity: 0.27
+      _CapsSize: 2
+      _CapsSpeed: 1
+      _Caustics: 0
+      _CausticsEnd: 10
+      _CausticsIntensity: 4
+      _CausticsSpeed: 1
+      _CausticsStart: 0
+      _CubeDist: 0.05
+      _Cutoff: 0.5
+      _DepthEnd: -6.55
+      _DepthStart: 2.67
+      _DetailNormalMapScale: 1
+      _DisplacementMode: 0
+      _Distortion: 49.6
+      _DistortionQuality: 1
+      _DstBlend: 10
+      _EdgeFade: 7.43
+      _EnableFog: 1
+      _FOAM: 1
+      _FlowIntensity: 1
+      _FlowSpeed: 1
+      _FoamSize: 22.41
+      _Frequency: 1
+      _GlossMapScale: 1
+      _Glossiness: 1
+      _GlossyReflections: 1
+      _Metallic: 0
+      _Mode: 2
+      _OcclusionStrength: 1
+      _Parallax: 0.02
+      _Reflection: 1
+      _ReflectionNormals: 1
+      _ReflectionType: 0
+      _RimPower: 0.5
+      _Scatter: 0
+      _Smoothing: 1
+      _Smoothness: 1
+      _SmoothnessTextureChannel: 0
+      _SpecularHighlights: 1
+      _Speed: 1
+      _SrcBlend: 5
+      _Steepness: 1
+      _Tess: 4
+      _UVSec: 0
+      _WhiteCaps: 1
+      _WorldSpace: 0
+      _ZWrite: 0
+      _specFresnel: 2
+      _specIntensity: 1
+    m_Colors:
+      _Color: {r: 0.3852201, g: 0.42831826, b: 0.5, a: 1}
+      _CubeColor: {r: 1, g: 1, b: 1, a: 1}
+      _DepthColor: {r: 0.254717, g: 0.254717, b: 0.254717, a: 1}
+      _DisplacementSpeed: {r: 1, g: 1, b: 1, a: 1}
+      _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+      _FoamColor: {r: 1, g: 1, b: 1, a: 1}
+      _ScatterColor: {r: 0, g: 1, b: 1, a: 1}
+      _ScatterParams: {r: 1, g: 0, b: 1, a: 1}
+      _SpecColor: {r: 1, g: 1, b: 1, a: 1}
+      _Speeds: {r: 0.1, g: 0.1, b: 0.1, a: 0.1}
+      _SpeedsLarge: {r: 0.5, g: 0.5, b: 0, a: 0}
+      _WDirectionAB: {r: 0.3, g: 0.85, b: 0.85, a: 0.25}
+      _WDirectionCD: {r: 0.1, g: 0.9, b: 0.5, a: 0.5}
+      _WSpeed: {r: 1.2, g: 1.375, b: 1.1, a: 1.5}
+  m_BuildTextureStacks: []

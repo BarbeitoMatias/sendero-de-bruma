@@ -1,0 +1,285 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -299433217, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: ep4_intro Shared Data
+  m_EditorClassIdentifier:
+  m_TableCollectionName: ep4_intro
+  m_TableCollectionNameGuidString: 957150b1123cd2b4dac43d18f1eb2ab8
+  m_Entries:
+  - m_Id: 12856197120
+    m_Key: ni
+    m_Metadata:
+      m_Items: []
+  - m_Id: 271078522880
+    m_Key: IronbarkLookout
+    m_Metadata:
+      m_Items: []
+  - m_Id: 696162844672
+    m_Key: Date
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751439577088
+    m_Key: IntroText1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 808943484928
+    m_Key: IntroText2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847195537408
+    m_Key: IntroText3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 880510894080
+    m_Key: IntroText4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 922256801792
+    m_Key: IntroText5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1011373178880
+    m_Key: IntroText6
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1167405481984
+    m_Key: IntroText7
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1194148364288
+    m_Key: IntroText8
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1209923141632
+    m_Key: IntroText9
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1229032390656
+    m_Key: IntroText10
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1244316434432
+    m_Key: IntroText11
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1260120571904
+    m_Key: IntroText12
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1363510165504
+    m_Key: IntroText13
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1437753540608
+    m_Key: IntroText14
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1448776171520
+    m_Key: IntroText15
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1460096598016
+    m_Key: IntroText16
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1471224086528
+    m_Key: IntroText17
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14097298355781632
+    m_Key: Night1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16705741986070528
+    m_Key: TimeIntro2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25691461400526848
+    m_Key: Night2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30480794875723776
+    m_Key: Seq4Intro1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30480835745021952
+    m_Key: Seq4Intro2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30480860533358592
+    m_Key: Seq4Intro3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30480875062427648
+    m_Key: Seq4Intro4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30480893500588032
+    m_Key: Seq4Intro5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30480917131296768
+    m_Key: Seq4Intro6
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30481446184026112
+    m_Key: 'Seq4Intro0
+
+      '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37715591062749184
+    m_Key: 'Seq6Intro0
+
+      '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37715676416835584
+    m_Key: 'Seq6Intro1
+
+      '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37715693718339584
+    m_Key: Seq6Intro2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37715782050381824
+    m_Key: Seq6Intro3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53669340369256448
+    m_Key: Seq7Intro1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53669363056246784
+    m_Key: Seq7Intro2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53669381674762240
+    m_Key: Seq7Intro3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53669418358145024
+    m_Key: Seq7Intro4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53670129154260992
+    m_Key: 2NightsLater
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53670820300062720
+    m_Key: Seq7Time
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53673374832525312
+    m_Key: Seq8Intro1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53673438070046720
+    m_Key: Seq8Intro2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53673451600871424
+    m_Key: Seq8Intro3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53673463051321344
+    m_Key: Seq8Intro4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53673474443051008
+    m_Key: Seq8Intro5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634142885347328
+    m_Key: Seq8Outro1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634222048641024
+    m_Key: Seq8Outro2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634234312785920
+    m_Key: Seq8Outro3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634252276989952
+    m_Key: Seq8Outro4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634368425656320
+    m_Key: Seq8Outro5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634425954729984
+    m_Key: Seq8Outro6
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634456820613120
+    m_Key: Seq8Outro7
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634495290769408
+    m_Key: Seq8Outro8
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634523476492288
+    m_Key: Seq8Outro9
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634566950453248
+    m_Key: Seq8Outro10
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634590639882240
+    m_Key: Seq8Outro11
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634621967138816
+    m_Key: Seq8Outro12
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634657299955712
+    m_Key: Seq8Outro13
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634692053958656
+    m_Key: Seq8Outro14
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634719140773888
+    m_Key: Seq8Outro15
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54704119584571392
+    m_Key: IntroTextNew1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55131257135611904
+    m_Key: PleaseBeSafe
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 5256406751034736646
+  references:
+    version: 2
+    RefIds:
+    - rid: 5256406751034736646
+      type:
+        class: DistributedUIDGenerator
+        ns: UnityEngine.Localization.Tables
+        asm: Unity.Localization
+      data:
+        m_CustomEpoch: 1683201073600

@@ -1,0 +1,295 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: ep4_controls_ja-JP
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: ja-JP
+  m_SharedData: {fileID: 11400000, guid: aaa6307b7277e934cb1cb054c593af74, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 176501997568
+    m_Localized: '[C] しゃがむ'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6724242063671296
+    m_Localized: '[SPACE] 出かける'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7855080050442240
+    m_Localized: '[G] 投げる'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4085905603608576
+    m_Localized: '[SPACE] 起きる'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8995552730988544
+    m_Localized: '[ESC] メッセージを読む'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10814857462333440
+    m_Localized: '[G] 投げる
+
+      [RMB Hold] 利用する'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11865640068890624
+    m_Localized: '[LMB] なでる'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12580979735969792
+    m_Localized: '[G] 投げる
+
+      [F] 利用する'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22173448286945280
+    m_Localized: '[SPACE] 降りる'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 50291152055091200
+    m_Localized: '[WASD] 乗ること'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54331795442155520
+    m_Localized: '[G] 投げるために
+
+      [RMB] 飲む'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54593912716050432
+    m_Localized: NOT REQUIRED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54594174654529536
+    m_Localized: NOT REQUIRED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54594755896983552
+    m_Localized: NOT REQUIRED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54594966232940544
+    m_Localized: NOT REQUIRED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54595177596502016
+    m_Localized: NOT REQUIRED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54595373386612736
+    m_Localized: NOT REQUIRED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54595924820148224
+    m_Localized: NOT REQUIRED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54596100787978240
+    m_Localized: NOT REQUIRED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60931095685152768
+    m_Localized: NOT REQUIRED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66271829640527872
+    m_Localized: エピソード
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66271882320986112
+    m_Localized: ディスコード
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66271902877270016
+    m_Localized: オプション
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66272083328811008
+    m_Localized: クレジット
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66272113951424512
+    m_Localized: 出口
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66272159572869120
+    m_Localized: 戻る
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66272253793714176
+    m_Localized: 保存されたゲームを選んでください
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66272314116194304
+    m_Localized: 新しいゲーム
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66272469771010048
+    m_Localized: コンビニエンスストア
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66272587165384704
+    m_Localized: 激しい雨
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66272912471408640
+    m_Localized: 停電
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66273029953863680
+    m_Localized: 電力が復旧
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66274151133265920
+    m_Localized: もしシェアしたいストーリーがあれば、以下に送ってください：
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66274327675715584
+    m_Localized: 'Fears to Fathom』はエピソード形式のサイコホラーゲームで、各エピソードでは生き残った者たちによる短い物語が展開される。
+
+
+      あなたがプレーしているのは第4話で、第5話はもうすぐです。
+
+
+      エピソード再生時間：～2時間。'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67333991150567424
+    m_Localized: '[Shift] スプリントへ'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 102783405020282880
+    m_Localized: '[WASD] 運転する'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 118308665693962240
+    m_Localized: '[G] 投げる
+
+      [Hold RMB] 使用する'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 118327997564059648
+    m_Localized: '[Scroll] ズームする'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 120617519802875904
+    m_Localized: '[G] 投げる
+
+      [RMB] 開ける/閉める
+
+      [LMB] 使用する'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 122362167776903168
+    m_Localized: '[G] 投げる
+
+      [LMB] 使用する'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 122714124366512128
+    m_Localized: '[G] 投げる
+
+      [LMB] ストーブに置く'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 128807471308996608
+    m_Localized: '[LMB] おしっこをする'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 128948085744861184
+    m_Localized: '[SPACE] 戻るために'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 130042921600286720
+    m_Localized: '[SPACE] おしっこをする'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 132613576699019264
+    m_Localized: ガンマ設定
+    m_Metadata:
+      m_Items: []
+  - m_Id: 132619816409890816
+    m_Localized: 完了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 139046519755636736
+    m_Localized: '[RMB] ちびちび飲む'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 140085270556573696
+    m_Localized: '[LMB] 写真を撮る'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 142684612090003456
+    m_Localized: 最初の夜
+    m_Metadata:
+      m_Items: []
+  - m_Id: 142684632189108224
+    m_Localized: 森で煙
+    m_Metadata:
+      m_Items: []
+  - m_Id: 151739625265299456
+    m_Localized: '[Hold RMB] 使用する'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 151740643596173312
+    m_Localized: '[Hold LMB] 掃除する
+
+      [Scroll] ズームする'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 152836754972999680
+    m_Localized: '[Hold RMB] 使用する
+
+      [Space] 戻る'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 160760765312794624
+    m_Localized: '[Space] 写真を撮る'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 163304503125868544
+    m_Localized: '[LMB] 隠す'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 169119981857538048
+    m_Localized: 何か変なこと
+    m_Metadata:
+      m_Items: []
+  - m_Id: 169120001440743424
+    m_Localized: 道に迷ったハイカー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 169120073129787392
+    m_Localized: 放棄された
+    m_Metadata:
+      m_Items: []
+  - m_Id: 170567792125935616
+    m_Localized: '[LMB] 寝る
+
+      [RMB] 隠す'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 170567825139302400
+    m_Localized: '[LMB] 寝る'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 172907739785641984
+    m_Localized: キャンプ場のレポート
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

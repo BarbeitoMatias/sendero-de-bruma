@@ -1,0 +1,83 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: ep4_smiley_pt-BR
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: pt-BR
+  m_SharedData: {fileID: 11400000, guid: beeb2870a58169740898498ae954338f, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 9605611520
+    m_Localized: Olá! Sou o Smiley, seu assiste pessoal de confiança, estou aqui para ajudar você a aproveitar o máximo do seu computador hoje.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 154581729280
+    m_Localized: Pronto para usar um pouco de magia digital com a sua consola? Digite “HELP” para obter a lista de comandos.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 201897672704
+    m_Localized: Parece que você está pronto para enfrentar alguns zumbis e se divertir à beça! Boa sorte, e mire na cabeça!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 273779654656
+    m_Localized: Bem-vindo ao software de relatório de serviço de última geração desenvolvido pela sede da Ironbark. Meça as condições climáticas com o equipamento fornecido e registre dados precisos para serem enviados ao QG para avaliação.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 409704464384
+    m_Localized: Esse e o mapa da trilha do Ironbark State Park! Se você está planejando uma caminhada, ajudando caminhantes, ou só quer explorar a beleza do parque do comforto de sua tela, estou aqui para ajudar.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 427920326656
+    m_Localized: Surpresa! Você me achou! Como posso ajudar você hoje?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 582253936640
+    m_Localized: Boa noite, Torre 11, como está seu dia?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 603674247168
+    m_Localized: O que você tem em mente hoje?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 633588023296
+    m_Localized: Como posso melhorar o seu dia?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 666404257792
+    m_Localized: 'Clique-clique! Aqui está um fato aleatório para você: o mel nunca estraga. Arqueólogos encontraram potes de mel em tumbas egípcias antigas que têm mais de 3.000 anos e ainda são perfeitamente consumíveis!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 695625973760
+    m_Localized: 'Clique-clique! Aqui está um fato aleatório para você: a Floresta Amazônica produz 20% do oxigênio do mundo. É muitas vezes referido como o “pulmão da Terra” pelo seu papel crucial na geração do oxigénio que respiramos.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 717801259008
+    m_Localized: 'Clique-clique! Aqui está um fato aleatório para você: o Monte Everest, a montanha mais alta do mundo, continua a crescer cerca de 0,6 centímetros a cada ano devido aos movimentos das placas tectônicas!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 748662947840
+    m_Localized: 'Clique-clique! Aqui está um fato aleatório para você: o Grand Canyon, nos Estados Unidos, não é apenas de tirar o fôlego, mas também incrivelmente antigo. Estima-se que tenha cerca de 6 milhões de anos.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803335700480
+    m_Localized: 'Clique-clique! Aqui está um fato aleatório para você: a Antártida é o continente mais ventoso da Terra, com algumas áreas costeiras experimentando ventos atingindo velocidades de até 321 quilômetros por hora'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2566097988091904
+    m_Localized: Solteiro? eu conheço alguns sites de namoro só para você!
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

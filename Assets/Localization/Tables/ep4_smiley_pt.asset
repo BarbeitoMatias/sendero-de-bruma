@@ -1,0 +1,83 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: ep4_smiley_pt
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: pt
+  m_SharedData: {fileID: 11400000, guid: beeb2870a58169740898498ae954338f, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 9605611520
+    m_Localized: Olá! Eu sou o Smiley, o teu assistente virtual confiante, e eu estou aqui para te ajudar a aproveitar ao máximo a tua experiência no teu pc hoje.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 154581729280
+    m_Localized: Pronto para usar um pouco de magia digital com consola? Digite “HELP” para obter a lista de comandos.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 201897672704
+    m_Localized: Parece que estás pronto para matar uns zombies e divertires-te muito! Boa sorte, e mira para a cabeça!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 273779654656
+    m_Localized: Bem-vindo ao software de relatório de serviço de última geração desenvolvido pela sede da Ironbark. Mede as condições climáticas com o equipamento fornecido e regista os dados exatos para serem enviados ao QG para avaliação.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 409704464384
+    m_Localized: Este é o mapa da trilha do Ironbark State Park! Esteja você planejando uma caminhada, ajudando os caminhantes ou apenas desejando explorar a beleza do parque no conforto da sua tela, estou aqui para ajudar.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 427920326656
+    m_Localized: Surpresa! Encontraste-me! Como é que te posso ajudar hoje?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 582253936640
+    m_Localized: Boa tarde Torre 11, como correu o teu dia?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 603674247168
+    m_Localized: O que tens em mente hoje?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 633588023296
+    m_Localized: Como é que te posso melhorar o dia?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 666404257792
+    m_Localized: 'Cllickety-Click! Aqui está um facto aleatório só para ti: Mel nunca se estraga. Arqueólogos encontraram frascos de mel em túmulos do Egito Antigo que têm mais de 3000 anos e que ainda são perfeitamente comestíveis!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 695625973760
+    m_Localized: 'Clickety-Click! Aqui está um facto aleatório só para ti: A floresta tropical da Amazónia produz 20% do oxigénio do mundo todo. É normalmente referida como "Os pulmões da Terra" devido ao seu papel importate na produção do oxigénio que respiramos.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 717801259008
+    m_Localized: 'Clickety-Click! Aqui está um facto aleatório só para ti: O Monte Evereste, a montanha mais alta do mundo, continua a crescer cerca de um quarto de uma polegada (0,6 centímetros) a cada ano que passa, devido ao movimento das placas tectónicas!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 748662947840
+    m_Localized: 'Clickety-Click! Aqui está um facto aleatório para ti: O "Grand Canyon" nos Estados Unidos é não só incrível mas também bastante velho. É estimado ter cerca de 6 milhões de anos.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803335700480
+    m_Localized: 'Clickety-Click! Aqui está uma facto aleatório para ti: A Antartica é o continente com mais vendo no mundo inteiro, com algumas áreas costais a experienciar ventos que chegam a ter velocidades de 200 milhas por hora.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2566097988091904
+    m_Localized: Solteiro? eu conheço alguns sites de namoro só para ti borracho!
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

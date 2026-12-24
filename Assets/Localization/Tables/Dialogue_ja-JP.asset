@@ -1,0 +1,3887 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Dialogue_ja-JP
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: ja-JP
+  m_SharedData: {fileID: 11400000, guid: 77902798b25dd1e448d8c5be82617a57, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 407543991418893
+    m_Localized: ようこそツインリバーダイナーへ、今日はお元気ですか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418894
+    m_Localized: 良いですね、あなたはどうですか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418895
+    m_Localized: それほど悪くない
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418896
+    m_Localized: どの席でも自由に座ってください、すぐに対応いたします！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418897
+    m_Localized: わかりました、ありがとうございます
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418921
+    m_Localized: ここはかなり入っています
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418922
+    m_Localized: トイレを教えてもらえますか?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418923
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418924
+    m_Localized: ^出口+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418920
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418925
+    m_Localized: ええ、それはしばらくの間そのようでした。高速道路がこの町を迂回して以来、物事はかなり遅いです。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418926
+    m_Localized: それは残念です。いい場所のようです
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418928
+    m_Localized: トイレを教えてもらえますか?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418929
+    m_Localized: ^出口+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418930
+    m_Localized: すぐそこです
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418931
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418932
+    m_Localized: ありがとうございました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418933
+    m_Localized: ^出口+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418927
+    m_Localized: 以前はそうでした。しかし、時代は変わると思います。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543974641664
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418882
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418883
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418884
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418885
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418886
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418889
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418890
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418891
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418892
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419039
+    m_Localized: ^exit+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419040
+    m_Localized: '[nomarkup][STATIC][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419041
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419042
+    m_Localized: '[nomarkup][STATIC][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419043
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419048
+    m_Localized: これは誰？グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419077
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419078
+    m_Localized: ノーグリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419082
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419084
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419085
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419088
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419090
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419093
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419097
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419099
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419101
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419103
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419105
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419109
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419110
+    m_Localized: タワー12、サインオフします。<br>良い夜を、新しい人よ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419118
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419120
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419121
+    m_Localized: '[nomarkup][Unintellegible][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419122
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419123
+    m_Localized: '[nomarkup][Unintellegible][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419124
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419125
+    m_Localized: '[nomarkup][Unintellegible][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419126
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419127
+    m_Localized: '[nomarkup][STATIC][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419128
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419129
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419131
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419132
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419137
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419139
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419143
+    m_Localized: '[nomarkup][STATIC][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419144
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419146
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419148
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419156
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419160
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419162
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419164
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419167
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419169
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419171
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419184
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419186
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419189
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419192
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418880
+    m_Localized: 誰がいるの？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418881
+    m_Localized: ここから出る
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418887
+    m_Localized: 誰かいるか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418888
+    m_Localized: 姿を見せてください
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418898
+    m_Localized: こんばんは。私はバーバラです,注文の準備はできましたか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418899
+    m_Localized: はい
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418900
+    m_Localized: いいえ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418901
+    m_Localized: わかりました、お時間をお取りください。すぐに戻ります、お待ちください
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418902
+    m_Localized: ありがとう
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418903
+    m_Localized: 今日は何をお求めですか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418904
+    m_Localized: チーズバーガーとフライドポテト
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418905
+    m_Localized: 焼きチーズサンドイッチとオニオンリング
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418906
+    m_Localized: チキンナゲット入りミートボールサブ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418907
+    m_Localized: あは、我々のバーガーは西部一番だぜ！<br>何か飲み物はいかがですか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418908
+    m_Localized: 何か飲み物はいかがですか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418909
+    m_Localized: よろしいですね。何か飲み物はいかがですか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418910
+    m_Localized: 大きなコカ・コーラ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418911
+    m_Localized: コーヒー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418912
+    m_Localized: ストロベリーサルシュ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418913
+    m_Localized: 完璧です,他に何かありますか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418914
+    m_Localized: それで結構です、ありがとうございます。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418915
+    m_Localized: それで終わりです
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418916
+    m_Localized: いいえ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418917
+    m_Localized: 素晴らしい、できたらすぐに食べ物を持ってきます！他に何か必要なものがあれば教えてください
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418918
+    m_Localized: やります
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418919
+    m_Localized: いいですね、感謝しています
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418934
+    m_Localized: 食べ物は楽しかったですか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418935
+    m_Localized: うん、すごく良かったよ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418936
+    m_Localized: 他に何かご注文はありますか、それともお会計をお願いしましょうか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418937
+    m_Localized: チェックお願いします
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418938
+    m_Localized: わかりました、すぐ戻ります
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418939
+    m_Localized: ありがとう
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418940
+    m_Localized: こちらがお会計です。合計金額は{0}$です
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418941
+    m_Localized: '[PAY {0}$]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418942
+    m_Localized: '[支払い{0}$と15%のチップ]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418943
+    m_Localized: '[支払い{0}$と50%のチップ]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418944
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418945
+    m_Localized: ^終了+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418946
+    m_Localized: 残りの乗り物をお楽しみください！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418947
+    m_Localized: ありがとうございます
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418948
+    m_Localized: 寛大なチップをいただき、感謝しています！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418949
+    m_Localized: はい！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418950
+    m_Localized: あなたは少し迷っているように見えます
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418951
+    m_Localized: ただ疲れただけ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418952
+    m_Localized: この場所には素晴らしいコーヒーがあります。もしコーヒーが飲みたい気分なら、ぜひ訪れてみてください
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418953
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418954
+    m_Localized: ご覧の通り、私は通常バニララテを選びます
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418955
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418956
+    m_Localized: 私はただ通り過ぎているだけです。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418957
+    m_Localized: どこに向かっているの？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418958
+    m_Localized: 新しい仕事を近くの州立公園で始める
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418959
+    m_Localized: ああ、それは素晴らしいですね。私はまだこれらの仕事が存在していることを知りませんでした
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418960
+    m_Localized: 何をしていますか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418961
+    m_Localized: ^終了+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418962
+    m_Localized: それはあなたの関心事ではありません
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418963
+    m_Localized: 私は違うと思います。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418964
+    m_Localized: ^終了+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418965
+    m_Localized: 私はファイナンスの仕事をしています。私はダウンタウンの大きな企業で金融アナリストをしています
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418966
+    m_Localized: それは興味深いです。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418967
+    m_Localized: あなたは仕事が好きですか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418968
+    m_Localized: はい、それは挑戦的ですが、私はそれを楽しんでいます。確かに私を忙しくしてくれます。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418969
+    m_Localized: それは感銘的です。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418970
+    m_Localized: うん、そうかもしれない。私は時々ジェットコースターのような存在かもしれないけど、私は自分のやっていることを嫌いじゃないよ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418971
+    m_Localized: ^終了+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418972
+    m_Localized: 私はそのような仕事をこなせる自信がありません
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418973
+    m_Localized: それはすべての人にとってではない、確かです。しかし、私はそれを非常に充実したものと感じています。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418974
+    m_Localized: ^終了+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418975
+    m_Localized: 長い運転の一日だったね？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418976
+    m_Localized: どこに向かっていますか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418977
+    m_Localized: 北に向かって配達に行く予定です。あなたはどうですか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418978
+    m_Localized: 私はアイアンバーク州立公園のスタッフです
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418979
+    m_Localized: 本当ですか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418980
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418981
+    m_Localized: ちょうど道路を下っている
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418982
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418983
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418984
+    m_Localized: 彼らが他の日に起こったことは何ですか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418985
+    m_Localized: 可能性がある
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418986
+    m_Localized: 親たちがどんな苦しみを味わっているか、想像できません,それはすべての親の最悪の悪夢です
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418987
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418988
+    m_Localized: 私たちは言えません
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418989
+    m_Localized: 親たちがどんな苦しみを味わっているか、想像できません,それはすべての親の最悪の悪夢です
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418990
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418991
+    m_Localized: 何ですか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418992
+    m_Localized: 行かなければなりません。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418993
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418994
+    m_Localized: どうか、私をひとりにしてください。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418995
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418996
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418997
+    m_Localized: 食べ物はどうですか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418998
+    m_Localized: ご一緒してもいいですか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418999
+    m_Localized: 仕事はかなり長かったね？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419000
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419001
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419002
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419003
+    m_Localized: そのバーガーはどうですか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419004
+    m_Localized: この小さな天国？この場所はほぼ私の週末のスポットです。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419005
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419006
+    m_Localized: ここは初めてですか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419007
+    m_Localized: ただ通り過ぎるだけ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419008
+    m_Localized: 安全な旅をしてください！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419009
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419010
+    m_Localized: 私はアイアンバーク州立公園の新しいスタッフです。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419011
+    m_Localized: どこに向かっていますか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419012
+    m_Localized: 私はローズバーグ出身で、この場所はほぼ私の週末のスポットです
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419013
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419014
+    m_Localized: あなたはどうですか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419015
+    m_Localized: ただ通り過ぎる
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419016
+    m_Localized: 安全な旅を！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419017
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419018
+    m_Localized: 私はアイアンバーク州立公園の新しいスタッフです。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419019
+    m_Localized: そのニュースを聞いたことがあるでしょうか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419020
+    m_Localized: どんなニュース？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419021
+    m_Localized: さて、数週間前に、公園で3人の子供が行方不明になりました。ニュースで大々的に報道されています。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419022
+    m_Localized: 彼らに何が起こったのですか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419023
+    m_Localized: 誰も知らない...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419024
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419025
+    m_Localized: 公式の報告書によると、彼らは迷子になったとされていますが、この辺りの多くの人々は別のことが起こったと考えています。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419026
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419027
+    m_Localized: 何か他にありますか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419028
+    m_Localized: ある生き物にやられたという噂があるんだ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419029
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419030
+    m_Localized: クリーチャー？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419031
+    m_Localized: うん、ビッグフットやゴートマンみたいな感じだよ。人々はその森にそんな存在がいると言っているんだ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419032
+    m_Localized: 信じていますかそれ？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419033
+    m_Localized: ^終了+ 私は行くべきだ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419034
+    m_Localized: その森では多くのハイカーやキャンパーが行方不明になっています。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419035
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419036
+    m_Localized: 彼らの中には、信じられないような話を持ち帰る人もいます。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419037
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419038
+    m_Localized: 何人かは二度と戻ってこない
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419044
+    m_Localized: 新しい人、まだあなたの名前を知りませんが、もう一度教えてください。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419045
+    m_Localized: この人は誰ですか？グリーンです。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419046
+    m_Localized: 私はジャック・グリーンです。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419047
+    m_Localized: あなたのライトがついたのを見ました。言わせてもらいますが、タワー11が再び活気づいているのを見るのは爽快ですね。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419049
+    m_Localized: 私はコナーです。ファイアータワー12です。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419050
+    m_Localized: あなたは見ていましたか？グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419051
+    m_Localized: それが仕事じゃないの？あなたが到着するまで、私はあなたのエリアをカバーしなければならなかったんだよ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419052
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419053
+    m_Localized: あなたは見ていましたか？グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419054
+    m_Localized: それが仕事じゃないの？あなたが到着するまで、私はあなたのエリアをカバーしなければならなかったんだよ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419055
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419056
+    m_Localized: 私はコナーです。ファイアタワー12です。あなたの明かりがついたのを見ました。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419057
+    m_Localized: ここでひとりになると思っていました、グリーン。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419058
+    m_Localized: あなたは見ていましたか？グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419059
+    m_Localized: それが仕事じゃないの？あなたが到着するまで、私はあなたのエリアをカバーしなければならなかったんだよ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419060
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419061
+    m_Localized: この森では決して一人ではない、あなたが到着するまで私はあなたのエリアをカバーしなければなりませんでした。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419062
+    m_Localized: ありがとうございます、多分？ グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419063
+    m_Localized: それは何ですか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419064
+    m_Localized: 何？緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419065
+    m_Localized: お名前は？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419066
+    m_Localized: ああ、ジャックだ、ジャック・ネルソン・グリーンだ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419067
+    m_Localized: とにかく、この私たちのそびえる楽園に何がお越しいたしましたか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419068
+    m_Localized: ただ変化を求めているだけです グリーン。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419069
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419070
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419071
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419072
+    m_Localized: 私はアイアンホースグリーンからの転校生です
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419073
+    m_Localized: 経験豊富な仲間だね。ミッチが君を選んだ理由がわかるよ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419074
+    m_Localized: 本当に疲れたグリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419075
+    m_Localized: 本当に疲れたグリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419076
+    m_Localized: 火をつけたか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419079
+    m_Localized: 火をつけろ 気温はこれから急降下する。嵐の中、震えながら座っていたくはないだろう。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419080
+    m_Localized: わかった、ありがとうグリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419081
+    m_Localized: 煙が見えないけど、もう火をつけたの？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419083
+    m_Localized: 薪ストーブは玄関の周りに置くべきです。火をつけてください。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419086
+    m_Localized: 火の薪はありません緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419087
+    m_Localized: 火材がない？小屋にはたくさんあるはずだ、それがマーリーがやったことだけだ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419089
+    m_Localized: ガソリンはキャビンにある必要がありますが、もし無い場合は常にストレージ小屋から供給を取ることができます。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419091
+    m_Localized: マーリー？グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419092
+    m_Localized: あなたの前にルックアウトにいたスタッフです。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419094
+    m_Localized: 彼女はひとりの根性のある女性だった。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419095
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419096
+    m_Localized: とにかく、あの火を起こした方がいいよ。嵐の中に座り続けたくないだろうから。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419098
+    m_Localized: ガソリンはキャビンにある必要がありますが、もし無い場合は常にストレージ小屋から供給を取ることができます。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419100
+    m_Localized: あっ、見つけた。煙を見つけたよ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419102
+    m_Localized: タワー11が再び生きているのを見るのは素晴らしいですね
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419104
+    m_Localized: もう夜間の報告を済ませましたか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419106
+    m_Localized: もう夜間の報告を済ませましたか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419107
+    m_Localized: はい、それは終わりました グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419108
+    m_Localized: では、とにかく、今日はサインオフするつもりです。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419111
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419112
+    m_Localized: 寝虫に噛まれないようにしてください
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419114
+    m_Localized: '[終了]おやすみ。終了。グリーン'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419115
+    m_Localized: 夜の報告はもうしましたか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419116
+    m_Localized: いいえ、私にやらせてください、グリーンさん。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419117
+    m_Localized: それなら、早くやらないといけませんよ。アイアンバークでは、サインオフする前に毎晩報告することが義務付けられています。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419119
+    m_Localized: 初めての夜にミッチを失望させたくないよね
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419130
+    m_Localized: コナー？グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419133
+    m_Localized: コピー、新人さん、わかる？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419134
+    m_Localized: ここにいます、グリーン。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419135
+    m_Localized: タワー11、コピー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419136
+    m_Localized: 今日はサインオフしようと思います。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419138
+    m_Localized: タワー12、サインオフします。<br>良い夜を、新しい人よ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419140
+    m_Localized: 寝虫に噛まれないようにしてください
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419141
+    m_Localized: 【EXIT】おやすみ、コナー。明日話すね。グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419145
+    m_Localized: 新入り、聞こえるか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419147
+    m_Localized: タワー12のコナーです、聞こえますか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419149
+    m_Localized: タワー11、聞こえてますか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419150
+    m_Localized: 了解、コナー。どうした？グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419151
+    m_Localized: 私はここにいます緑。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419152
+    m_Localized: クソったれ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419153
+    m_Localized: すみません、グリーン？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419154
+    m_Localized: なに？ グリーン？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419155
+    m_Localized: 最近ではもう誰もキャンプ許可証を取らないんだよ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419157
+    m_Localized: あなたの位置の北に煙を確認できますか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419159
+    m_Localized: 確認してもらいたいんだ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419161
+    m_Localized: 北に煙を見えるか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419163
+    m_Localized: 北に白い煙を見つけたか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419165
+    m_Localized: はい、見えます。それ、緑色です。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419166
+    m_Localized: Lacey Trailセクターに見えますが、これは登録キャンプサイトではありません。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419168
+    m_Localized: そういう人たちは、自分の後片付けをしないんだ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419170
+    m_Localized: そして、この季節は火災のリスクが高いです。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419172
+    m_Localized: 調査してもらえませんか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419173
+    m_Localized: 了解、北に向かいます。グリーン、後で報告します。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419174
+    m_Localized: はい、他に詳細はありますか？ グリーン？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419175
+    m_Localized: 今のところ追加情報はありません。ただLacey Trailに従い、途中でキャンプファイヤーや潜在的な危険の兆候に注意してください。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419176
+    m_Localized: 了解、北に向かいます。グリーン、後で報告します。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419177
+    m_Localized: 安全ですか、グリーン？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419178
+    m_Localized: 警戒して、クマスプレーを持っていれば大丈夫です。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419179
+    m_Localized: 了解、北に向かいます。グリーン、後で報告します。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419180
+    m_Localized: はい、他に詳細はありますか？ グリーン？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419181
+    m_Localized: 今のところ追加情報はありません。ただLacey Trailに従い、途中でキャンプファイヤーや潜在的な危険の兆候に注意してください。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419182
+    m_Localized: 了解、北に向かいます。グリーン、後で報告します。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419183
+    m_Localized: お気をつけて。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419185
+    m_Localized: 新人、この森ではクマスプレーを持つのを忘れないように。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419187
+    m_Localized: 終了。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419188
+    m_Localized: '[出口] オーバーアンドアウト グリーン'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419190
+    m_Localized: コナー、聞こえるか？ グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419191
+    m_Localized: タワー12、聞こえるか？ グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419193
+    m_Localized: ねえ、コナー、聞こえるか？ グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419194
+    m_Localized: "はっきりと、新しい人<br>\r\n私はちょうど自分のために何か熱いものを作っていたんだけど、まず、あなたの状況はどうなっているの？"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419195
+    m_Localized: '[キャンプサイトについて話そう] グリーン'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419196
+    m_Localized: 冗談でしょう？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419197
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419198
+    m_Localized: くそったれ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419199
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419200
+    m_Localized: 彼らは学ばないんだろうな？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419201
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419202
+    m_Localized: 何を言いたいのか？ グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419203
+    m_Localized: グリーン、誰のことを話しているのですか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419204
+    m_Localized: これらの野郎らにはうんざりだ、信じられない。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419205
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419206
+    m_Localized: これがよく起こっているのですか？ グリーン？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419207
+    m_Localized: これが今月だけでも3回目なんだ！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419208
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419209
+    m_Localized: その森で他に気づいたことはありますか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419210
+    m_Localized: 特に何もない、グリーン。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419211
+    m_Localized: 分かるかい、レンジャーから聞いた話だけど、最近はあの3人の子供たちが行方不明になったせいで、多くのキャンパーがそのエリアに押し寄せているんだって。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419212
+    m_Localized: そのエリアで子供たちが行方不明になったのか？ グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419213
+    m_Localized: 子供たちの失踪？ グリーン？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419214
+    m_Localized: '[メンション スクリーム] グリーン'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419215
+    m_Localized: 悲鳴？<br>おそらくあれはあの赤いキツネの一匹だろう、夜にはまるで悲鳴を上げる女性のような音がするから。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419216
+    m_Localized: それは男らしい叫び声だった、グリーン。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419217
+    m_Localized: わからない、新しい人。<br>でも、レンジャーから聞いた話では、この3人の子供たちが行方不明になったため、多くのキャンパーがその地域に集まっていると聞きました。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419218
+    m_Localized: その地域で子供たちが行方不明になったの？グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419219
+    m_Localized: 約1ヶ月前になります。<br>彼らは家族と一緒にハイキングに行き、道から外れてしまい、そのまま姿を消しました。それ以来、彼らの手がかりは一切ありません
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419220
+    m_Localized: それはキャンパーたちと何の関係があるのか？ グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419221
+    m_Localized: まあ、人々はそのエリアがいくつかの "存在" によって幽霊居となっているのではないかと噂し始めています。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419222
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419223
+    m_Localized: あの子供たちに何があったのか？ グリーン？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419224
+    m_Localized: 私たちはわかりません、彼らの両親は何かの笛が彼らを道から外れさせたと言っています、信じられません。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419225
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419226
+    m_Localized: 人々は、その地域が何らかの「存在」によって幽霊が出るかもしれないという噂を広め始めました。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419227
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419228
+    m_Localized: 狂ってると思うよ。<br>噂が人々を怖がらせると思うだろうけど、逆のようだ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419229
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419230
+    m_Localized: 時々、それが本当だと願うこともあります。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419231
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419232
+    m_Localized: まあ...少なくとも今はなぜミッチがタワー11のスタッフを「緊急に」配置しなければならなかったかがわかったね。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419233
+    m_Localized: それは不安なグリーンです。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419234
+    m_Localized: 新しい人？<br>これらの噂を信じていないことを願っていますね？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419235
+    m_Localized: いいえ、グリーン。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419236
+    m_Localized: ああ！絶対に緑じゃない
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419237
+    m_Localized: お役に立てて嬉しい グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419238
+    m_Localized: 素晴らしい、とにかく用心してくれてありがとう。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419239
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419240
+    m_Localized: 朝一番に当局に連絡しないといけない。これ以上はこれらのやつらを許すわけにはいかない。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419241
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419242
+    m_Localized: もし彼らが見つかったら、私が個人的に彼らが二度とこの森に足を踏み入れないようにします。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419243
+    m_Localized: 同意しました、グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419244
+    m_Localized: お前、無事でいてくれ。以上、終了。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419245
+    m_Localized: あなたもね。グリーン、終了。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419246
+    m_Localized: 最新情報を知らせて
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419247
+    m_Localized: そうする オーバー・アンド・アウト
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419248
+    m_Localized: 終了、グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419249
+    m_Localized: 新人、そこにいますか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419250
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419251
+    m_Localized: '[nomarkup][STATIC][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419252
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419253
+    m_Localized: 新人、聞こえてるか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419254
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419255
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419256
+    m_Localized: それは何だ？ グリーン？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419257
+    m_Localized: コナー?グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419258
+    m_Localized: '*あくび* <br> ちょうど彼らのお尻を当局に報告しました。'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419259
+    m_Localized: お疲れ様！グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419260
+    m_Localized: 彼らは何と言ったのか？グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419261
+    m_Localized: 心配しないで、森林局が明日の朝一番で対処してくれるよ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419262
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419263
+    m_Localized: それは安心だ グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419264
+    m_Localized: 願わくば、彼らを追跡し、彼らに自分たちの意見を伝えてくれることを願っています。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613184
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613185
+    m_Localized: あくび ここから事の進展を見守っておくから、これからもそのような煙に注意していてくれ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613186
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613187
+    m_Localized: ところで、ここにあなたの名前が見当たらないけれど、もう夜勤に報告しましたか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613188
+    m_Localized: 私はちょうどそれに取り掛かっていたところだった。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613189
+    m_Localized: 私は緑を忘れてしまいました。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613190
+    m_Localized: それは私が選んだ義務です。グリーンです。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613191
+    m_Localized: 義務について話すと、ここにあなたの名前は見当たりませんが、もう夜勤に報告しましたか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613192
+    m_Localized: 私はちょうどそれに取り掛かっていたところだった、グリーン。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613193
+    m_Localized: 私は緑を忘れてしまいました。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613194
+    m_Localized: 今すぐやるべきだよ、ミッチは今日あまりいい気分ではなさそうだったよ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613195
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613196
+    m_Localized: あなたはそれを手に入れました、グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613197
+    m_Localized: '*YAWN*<br>さて、そろそろ寝ようかな。'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613198
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613199
+    m_Localized: 大変な一日だったとわかっていますが、あなたは素晴らしい仕事をしています。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613200
+    m_Localized: コナーグリーンさん、ありがとうございます。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613201
+    m_Localized: 私の喜び、グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613202
+    m_Localized: 私は本当に疲れています。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613203
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613204
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613205
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613206
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613207
+    m_Localized: '*あくび* <br> タワー12、サインオフします。以上、終了'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613208
+    m_Localized: '[終了]おやすみなさい、コナー・グリーン'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613209
+    m_Localized: '[終了] オーバー・アンド・アウト グリーン'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613210
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613211
+    m_Localized: それは何ですか？緑です。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613212
+    m_Localized: コナー？グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613213
+    m_Localized: '*あくび* <br> ちょうど彼らのお尻を当局に報告しました。'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613214
+    m_Localized: グッジョブ・グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613215
+    m_Localized: 彼らは何と言ったのですか？グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613216
+    m_Localized: 心配しないで、森林管理機関が朝一番で対処します。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613217
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613218
+    m_Localized: それは安心だな、グリーン。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613219
+    m_Localized: 願わくば、彼らを追跡し、彼らに自分たちの意見を伝えてくれることを願っています。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613220
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613221
+    m_Localized: '*あくび*<br> さて、寝ることにするよ'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613222
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613223
+    m_Localized: 大変な一日だったとわかっていますが、あなたは上手にやっていますね。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613224
+    m_Localized: コナーグリーンさん、ありがとうございます。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613225
+    m_Localized: おやすみなさい！グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613226
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613227
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613228
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613229
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613230
+    m_Localized: '*あくび* <br>タワー12、サインオフします。以上、終了'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613231
+    m_Localized: '[EXIT] おやすみコナーグリーン'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613232
+    m_Localized: '[EXIT] オーバー・アンド・アウト・グリーン'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613233
+    m_Localized: '[nomarkup][STATIC][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613234
+    m_Localized: コナー、聞こえるか？グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613235
+    m_Localized: 目を覚ませ、グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613236
+    m_Localized: '[nomarkup][STATIC][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613237
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613238
+    m_Localized: '[nomarkup][STATIC][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613239
+    m_Localized: 分かった？グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613240
+    m_Localized: 緊急の話があるので、あなたと話さなければなりません、グリーンさん。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613241
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613242
+    m_Localized: こんにちは？ グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613243
+    m_Localized: あなたはそこにいますか？ グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613244
+    m_Localized: 何時かわかる？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613245
+    m_Localized: ドアの外に何かがあります。グリーン。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613246
+    m_Localized: そして、これは朝まで待つことができなかったのですか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613247
+    m_Localized: '[メンション・ザ・スカル] グリーン'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613248
+    m_Localized: ここは何か不気味だ グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613249
+    m_Localized: マーリーみたいなことを言い始めたけど、どうしたの？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613250
+    m_Localized: '[メンション・ザ・スカル] グリーン'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613251
+    m_Localized: '*ため息*<br> 新しい人に言っておくけど、これらの子供たちのいたずらは無視するのが一番だよ。おそらくそれがマーリーが飽きた理由だと思う。'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613252
+    m_Localized: 私はこれらがただの子供たちのいたずらだとは思いません。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613253
+    m_Localized: もしこれがいたずらじゃなかったらどうなるのだろうか？ グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613254
+    m_Localized: これらの子供たちは、いたずらにかなり創造的です。彼らは恐怖映画を見すぎているのかもしれません、面白いと思ったのかもしれません。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613255
+    m_Localized: これは本物の儀式のように感じる緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613256
+    m_Localized: これは深刻だ。あなた、理解していないのか、グリーン？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613257
+    m_Localized: 調子に乗るのはやめよう、新入り。<br>ここは人里離れた場所なんだ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613258
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613259
+    m_Localized: よし、こうしよう。明日、誰かを派遣してあなたの様子を見に行かせるよ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613260
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613261
+    m_Localized: 今のところ、ドアを施錠して、深呼吸をして休むことを試してください。暗闇ではあまりできることはありません。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613262
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613263
+    m_Localized: 気づけば朝になっているでしょう。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613264
+    m_Localized: '...緑'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613265
+    m_Localized: '*ジャック、少し寝たらどうだ。<br>もういい。'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613266
+    m_Localized: ^出口+...緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613267
+    m_Localized: ^退場＋お邪魔しますグリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613268
+    m_Localized: ^退場＋おやすみコナー・グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613269
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613270
+    m_Localized: あなたは私に心臓発作を起こさせた黄色
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613271
+    m_Localized: 私は孤独が心を惑わせることがあることを理解しています。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613272
+    m_Localized: あなたの名前は何ですか？イエロー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613273
+    m_Localized: 名前は欺瞞に満ちていることがあります。<br>私をシラスと呼んでください。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613274
+    m_Localized: あなたは誰ですか？イエロー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613275
+    m_Localized: 警戒する必要はない。<br>...私は作業員で、あそこにある無線塔の定期メンテナンスをしていただけだ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613276
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613277
+    m_Localized: みんなが噂している新人に挨拶しようと思ったんだ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613278
+    m_Localized: はじめまして、イエローさん。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613279
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613280
+    m_Localized: それで、普段こんなに遅くまで働くんですか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613281
+    m_Localized: 普段こんなに遅くまで働くんですか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613282
+    m_Localized: ここで何をしているんだ？Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613283
+    m_Localized: 警戒する必要はない。<br>...私は作業員で、あそこにある無線塔の定期メンテナンスをしていただけだ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613284
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613285
+    m_Localized: みんなが噂している新人に挨拶しようと思ったんだ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613286
+    m_Localized: はじめまして、イエローさん。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613287
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613288
+    m_Localized: 普段こんなに遅くまで働くんですか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613289
+    m_Localized: 普段こんなに遅くまで働くんですか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613290
+    m_Localized: あなたは誰ですか？イエロー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613291
+    m_Localized: 警戒する必要はない。<br>...私は作業員で、あそこにある無線塔の定期メンテナンスをしていただけだ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613292
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613293
+    m_Localized: みんなが噂している新人に挨拶しようと思ったんだ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613294
+    m_Localized: はじめまして、イエローさん。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613295
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613296
+    m_Localized: 普段こんなに遅くまで働くんですか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613297
+    m_Localized: 普段こんなに遅くまで働くんですか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613298
+    m_Localized: ここで何をしているんだ？Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613299
+    m_Localized: 警戒する必要はない。<br>...私は作業員で、あそこにある無線塔の定期メンテナンスをしていただけだ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613300
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613301
+    m_Localized: みんなが噂している新人に挨拶しようと思ったんだ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613302
+    m_Localized: はじめまして、イエローさん。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613303
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613304
+    m_Localized: 普段こんなに遅くまで働くんですか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613305
+    m_Localized: 普段こんなに遅くまで働くんですか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613306
+    m_Localized: あなたは誰ですか？イエロー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613307
+    m_Localized: 警戒する必要はない。<br>...私は作業員で、あそこにある無線塔の定期メンテナンスをしていただけだ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613308
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613309
+    m_Localized: みんなが噂している新人に挨拶しようと思ったんだ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613310
+    m_Localized: あなたの名前は何ですか？イエロー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613311
+    m_Localized: 名前は欺瞞に満ちていることがあります。<br>私をシラスと呼んでください。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613312
+    m_Localized: はじめまして、イエローさん。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613313
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613314
+    m_Localized: それで、普段こんなに遅くまで働くんですか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613315
+    m_Localized: 普段こんなに遅くまで働くんですか？Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613316
+    m_Localized: ここで何をしているんだ？Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613317
+    m_Localized: 警戒する必要はない。<br>...私は作業員で、あそこにある無線塔の定期メンテナンスをしていただけだ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613318
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613319
+    m_Localized: みんなが噂している新人に挨拶しようと思ったんだ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613320
+    m_Localized: あなたの名前は何ですか？イエロー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613321
+    m_Localized: 名前は欺瞞に満ちていることがあります。<br>私をシラスと呼んでください。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613322
+    m_Localized: はじめまして、イエローさん。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613323
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613324
+    m_Localized: それで、普段こんなに遅くまで働くんですか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613325
+    m_Localized: 普段こんなに遅くまで働くんですか？Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613326
+    m_Localized: 毎週日曜日。コミュニケーションラインを開いたままにしようとしているだけです。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613327
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613328
+    m_Localized: 私たちは、適切なメッセージが適切な場所に届くように確保しなければなりませんね、同意していただけますか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613329
+    m_Localized: 正しい、私たちは火の目撃に関する情報に頼っています。黄色
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613330
+    m_Localized: 私も同意します、この季節は火災のリスクが高いです イエロー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613331
+    m_Localized: 絶対にそうです。<br>しかし、一部の火災は燃えるためにあるので、どれだけ予防しても止めることはできません。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613332
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613333
+    m_Localized: どういう意味ですか？黄色
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613334
+    m_Localized: 自然には独自の計画があります。私たちがどれだけ頑張っても、いくつかのことは制御できません。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613335
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613336
+    m_Localized: そして時には、災害は単に浄化の別の形態です。土地が自らを浄化するための方法です
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613337
+    m_Localized: そろそろタワーに戻るよ、イエロー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613338
+    m_Localized: 遅くなってきているよ、イエロー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613339
+    m_Localized: またね、サイラス。イエロー。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613340
+    m_Localized: 良い夜を過ごしてね、ジャック。<br>ゆっくり眠れるといいけど、覚えててね。。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613341
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613342
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613343
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613344
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613345
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613346
+    m_Localized: 好奇心は、行きたくない場所に連れて行くこともあります。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613347
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613348
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613349
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613350
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613351
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613352
+    m_Localized: さようなら、ジャック。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613353
+    m_Localized: ^出口+...イエロー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613354
+    m_Localized: おおまさか、何でそんなに長かったの？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613355
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613356
+    m_Localized: 数時間前からノックしているよ。君の様子を見に来たんだ。<br>何をしていたんだい、友
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613357
+    m_Localized: 私は迷子のハイカー、イエローを手伝っていました。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613358
+    m_Localized: この時間に？<br>神様が慈悲深くありますよ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613359
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613360
+    m_Localized: とにかく、タワーの備品はここにある。いつもの必需品だけだよ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613361
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613362
+    m_Localized: ただレポートの仕上げ中、イエロー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613363
+    m_Localized: とにかく、タワーの備品はここにある。いつもの必需品だけだよ。、タワーの備品はここにある。いつもの必需品だけだよ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613364
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613366
+    m_Localized: とにかく、タワーの備品はここにある。いつもの必需品だけだよ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613367
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613368
+    m_Localized: お待たせしました<br>もう1秒これを持ち続けたら気を失いそうだ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613369
+    m_Localized: ^備品を受け取って+イエロー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613370
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613371
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613372
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613373
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613374
+    m_Localized: 昨夜、あなたはそこで何をしていましたか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613375
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613376
+    m_Localized: どういう意味ですか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613377
+    m_Localized: 北に行ったのはなぜですか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613378
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613379
+    m_Localized: あそこでくだらないことをしない方がいいぜ、仲間
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613380
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613381
+    m_Localized: あそこはひどい状況だよ、仲間
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613382
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613383
+    m_Localized: キャンプファイヤーの煙について調べる必要があった。黄色
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613384
+    m_Localized: 主よ、慈悲をお与えください。。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613385
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613386
+    m_Localized: あそこはひどい状況だよ、仲間
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613387
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613388
+    m_Localized: ボブ・キャッツとクマ...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613389
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613390
+    m_Localized: あそこで気をつけてね、仲間。この森は普通じゃないし、君を狙っているものがいるよ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613391
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613392
+    m_Localized: それに、何かあった場合、助けの手が遠いところにいることも考慮に入れておかないとね。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613393
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613394
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613395
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613396
+    m_Localized: 私にはここで十分なことがあります。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613397
+    m_Localized: もちろん、忙しい仕事だ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613398
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613399
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613400
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613401
+    m_Localized: 最近、君が少し緊張しているって聞いているんだ。<br>何か問題があるのか
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613402
+    m_Localized: 新しい環境に慣れるのにちょっと時間がかかっているだけ、イエロー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613403
+    m_Localized: それが精神だ！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613404
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613405
+    m_Localized: 昨日の北へのハイキングで何か異常なことに気付いたかい？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613406
+    m_Localized: ^メンション・ザ・スカル＋イエロー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613407
+    m_Localized: ^メンション・ザ・スカル＋イエロー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613408
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613409
+    m_Localized: '...YHellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613410
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613411
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613412
+    m_Localized: ああ、主よ、慈悲を与えてください。。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613413
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613414
+    m_Localized: 写真を撮りましたか、それを片付ける前に？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613415
+    m_Localized: イエローなし
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613416
+    m_Localized: 考えなかった、イエロー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613417
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613418
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613419
+    m_Localized: おい、これらのことについて考え込むのはやめた方がいいぜ。<br>証拠がなければ何もできないんだから。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613420
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613421
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613422
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613423
+    m_Localized: とにかく、もう遅くなってきたから、そろそろ行かなきゃ。ただ見張っていてくれ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613424
+    m_Localized: 備品をありがとう、イエロー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613425
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613426
+    m_Localized: わかりますか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613427
+    m_Localized: こちら、グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613428
+    m_Localized: これはジャックグリーンです。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613429
+    m_Localized: 大きな音で、はっきりと緑色
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613430
+    m_Localized: '*ため息* やっとです。しばらく連絡を取ろうとしていました。どこにいたんですか？'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613431
+    m_Localized: "薪を取りに行った\r\nグリーン"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613432
+    m_Localized: 木材を少し手に入れるのに、正確には長い時間はかかりません。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613433
+    m_Localized: 私はラジオ塔で働いている男性に会いました。グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613434
+    m_Localized: 下の階でサイラスに出くわした
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613435
+    m_Localized: 誰に会った？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613436
+    m_Localized: 近くのラジオ塔グリーンを維持している男性
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613437
+    m_Localized: 近くのラジオ塔の作業員、グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613438
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613439
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613440
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613441
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613442
+    m_Localized: '*SCOFF* これは昨日のことについてですか？'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613443
+    m_Localized: 何？緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613444
+    m_Localized: どういう意味ですか？グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613445
+    m_Localized: 私の鎖を引っ張ろうとしているのか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613446
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613447
+    m_Localized: どういう意味ですか？グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613448
+    m_Localized: あの電波塔はもう何年も使われていない。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613449
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613450
+    m_Localized: 数年前、稲妻がシステムを焼き尽くしたため、それは閉鎖され、修理費用が高すぎると判断されました。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613451
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613452
+    m_Localized: ミッチによると、修理の予定日は次の大規模な資金調達まで先延ばしになりますが、それはすぐには行われないようです。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613453
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613454
+    m_Localized: それでは、私がさっき話したのは誰だったのでしょうか？ グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613455
+    m_Localized: 見て、もし君が言っていることが本当なら、それはまた別のやつが君をからかっている可能性があるかもしれないよ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613456
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613457
+    m_Localized: 人々は時々奇妙なことがあります。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613458
+    m_Localized: あなたの言う通り、グリーンを無視するのが一番です。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613459
+    m_Localized: ただし、公園のガイドラインによれば、スタッフの一員と偽ることは厳しく禁止されています。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613460
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613461
+    m_Localized: 私は彼がただのハイカーではなかったと思っています緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613462
+    m_Localized: 何を言おうとしているのですか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613463
+    m_Localized: 彼は私の名前がグリーンだと知っていた。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613464
+    m_Localized: あなたの名前を知っていた？<br>彼は聞いていたと思う？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613465
+    m_Localized: 可能性のある緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613466
+    m_Localized: どちらにせよ、パークのガイドラインによれば、スタッフのふりをすることは厳しく禁止されています。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613467
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613468
+    m_Localized: 私はグリーンについてはよくわかりません。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613469
+    m_Localized: どちらにせよ、パークのガイドラインによれば、スタッフのふりをすることは厳禁です。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613470
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613471
+    m_Localized: 私はグリーンを知りません。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613472
+    m_Localized: どちらにせよ、パークのガイドラインによれば、スタッフのふりをすることは厳禁です。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613473
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613474
+    m_Localized: 彼は私の名前がグリーンだと知っていた。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613475
+    m_Localized: あなたの名前を知っていた？<br>彼は聞いていると思いますか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613476
+    m_Localized: 可能性のある緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613477
+    m_Localized: どちらにせよ、パークのガイドラインによれば、スタッフのふりをすることは厳しく禁止されています。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613478
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613479
+    m_Localized: 私はグリーンについてはよくわかりません。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613480
+    m_Localized: どちらにせよ、パークのガイドラインによれば、スタッフのふりをすることは厳しく禁止されています。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613481
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613482
+    m_Localized: 私はグリーンを知りません。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613483
+    m_Localized: どちらにせよ、パークのガイドラインによれば、スタッフのふりをすることは厳しく禁止されています。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613484
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613485
+    m_Localized: 次に彼に会ったら、彼の情報を手に入れるか写真を撮ってください。<br>これを解決する必要があります。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613486
+    m_Localized: もちろん！グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613487
+    m_Localized: 私はこれを手に入れましたグリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613488
+    m_Localized: とにかく、すでに報告されているようなので、<br>そろそろ寝ます。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613489
+    m_Localized: おやすみ、コナー・グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613490
+    m_Localized: はい俺も同じく、グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613491
+    m_Localized: タワー12、サインオフします。以上、終了。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613492
+    m_Localized: ^出口+ ...グリー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613493
+    m_Localized: ^出口+ おやすみ。グリーン、
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613494
+    m_Localized: 君のタワーから煙が出ているのが見える。君が中にいないとは言わないでくれ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613495
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613496
+    m_Localized: 新しい人...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613497
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613498
+    m_Localized: あなた、いる？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613499
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613500
+    m_Localized: こんにちは？誰かいますか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613501
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613502
+    m_Localized: 私...私は助けが必要です。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613503
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613504
+    m_Localized: お願い、誰か答えてください。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613505
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613506
+    m_Localized: こんにちは？<br>聞こえますか？<br>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613507
+    m_Localized: これはジャックです、タワー11グリーンです。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613508
+    m_Localized: 私はあなたの声をはっきりと聞いています、グリーン。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613509
+    m_Localized: これは誰？グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613510
+    m_Localized: ああ、よかった...迷子になってしまって...本当にパニックになり始めているんだ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613511
+    m_Localized: 何が起こっているの？グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613512
+    m_Localized: 深呼吸して、グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613513
+    m_Localized: わかった... わかった... *深呼吸*
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613514
+    m_Localized: 何が起こっているの？グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613515
+    m_Localized: どんな状況ですか？緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613516
+    m_Localized: 私...私はどこから始めればいいのかわからない。私は地域を探検しに出かけて、時間の感覚を失ってしまったんです。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613517
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613518
+    m_Localized: そして今は暗くなって、私はトラックへの帰り道を思い出せない。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613519
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613520
+    m_Localized: 私は...私は迷子になったと思う
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613521
+    m_Localized: 君の服装を説明してもらえるかい、グリーン?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613522
+    m_Localized: 私は赤いジャケット、迷彩パンツ、そして緑のバックパックを着ています。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613523
+    m_Localized: あなたはどんな機器を持っていますか？緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613524
+    m_Localized: 懐中電灯、コンパス、フル充電の双方向無線機、照明弾、キャンプ道具の一部を持っている。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613525
+    m_Localized: 現在の場所はどこですか？緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613526
+    m_Localized: 現在の場所はどこですか？緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613527
+    m_Localized: 現在の場所はどこですか？緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613528
+    m_Localized: なたはどんな機器を持っていますか？緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613529
+    m_Localized: 懐中電灯、コンパス、フル充電の双方向無線機、照明弾、キャンプ道具の一部を持っている。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613530
+    m_Localized: 君の服装を説明してもらえるかい、グリーン?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613531
+    m_Localized: 私は赤いジャケット、迷彩パンツ、そして緑のバックパックを着ています。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613532
+    m_Localized: 現在の場所はどこですか？緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613533
+    m_Localized: 現在の場所はどこですか？緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613534
+    m_Localized: 私、私は森の中にいます,木々に囲まれたこの道の真ん中にいます。夜には全てが違って見えます。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613535
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613536
+    m_Localized: 私は、フレアガンで数発撃つことで誰かの注意を引けるかと思ったけど、まだ誰も来ていない。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613537
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613538
+    m_Localized: すべてがただ木々を照らし、すべてをさらに恐ろしく見せるだけだった。私はただここから抜け出したいだけです。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613539
+    m_Localized: 君の周りの状況を説明してもらえるかいグリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613540
+    m_Localized: 私は木々に囲まれていて、先ほど小さな川を通り過ぎたことを思い出します。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613541
+    m_Localized: 現在、どの方向を向いていますか？緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613542
+    m_Localized: 今、私は西に向かって歩いています。ここに来た時は東に歩いてきたことを覚えているからです。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613543
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613544
+    m_Localized: どんなランドマークを覚えていますか？グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613545
+    m_Localized: 私は以前小さな川を通ったことを覚えています。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613546
+    m_Localized: 現在、どの方向を向いていますか？緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613547
+    m_Localized: 今、私は西に向かって歩いています。ここに来た時は東に歩いてきたことを覚えているからです。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613548
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613549
+    m_Localized: 現在、どの方向を向いていますか？緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613550
+    m_Localized: 今、私は西に向かって歩いています。ここに来た時は東に歩いてきたことを覚えているからです。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613551
+    m_Localized: どんなランドマークを覚えていますか？グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613552
+    m_Localized: 私は以前小さな川を通ったことを覚えています。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613553
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613554
+    m_Localized: ああ、よかった… 見えるよ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613555
+    m_Localized: 何を見るの？ グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613556
+    m_Localized: それは何ですか？緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613557
+    m_Localized: 今、私はトレイルの交差点にいますが、トレイルヘッドに戻るために右のトレイルを取るべきか左のトレイルを取るべきか覚えていません。<br>助けていただけますか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613558
+    m_Localized: 右の道を進んでくださいグリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613559
+    m_Localized: 正直に言うと、左の小道には疑念があったんだけど、君が言うなら、右の方に進みます!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613560
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613561
+    m_Localized: 左のトレイルを行く
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613562
+    m_Localized: 嗚呼、やっぱり！見覚えがあると思った
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613563
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613564
+    m_Localized: ^出口+ 地図をスキャンして、また連絡するよ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613565
+    m_Localized: 私自身ではこの決断に自信が持てませんでした。助けてくれてありがとう！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613566
+    m_Localized: どういたしまして！グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613567
+    m_Localized: 暗闇の中で意思決定を行うのは難しい場合があります。緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613568
+    m_Localized: 願わくば、あなたがトレイルヘッドに無事に到着することを祈っています。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613569
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613570
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613571
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613572
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613573
+    m_Localized: ここにいるよ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613574
+    m_Localized: 何? 緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613575
+    m_Localized: どういう意味?緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613576
+    m_Localized: 私はあなたを聞く
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613577
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613578
+    m_Localized: あなたの口笛が聞こえます
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613579
+    m_Localized: それは私ではありませんGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613580
+    m_Localized: 私は今塔の中にいます緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613581
+    m_Localized: 何？ 私の右側の木の後ろにあなたが見えます
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613582
+    m_Localized: 本気ですか？緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613583
+    m_Localized: それは私じゃない緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613584
+    m_Localized: あなたは今私を驚かせています、タワーガイ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613585
+    m_Localized: 今いる場所に留まってください緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613586
+    m_Localized: 逃げる緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613587
+    m_Localized: どのように見えますか緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613588
+    m_Localized: こんにちは？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613589
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613590
+    m_Localized: まだそこにいますか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613591
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613592
+    m_Localized: これらのトレイルはどちらもかなり似ているように見えます
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613593
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613594
+    m_Localized: 道を間違えて道から遠ざかってしまうのではないかととても不安です。 助けてください。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613595
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613596
+    m_Localized: 今登山道の交差点にいるのですが、登山口に戻るには右の道を行くべきか左の道を行くべきか思い出せません<br>手伝ってもらえますか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613597
+    m_Localized: 正しい道を進んでください緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613598
+    m_Localized: 正直に言うと、私は左の道を疑っていましたが、あなたがそう言うなら、それは右の道です！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613599
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613600
+    m_Localized: 左の道を進みますGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613601
+    m_Localized: ああ！ 私はそれを知っていた！ 見覚えがあると思った
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613602
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613603
+    m_Localized: ^exit+ 地図をスキャンして折り返しご連絡させていただきます緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613604
+    m_Localized: 私はこの決断で自分自身を信じることができませんでした。 この問題を解決してくれてありがとう!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613605
+    m_Localized: どういたしまして緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613606
+    m_Localized: 暗闇の中で意思決定を行うのは難しい場合があります緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613607
+    m_Localized: 無事に登山口まで戻れますように緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613608
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613609
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613610
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613611
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613612
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613613
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613614
+    m_Localized: ここにいるよ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807488
+    m_Localized: 何?緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807489
+    m_Localized: どういう意味ですか？緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807490
+    m_Localized: 私はあなたを聞く
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807491
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807492
+    m_Localized: あなたの口笛が聞こえます緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807493
+    m_Localized: それは私じゃない緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807494
+    m_Localized: 私は今塔の中にいます緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807495
+    m_Localized: 何？ 私の右側の木の後ろにあなたが見えます
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807496
+    m_Localized: 本気ですか？緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807497
+    m_Localized: それは私じゃない緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807498
+    m_Localized: あなたは今私を驚かせています、タワーガイ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807499
+    m_Localized: 今いる場所に留まってください緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807500
+    m_Localized: 走るのはどんな感じですか緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807501
+    m_Localized: どのように見えますか緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807502
+    m_Localized: 新人さん、少し時間ありますか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807503
+    m_Localized: もちろん緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807504
+    m_Localized: 私が聞いている緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807505
+    m_Localized: それは何ですか?緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807506
+    m_Localized: さて、良いニュースです。本部から聞いたところによると、コンピュータに新しいシステム アップデートが入ったそうです。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807507
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807508
+    m_Localized: ミッチは私に知らせてほしかったのですが、これは重要なセキュリティ更新プログラムだそうです。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807509
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807510
+    m_Localized: もう覗き見する人はいないと思います。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807511
+    m_Localized: ^EXIT+ 知らせてくれてありがとうございます 緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807512
+    m_Localized: コンピューターをアップデートするにはどうすればよいですか? 緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807513
+    m_Localized: どんな内容ですか?緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807514
+    m_Localized: 彼らは、レポート ソフトウェアを最適化し、通信システムを改善し、必要なセキュリティ パッチをいくつか適用したと述べています。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807515
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807516
+    m_Localized: でも尋ねてみれば、僕の目にはどれも同じに見えるよ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807517
+    m_Localized: コンピューターをアップデートするにはどうすればよいですか?緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807518
+    m_Localized: 正直に言うと、この新しいテクノロジーはすべて私の好みではありません
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807519
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807520
+    m_Localized: あえて言えば、これらのコンピューターはおそらくいつか私たちの仕事をすべて奪ってしまうでしょう
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807521
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807522
+    m_Localized: とにかく、今のところは、コンソールを使用して新しいシステム アップデートを実行します。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807523
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807524
+    m_Localized: 君みたいな若者ならきっと理解できると思うよ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807525
+    m_Localized: ^EXIT+ ありがとう、分かりました 緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807526
+    m_Localized: ^EXIT+  知らせてくれてありがとうございます 緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807527
+    m_Localized: ^EXIT+ その上で. 緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807528
+    m_Localized: ^スタティック+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807529
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807530
+    m_Localized: コンピュータをアップデートする方法は？緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807531
+    m_Localized: '*ため息* また1つ増えた'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807532
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807533
+    m_Localized: 遅いのはわかってるけど、これを見たいのね、ジャック
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807534
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807535
+    m_Localized: '*ため息*'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807536
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807537
+    m_Localized: ジャック？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807538
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807539
+    m_Localized: ジャック？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807540
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807541
+    m_Localized: 目を覚ましてほしい
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807542
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807543
+    m_Localized: コピーしますか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807544
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807545
+    m_Localized: ジャック、真似する？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807546
+    m_Localized: ここだよ、コナー緑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807547
+    m_Localized: なぜまだ起きているのですかGr
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807548
+    m_Localized: オーケー、言っておきますが、今はこれをするエネルギーがありません
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807549
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807550
+    m_Localized: 何が起こったの？グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807551
+    m_Localized: 私はここで必死にここにいて、古いゴミ発生装置の作業をしてきました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807552
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807553
+    m_Localized: そして今、私はこれを見ています..
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807554
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807555
+    m_Localized: 西の方にまた煙が見えます。別のキャンピングカーが来たようです。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807556
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807557
+    m_Localized: それはあなたのセクター内にあるようですが、あなたの側からキャンプ場を見ることができますか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807558
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807559
+    m_Localized: ^出口+ちょっと見せて グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807560
+    m_Localized: 別の煙が西に見えています。またキャンプをしている人がいるようです。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807561
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807562
+    m_Localized: それはあなたのセクター内にあるようですが、あなたの側からキャンプ場を見ることができますか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807563
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807564
+    m_Localized: ^出口+ちょっと見せて グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807565
+    m_Localized: '[nomarkup][STATIC][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807566
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807567
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807568
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807569
+    m_Localized: あのね...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807570
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807571
+    m_Localized: 今夜はこのくだらないことに対処する気力がない。 これについてはあなたに対処させてもらいます。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807572
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807573
+    m_Localized: 今度は逃げなかったら、写真と身分証明書を撮りましょう。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807574
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807575
+    m_Localized: 状況がさらに悪化した場合は、ためらわずに本部に電話して助けを求めてください。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807576
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807577
+    m_Localized: 明日の朝、更新してくれ。<br>少し休むよ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807578
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807579
+    m_Localized: '[nomarkup][STATIC][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807580
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807581
+    m_Localized: こんにちは
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807582
+    m_Localized: こんにちは！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807583
+    m_Localized: やあ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807584
+    m_Localized: 何も特にない！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807585
+    m_Localized: おおまさか！びっくりさせないでよ、君が彼らの一人だと思ったよ-
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807586
+    m_Localized: あなたは私を怖がらせました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807587
+    m_Localized: 誰の一人？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807588
+    m_Localized: どういう意味ですか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807589
+    m_Localized: 主よ、ご慈悲を賜りますよう
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807590
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807591
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807592
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807593
+    m_Localized: とにかく、許可証を見せていただけますか
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807594
+    m_Localized: ああ、私はキャンパーではありません。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807595
+    m_Localized: あなたはビリーですよね？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807596
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807597
+    m_Localized: 私は新しく異動してきた火の見張りです
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807598
+    m_Localized: ここに報告するように言われました。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807599
+    m_Localized: 何のために？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807600
+    m_Localized: 私は新しく異動してきた火の見張りスタッフです。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807601
+    m_Localized: あれは正しいですか？ 今シーズンも募集しているとは知りませんでした
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807602
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807603
+    m_Localized: ちょっと待って、それを確認させてください。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807604
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807605
+    m_Localized: わかりました、もう大丈夫です、ファイアータワー 11 にスタッフがいます
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807606
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807607
+    m_Localized: 混乱させて申し訳ありません。シーズン中はタワーは無人のままになるのではないかと思っていましたが、ここに鍵があります
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807608
+    m_Localized: 鍵を取る
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807609
+    m_Localized: あなたのためにトレイルゲートを開けさせてください。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807610
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807611
+    m_Localized: あなたがこんなに遅く到着するのであれば、展望台までの長いハイキングにもこの懐中電灯が必要かもしれません。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807612
+    m_Localized: ありがとう、ビリー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807613
+    m_Localized: 考えたんだけど、一つ必要かもしれないと思った。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807614
+    m_Localized: 気をつけて、これを持って行ってください。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807615
+    m_Localized: ^テイクフラッシュライト+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807616
+    m_Localized: ようこそ、アイアンバークへ、友よ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807617
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807618
+    m_Localized: さて、私たちの目的です - あなたがタワーに着いたら、あなたが安全にクロックインしたことを私たちが知るために、必ずあなたのシステムから最初の天気予報を作成してください。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807620
+    m_Localized: 必要に応じて、人員配置中にタワー 12 に連絡してください。十分いい人です
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807621
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807622
+    m_Localized: 彼は緊急時においてあなたの最も近い連絡先となります。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807623
+    m_Localized: ありがとう、ビリー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807624
+    m_Localized: 良い一日を過ごしてください。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807625
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807626
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807627
+    m_Localized: こんにちは
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807628
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807629
+    m_Localized: ちょっとアドバイスだけど… <br>タワーの北から半マイルほど先には行かないほうがいいよ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807630
+    m_Localized: それを手に入れた
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807631
+    m_Localized: なぜ？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807632
+    m_Localized: 危険な森、あの方向だよ、友よ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807633
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807634
+    m_Localized: ボブキャットとクマ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807635
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807636
+    m_Localized: 不快な仕事
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807637
+    m_Localized: それを手に入れた
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807638
+    m_Localized: またね
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419113
+    m_Localized: 【EXIT】おやすみ、コナー。明日話すね。グリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419142
+    m_Localized: '[終了]おやすみ。終了。グリーン'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419158
+    m_Localized: ^出口+ちょっと見せて グリーン
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

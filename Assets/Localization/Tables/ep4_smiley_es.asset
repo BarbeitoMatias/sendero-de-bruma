@@ -1,0 +1,83 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: ep4_smiley_es
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: es
+  m_SharedData: {fileID: 11400000, guid: beeb2870a58169740898498ae954338f, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 9605611520
+    m_Localized: Hola, soy Smiley, tu asistente virtual de confianza, estoy aqui para ayudarte a sacar el máximo rendimiento a tu ordenador.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 154581729280
+    m_Localized: ¿Listo para hacer magia con la consola? Escribe "HELP" para obtener la lista de comandos.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 201897672704
+    m_Localized: ¡Parece que estas listo para enfrentarte a los zombies y pasártelo genial! ¡Buena suerte, y apunta a la cabeza.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 273779654656
+    m_Localized: Bienvenido al avanzado software de informes de servicio desarrollado por Ironbark HQ. Mida las condiciones meteorológicas con el equipo proporcionado y registre datos precisos que se enviarán al HQ para su evaluación.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 409704464384
+    m_Localized: Este es el mapa de senderos del parque estatal de Ironbark. Si estás planeando una excursión con asistencia profesional o simplemente quieres explorar la belleza del parque desde la comodidad de tu pantalla, estoy aquí para ayudarte.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 427920326656
+    m_Localized: ¡Sorpresa! ¡Me has encontrado! ¿En qué puedo ayudarte hoy?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 582253936640
+    m_Localized: Buenas noches Torre 11, ¿Cómo va su día?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 603674247168
+    m_Localized: '¿En qué piensa hoy? '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 633588023296
+    m_Localized: '¿Cómo puedo mejorar su día? '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 666404257792
+    m_Localized: '¡Click-Click! Aquí tienes un dato aleatorio: La miel nunca se echa a perder. ¡Arqueólogos han encontrado tarros de miel en tumbas egipcias antiguas que tienen más de 3,000 años y aún son perfectamente comestibles!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 695625973760
+    m_Localized: '¡Click-Click! Aquí tienes un dato aleatorio: La selva amazónica produce el 20% del oxígeno del mundo. A menudo se le llama "los pulmones de la tierra" por su papel crucial en la generación del oxígeno que respiramos.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 717801259008
+    m_Localized: '¡Click-click! Aquí tienes un dato aleatorio: ¡El Monte Everest, es la montaña más alta del mundo, continúa creciendo aproximadamente un cuarto de pulgada (0.6 centímetros) más alto cada año debido a los movimientos de las placas tectónicas!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 748662947840
+    m_Localized: '¡Click-click! ¡Aquí tienes un dato aleatorio: El Gran Cañón en EE.UU. no sólo es impresionante, sino que también es increiblemente antiguo. Se estima que tiene alrededor de 6 millones de años de edad.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803335700480
+    m_Localized: '¡Click-click! ¡Aquí tienes un dato aleatorio: La Antártida es el continente más ventoso de la tierra, con algunas áreas costeras experimentando vientos que alcanzan velocidades de hasta 200 millas por hora!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2566097988091904
+    m_Localized: ¿Soltero? ¡Conozco algunos sitios de citas hechos para ti!
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,273 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: ep4_intro_zh
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: zh
+  m_SharedData: {fileID: 11400000, guid: 5133f523a988b7342ac0d91007cbd1f0, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 12856197120
+    m_Localized: '《溯源之惧》
+
+      第4集'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 271078522880
+    m_Localized: 铁树林瞭望塔
+    m_Metadata:
+      m_Items: []
+  - m_Id: 696162844672
+    m_Localized: 5月12日
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751439577088
+    m_Localized: 嘿，我注意到当我在观看一位YouTuber玩《溯源之惧：卡森之家》时，你正在征集故事投稿
+    m_Metadata:
+      m_Items: []
+  - m_Id: 808943484928
+    m_Localized: 我即将叙述的事情发生在我24岁左右的时候
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847195537408
+    m_Localized: 由于整件事诡异和荒谬的本质，把这件事告诉任何人感觉有点奇怪
+    m_Metadata:
+      m_Items: []
+  - m_Id: 880510894080
+    m_Localized: 但我觉得这样做可能会帮助我处理对它的记忆
+    m_Metadata:
+      m_Items: []
+  - m_Id: 922256801792
+    m_Localized: 当我写这篇文章时，这是我一生中最可怕的经历
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1011373178880
+    m_Localized: 我是杰克·纳尔逊，在一个州立公园担任护林员的小职员
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1167405481984
+    m_Localized: 我是一名消防瞭望员，驻扎在美国太平洋西北部最大的森林之一
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1194148364288
+    m_Localized: 由林业服务管理的延绵数英里的茂密森林
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1209923141632
+    m_Localized: 我的薪水勉强维持生计
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1229032390656
+    m_Localized: 但我没法去餐馆享受，买不起漂亮衣服等等
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1244316434432
+    m_Localized: 到目前为止我最大的成就是在我爸爸的经济帮助下，能够为自己买一辆露营车
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1260120571904
+    m_Localized: 那辆露营车是我当时唯一的家。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1363510165504
+    m_Localized: 有一次，由于某些官方事宜，我从一个哨所被调到到另一个哨所
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1437753540608
+    m_Localized: 但对我来说这只是个小小的不便，因为我住在露营车里，喜欢旅行
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1448776171520
+    m_Localized: 我和一些人告了别，就启程前往新地点了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1460096598016
+    m_Localized: 大约开车2个小时。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1471224086528
+    m_Localized: 我想把这个公园的位置包括在内，但我不希望让任何人寻找我在那片森林中看到的可怕事物
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14097298355781632
+    m_Localized: 下午11：32
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16705741986070528
+    m_Localized: 凌晨3：26
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25691461400526848
+    m_Localized: 第2夜
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30480794875723776
+    m_Localized: 我无法摆脱一种非常不对劲的感觉
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30480835745021952
+    m_Localized: 我的思绪不禁猜想可能发生了什么
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30480860533358592
+    m_Localized: 露营者遇到了野生动物吗?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30480875062427648
+    m_Localized: 他们是在躲避我吗?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30480893500588032
+    m_Localized: 还是某种更为阴险的事?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30480917131296768
+    m_Localized: 无论哪种情况，我都必须向康纳报告
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30481446184026112
+    m_Localized: 当我在黑暗中徒步回瞭望塔时
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37715591062749184
+    m_Localized: 第二天醒来时，我不太确定昨晚是真实发生的还是只是个梦
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37715676416835584
+    m_Localized: 康纳试图说服我那只是些孩子无害的恶作剧
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37715693718339584
+    m_Localized: 但那天晚上有某些东西让我感到黑暗的感觉
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37715782050381824
+    m_Localized: 那片树林里发生着某些奇怪的事。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53669340369256448
+    m_Localized: 随着每天的过去，我的不安在逐渐增长
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53669363056246784
+    m_Localized: 所以那天晚上签退时，我告诉自己这只是需要适应的新环境
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53669381674762240
+    m_Localized: 到目前为止，我在那片树林中所见的怪异还不足以引起警觉
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53669418358145024
+    m_Localized: 然而，这即将发生改变
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53670129154260992
+    m_Localized: 两晚后
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53670820300062720
+    m_Localized: 晚上9：18
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53673374832525312
+    m_Localized: 时间过得飞快
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53673438070046720
+    m_Localized: 康纳的发电机正在维护中，这意味着过去两天我必须负责他的区域
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53673451600871424
+    m_Localized: 当没有火灾时，我唯一要做的就是一天检查康纳两次
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53673463051321344
+    m_Localized: 这可能是我唯一说话的时刻
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53673474443051008
+    m_Localized: '......除非我是在自言自语'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634142885347328
+    m_Localized: 当肾上腺素飙升时
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634222048641024
+    m_Localized: 我踩下油门，开车去了公园护林员小屋
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634234312785920
+    m_Localized: 上气不接下气，我通过无线电联系总部求助
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634252276989952
+    m_Localized: “听着，杰克，我们在这儿都会有点神志不清的”，米奇回答道
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634368425656320
+    m_Localized: 第二天上午，有关部门声称对该区域进行了小规模调查
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634425954729984
+    m_Localized: 但毫无疑问，他们并没有发现任何不当行为的迹象
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634456820613120
+    m_Localized: 没有人相信我的故事，都把它当成是隔离造成的幻觉
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634495290769408
+    m_Localized: “只需要关注火情”，米奇提议
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634523476492288
+    m_Localized: 然而，那是我最后一次踏入那片树林。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634566950453248
+    m_Localized: 不安感仍困扰着我的胃
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634590639882240
+    m_Localized: 虽然多年过去，但那段经历在我的记忆中仍然非常真实
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634621967138816
+    m_Localized: 我的家人认为我编造了整件事，这和我的性格非常不符
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634657299955712
+    m_Localized: 但我知道自己看到了什么。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634692053958656
+    m_Localized: 无论真假，入夜后这片树林可能成为非法活动的天堂。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634719140773888
+    m_Localized: 所以，如果你们任何人打算很快去露营
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54704119584571392
+    m_Localized: 我知道在任何其他地方分享这个故事都是愚蠢的主意，因为人们会说我在撒谎
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55131257135611904
+    m_Localized: 请你们小心。
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

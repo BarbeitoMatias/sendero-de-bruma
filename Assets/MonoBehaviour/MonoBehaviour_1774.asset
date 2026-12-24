@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 733647582, guid: 116731bf196a0765561f5b41b5704c9c, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sideObject: {fileID: 11400000, guid: 07f8f6a12264ceb4c9abd445308a5f28, type: 2}
+  id: 1681406543.1173446
+  active: 1
+  startOffset: 0
+  endOffset: 0
+  splineActive: 1
+  sidewaysDistance: 0
+  xPosition: -0.84
+  startOffsetV3: {x: 783.7762, y: 25.207878, z: 808.502}
+  endOffsetV3: {x: 684.58563, y: 28.471537, z: 889.2447}
+  startOffsetDir: {x: -0.42059678, y: 0.04117265, z: 0.90631294}
+  endOffsetDir: {x: -0.51898885, y: -0.0099851815, z: 0.8547227}
+  startOffsetV3nb: {x: 0, y: 0, z: 0}
+  endOffsetV3nb: {x: 0, y: 0, z: 0}
+  curStartInt: -1
+  curEndInt: -1
+  startOffsetActive: 1
+  endOffsetActive: 0
+  nodeList: []
+  nodeShapeVecsGlobal: []
+  shapeTransitionType: 0
+  rotation: {x: 0, y: 0, z: 0}
+  rotationAngle: 0
+  rotationDistance: 0
+  rotationCenter: 0
+  side: 0
+  otherSide: {fileID: 11400000, guid: a92a35b40c059f647b73657a0e9878fa, type: 2}

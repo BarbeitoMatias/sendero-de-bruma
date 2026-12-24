@@ -1,0 +1,379 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: ep4_chats_zh
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: zh
+  m_SharedData: {fileID: 11400000, guid: f1e2da9db3a730e41a104fe9d08dee00, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 1014384689152
+    m_Localized: 祝贺你的调动，准备好迎接改变了吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1731887497216
+    m_Localized: 你是谁？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1774728118272
+    m_Localized: 欢迎加入我们
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1856869367808
+    m_Localized: 只是想告诉你，你被指派到了11号瞭望塔
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1955750084608
+    m_Localized: 我是米奇，来自铁树林
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2027250384896
+    m_Localized: 谢谢，听乔希说了很多关于你的事情，很高兴即将与你见面：）
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3248371662848
+    m_Localized: 你的轮班从12号开始
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3296098648064
+    m_Localized: 好的，我会去的 - 有什么我需要知道的吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3339421614080
+    m_Localized: 我有你的文件，只需携带身份证
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375031255040
+    m_Localized: 乔希告诉我这份工作对你来说不陌生，我可以问你一个问题吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3418224197632
+    m_Localized: 当然
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3545760399360
+    m_Localized: 你最初为什么选择这份工作？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3620217683968
+    m_Localized: 不太确定该如何回答
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3664232710144
+    m_Localized: 我只是享受其中的刺激
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3711343132672
+    m_Localized: 我很抱歉，我只是问每个加入这类工作的人这个问题
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3958672850944
+    m_Localized: 你现在可能已经知道了，这份工作并不适合所有人
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3995310096384
+    m_Localized: 人们加入是为了找寻避难所或“发现自我”，结果在没有通知的情况下离开，我猜他们更适合待在小隔间里
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4081708564480
+    m_Localized: 老实说，我去年加入铁马时并不知道会遇到什么，但我已经适应了孤独的生活
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4180341817344
+    m_Localized: 对我来说，我无法适应城市生活，这里就是我的归属之地
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4224264568832
+    m_Localized: 我确信我可以很好地适应铁树林
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4284213755904
+    m_Localized: 好，我希望你的表现可以比上一位女士要好
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4359937720320
+    m_Localized: 我可以把面包车停哪儿？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4407312384000
+    m_Localized: 所以你是周五到的
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4460613599232
+    m_Localized: 就把你的卡车停在D门后面的砂石停车场吧
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4527999287296
+    m_Localized: 知道了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4561960566784
+    m_Localized: 从那里你需要步行，走金溪小径
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4623713304576
+    m_Localized: 从那里到你的瞭望塔大概需要几个小时
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4716185124864
+    m_Localized: 你应该会在门口看到比利，只需给他看你的身份证明
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17725989191680
+    m_Localized: 好的，知道了，谢谢
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2161199870820352
+    m_Localized: 老实说，有时候我真希望我有一份像你这样的工作
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2161285518508032
+    m_Localized: 这个新上任的区域经理是个十足的混蛋
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2161389772128256
+    m_Localized: 醒来正对大自然，远离人群，只要负责观察风吹草动就能得到报酬
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2161554520195072
+    m_Localized: 我真希望我的工作能那么轻松啊：）
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2161648858480640
+    m_Localized: 我真的对这份工作感到厌倦了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2161734682329088
+    m_Localized: 我敢肯定下个季节我会加入你们的，哈哈
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2161834653564928
+    m_Localized: 就像我说的，这里永远欢迎你
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2161948604416000
+    m_Localized: 如果你需要我跟乔希说的话就告诉我
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2162086718652416
+    m_Localized: 绝对是时候改变了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2162306613428224
+    m_Localized: 说到改变
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2162595139600384
+    m_Localized: 铁树林？？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2163750783598592
+    m_Localized: 他们下个月要指派我去铁树林
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2163891829653504
+    m_Localized: 在罗斯堡后面那个吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2164093605036032
+    m_Localized: 对，听说他们有更大的员工宿舍，而露营者较少
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2164467216859136
+    m_Localized: 给我打电话
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2166271598051328
+    m_Localized: 和我爸爸在一起，我会回电给你的！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2166722234073088
+    m_Localized: 情况如何？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2166833735450624
+    m_Localized: 还在路上，偏偏在今天，我的面包车在路上爆胎了，
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2167404131434496
+    m_Localized: 已经很晚了吧？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2167463803797504
+    m_Localized: 如果在到达之前我不饿死的话
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2167992474845184
+    m_Localized: 我会没事的
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2172936045117440
+    m_Localized: 你经过罗斯堡了吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2173156103471104
+    m_Localized: 没有，为什么？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2173196008079360
+    m_Localized: 我记得经过罗斯堡时有家餐馆
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2173346575204352
+    m_Localized: 他们的汉堡是镇上最好吃的
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2174047783141376
+    m_Localized: 你一定要试试
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2174106302070784
+    m_Localized: 我真的很需要在报到前吃顿好的，谢谢你，凯：）
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2174678325444608
+    m_Localized: 谢谢
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31203201555808256
+    m_Localized: 刚拿到我的身份证明
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31207344735436800
+    m_Localized: 或者说缺少它吧
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34129074281955328
+    m_Localized: 怎么样的？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34146126367473664
+    m_Localized: 所以你最终去了吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34146267212201984
+    m_Localized: 我到了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34146370899591168
+    m_Localized: 还在吃，太好吃了吧
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34146472942813184
+    m_Localized: 我告诉过你，嘿嘿！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34146549937651712
+    m_Localized: 这食物让我想起
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34146789436604416
+    m_Localized: 你应该把你说过的砂锅食谱发给我
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34147017472524288
+    m_Localized: 我也许会有机会在新的瞭望塔沉浸在~烹饪艺术~中
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34147182417723392
+    m_Localized: 哇，当然！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34147236834623488
+    m_Localized: 我在回家的路上，稍后发给你可以吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37787657464053760
+    m_Localized: 对不起，刚到家！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37787708299018240
+    m_Localized: 你不会相信这个食谱多么容易就可以做出来！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37789766922141696
+    m_Localized: 你到了吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37789828926537728
+    m_Localized: 你到了的话发些照片给我！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37789882718486528
+    m_Localized: 杰克？？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37789933746388992
+    m_Localized: 你还好吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37790007796826112
+    m_Localized: 希望一切都好！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37790087786397696
+    m_Localized: 看到这条消息后回复
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37791410606964736
+    m_Localized: 对不起，凯
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37791421751230464
+    m_Localized: 我觉得我的区域信号不太好
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37791474943393792
+    m_Localized: 这里是我塔的景色：）
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37791480354045952
+    m_Localized: 还有，谢谢你的食谱，也许今晚我会试一下
+    m_Metadata:
+      m_Items: []
+  - m_Id: 38116421259624448
+    m_Localized: 附件： 1张图片
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40288557969571840
+    m_Localized: 我超羡慕你那个视角的！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40288648763670528
+    m_Localized: 顺便看看我刚带回家的
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40288712160575488
+    m_Localized: 妈妈今天也做了同样的砂锅食谱
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40288931673669632
+    m_Localized: 很好吃 哈哈
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40289662224957440
+    m_Localized: 看到那张照片让我的肚子咕噜咕噜叫
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40289828260675584
+    m_Localized: 事实上，我这就试一试那个食谱
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40294963460308992
+    m_Localized: 未送达
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

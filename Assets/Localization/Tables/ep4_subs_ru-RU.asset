@@ -1,0 +1,535 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: ep4_subs_ru-RU
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: ru-RU
+  m_SharedData: {fileID: 11400000, guid: 6c9dae80f62cf4c46a84993bb9e95800, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 10219837092134912
+    m_Localized: он просто пялился на меня
+    m_Metadata:
+      m_Items: []
+  - m_Id: 374128377856
+    m_Localized: я забыл закрыть дверь
+    m_Metadata:
+      m_Items: []
+  - m_Id: 442122240000
+    m_Localized: я не мог ехать с раскрытой дверью
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7658642220908544
+    m_Localized: я хотел писать
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8022600396177408
+    m_Localized: я промахнулся
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8022731820498944
+    m_Localized: я закончил
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10197671332151296
+    m_Localized: я был в неправильной кабинке
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10216513429176320
+    m_Localized: я был очень голоден, мне нужно было взять еды
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10216570362658816
+    m_Localized: сначала я пропустил закусочную
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10231456908050432
+    m_Localized: я жил довольно одинокой жизнью
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10231515070464000
+    m_Localized: это помогает успокоить мой разум, держать воспоминания в узде
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10611499027005440
+    m_Localized: я оставил свою сумку снаружи
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10623370257891328
+    m_Localized: мне следовало успокоиться
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10623412012187648
+    m_Localized: не сказать, что я сильно гордился своим вождением
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11615997648306176
+    m_Localized: я увидел закусочную, о которой говорила кайла
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11650353238507520
+    m_Localized: я все еще хотел пописать
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11661798189694976
+    m_Localized: сначала я проехал мимо нужной тропы
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11661901776420864
+    m_Localized: мне надо было поехать обратно к тропе
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13077167496364032
+    m_Localized: я забыл свою сумку в фургоне
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13077400783552512
+    m_Localized: мне надо было забрать свою сумку
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14234522909016064
+    m_Localized: дверь в ванную почему-то заела
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17053720609685504
+    m_Localized: я забыл включить генератор
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19625059145089024
+    m_Localized: становилось холодно
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20785406795186176
+    m_Localized: мне надо было отметиться за ночь
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22209774628765696
+    m_Localized: температура была
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24315145992404992
+    m_Localized: перед тем как спать, я всегда закрывал доски
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24315646616141824
+    m_Localized: я всегда проверял что дверь закрыта перед тем как я ложился спать
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24317831852720128
+    m_Localized: нужен был бензин
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24318422557523968
+    m_Localized: надо было это поджечь
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24319108158455808
+    m_Localized: там не было дров
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25112887446601728
+    m_Localized: что-то выглядело не так
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31938571432017920
+    m_Localized: я всегда любил отдых на природе
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31939175210467328
+    m_Localized: быть окруженным природой придавало мне радости
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31945947098824704
+    m_Localized: когда я был в лесу, я чувствовал себя как дома
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31946109238034432
+    m_Localized: это прекрасно
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32017960828059648
+    m_Localized: как только ты на вышке, твоя работа это наблюдать за пожарами, или чем-то необычным
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35154797955514368
+    m_Localized: коннор был на связи
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35168512763363328
+    m_Localized: моя вышка не ловила сотовую связь
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35862664484356096
+    m_Localized: я осознал, что пройдет еще немало времени, прежде чем я снова смогу отведать такую еду
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35882630004736000
+    m_Localized: у меня всегда была привычка ходить в туалет перед тем, как есть
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35883498569596928
+    m_Localized: мне очень нужно было пописать
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35947912379367424
+    m_Localized: только ты и ветер, и время, которое просто пролетает
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35947994088603648
+    m_Localized: дым был белым, означая что там был костер
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37404641113800704
+    m_Localized: я оставил медвежий спрей
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37772570758086656
+    m_Localized: мне нужно было это потушить
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39504334782332928
+    m_Localized: было очень темно и я хотел вернуться, но мне надо было проверить дым
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39514091916230656
+    m_Localized: нужна была вода чтобы его потушить
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39922990322417664
+    m_Localized: мне надо было рассказать Коннору о пустом кемпинге
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40619575280795648
+    m_Localized: в этот момент я умирал от голода
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40619611293089792
+    m_Localized: мне надо было взять все ингредиенты которые нужны были для рецепта кайлы
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40623594069950464
+    m_Localized: видимо это туда не входило
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40623722864443392
+    m_Localized: мне снова надо было проверить список ингредиентов
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40625425332436992
+    m_Localized: конечно, я был голодный, но сначала мне надо было рассказать Коннору о кемпинге
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40626086488965120
+    m_Localized: у меня было чувство, что чего-то не хватало
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40626164322664448
+    m_Localized: мне стоило было прочитать рецепт аккуратней в первый раз
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40940936100446208
+    m_Localized: я просто помню запах шипящего сыра
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40945929813622784
+    m_Localized: мне надо было рассказать Коннору о кемпинге
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40945993529294848
+    m_Localized: я был очень голоден чтобы лечь спать
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40946103914987520
+    m_Localized: становилось холоднее, и я решил подтопить печь
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40946174630952960
+    m_Localized: мне все еще надо было отметиться на ночь
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40950323640664064
+    m_Localized: мне нравилось есть в постели
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40967089280385024
+    m_Localized: я уже наелся
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40971622291210240
+    m_Localized: я мог бы держать это в холодильнике
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40972945250189312
+    m_Localized: я постоянно поглядывал за печкой, но блюдо все еще готовилось
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40973221172477952
+    m_Localized: я подумал что отмечусь на ночь пока жду
+    m_Metadata:
+      m_Items: []
+  - m_Id: 42449876776779776
+    m_Localized: меня разбудило какое-то чувство, которое заставило меня открыть глаза
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45408296693792768
+    m_Localized: я почувствовал слабый запах лесного пожара
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45408497957470208
+    m_Localized: я следовал по тропе, которая вела к дыму
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45764117948661760
+    m_Localized: мне надо было поговорить с коннором
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47226692775313408
+    m_Localized: слова Коннора не имели никакого смысла
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47226776405540864
+    m_Localized: но я мало что мог сделать в темноте
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47231257998393344
+    m_Localized: я не знал что думать в этот момент
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47231511401463808
+    m_Localized: единственная логичная вещь о которой я подумал, это связаться с коннором
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47232161392754688
+    m_Localized: я чувствовал, будто за мной следили
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47232188701868032
+    m_Localized: я почувствовал что-то снаружи
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48663589716361216
+    m_Localized: я был занят большинством своего времени простой уборкой внутри и вокруг вышки
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48663664102342656
+    m_Localized: или осмотром плотности деревьев вокруг
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48663752790900736
+    m_Localized: моя паранойя от этого леса только росла после прошлой ночи, что заставило меня быть особенно бдительным
+    m_Metadata:
+      m_Items: []
+  - m_Id: 49717499856027648
+    m_Localized: я не чувствовал комфорта, стоя спиной к открытой двери
+    m_Metadata:
+      m_Items: []
+  - m_Id: 49717625337020416
+    m_Localized: моя параноя заставила меня закрыть дверь перед тем как сесть
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52581773968277504
+    m_Localized: еда была холодной
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53670533128650752
+    m_Localized: тот парень вызывал самые стремные ощущения
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53689747222691840
+    m_Localized: мне надо было отметиться на ночь, перед тем, как готовиться ко сну
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53689825647788032
+    m_Localized: я был слишком голодный
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54736120449728512
+    m_Localized: я закончил с этим
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54749737215721472
+    m_Localized: коннор был на связи
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54750941706584064
+    m_Localized: еда все еще грелась
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54760897197506560
+    m_Localized: я не был уверен, что вставил правильные данные о погоде
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55897717654290432
+    m_Localized: в генераторе закончилось топливо
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56158867205783552
+    m_Localized: я сильно промок под дождем
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56159098739752960
+    m_Localized: электричество пропало
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56281623717085184
+    m_Localized: той ночью было что-то необычное
+    m_Metadata:
+      m_Items: []
+  - m_Id: 57357879623680000
+    m_Localized: я не хотел спускаться, было небезопасно
+    m_Metadata:
+      m_Items: []
+  - m_Id: 57365163267457024
+    m_Localized: я не знал, что с этим делать
+    m_Metadata:
+      m_Items: []
+  - m_Id: 57365171349880832
+    m_Localized: единственное, что имело смысл в то время - зафиксировать доказательства
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58736444024283136
+    m_Localized: мне надо было проверить кемпинг
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63157226604986368
+    m_Localized: лучше не углубляться в детали этой истории
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63167546274742272
+    m_Localized: я думал он пытался меня напугать, но он выглядел очень серьезным
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63180664589647872
+    m_Localized: территория за пределами участка была закрыта
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63183957466415104
+    m_Localized: я не мог просто повернуться назад, мне надо было найти источник дыма
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63184048096935936
+    m_Localized: я знал, что мне надо потушить костер перед тем как идти обратно к вышке
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64973097200435200
+    m_Localized: жить в пожарной вышке не самая легкая работа
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64973254042238976
+    m_Localized: просто представьте, быть здесь совсем одним неделями - это работа не для каждого
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64973346031714304
+    m_Localized: но у меня всегда была любовь к природе
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64994808637603840
+    m_Localized: 'я хочу указать местоположение этого парка '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64995550949720064
+    m_Localized: но я не хочу что бы кто-то искал ужасы, которые я видел в этом лесу
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65620070634225664
+    m_Localized: это была очень длинная прогулка и уже холодало
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65623401612050432
+    m_Localized: радио оборудование лежало на деревянном столе, оно было моим главным источником коммуникации
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65623550086217728
+    m_Localized: кабинка была заполнена ароматом дерева, давая мне чувство комфорта
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65623738276249600
+    m_Localized: я наконец-то в своем новом доме на следующие несколько месяцев
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65960282891616256
+    m_Localized: в мою первую ночь, нахождение снаружи вызывало странное чувство
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65960387011018752
+    m_Localized: быть здесь в полном одиночестве - настораживает
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65960748371279872
+    m_Localized: я забрался по лестнице на вершину вышки
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65962430220075008
+    m_Localized: пожарный искатель, это как гигантский компасс с размером в пиццу
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65962513942577152
+    m_Localized: мы использовали его, чтобы найти пожар на карте
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66735769763889152
+    m_Localized: я загнал свой фургон на пешеходную тропу.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66736114678284288
+    m_Localized: я помню митч сказал, что мне надо будет идти отсюда пешком
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67513801310339072
+    m_Localized: дверь была открыта
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67517356897337344
+    m_Localized: становилось холодно, и я хотел в туалет
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67518607752036352
+    m_Localized: мне очень надо было в туалет перед тем, как идти обратно вверх
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67856726842015744
+    m_Localized: мои руки были заняты
+    m_Metadata:
+      m_Items: []
+  - m_Id: 68588266484006912
+    m_Localized: я был на неправильной тропинке
+    m_Metadata:
+      m_Items: []
+  - m_Id: 68612510056054784
+    m_Localized: мне нужно было бежать
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70775040640466944
+    m_Localized: Я вернулся
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70784527648604160
+    m_Localized: Я сомневался в своем решении перевестись
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70835064016388096
+    m_Localized: Он был заперт
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70899750858571776
+    m_Localized: I threw it off the tower
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71839757232422912
+    m_Localized: I fell off the map
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

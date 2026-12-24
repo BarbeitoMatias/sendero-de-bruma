@@ -1,0 +1,387 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -299433217, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: ep4_chats Shared Data
+  m_EditorClassIdentifier:
+  m_TableCollectionName: ep4_chats
+  m_TableCollectionNameGuidString: fa5e598bfa69bef48996294e4ea9a130
+  m_Entries:
+  - m_Id: 1014384689152
+    m_Key: ReadyForChange
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1731887497216
+    m_Key: Hi?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1774728118272
+    m_Key: Welcome
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1856869367808
+    m_Key: AssignedToTower
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1955750084608
+    m_Key: 'MitchParkManager '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2027250384896
+    m_Key: HeardFromJosh
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3248371662848
+    m_Key: ShiftStarts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3296098648064
+    m_Key: AnythingElse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3339421614080
+    m_Key: BringID
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375031255040
+    m_Key: OneQuestion
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3418224197632
+    m_Key: SureAsk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3545760399360
+    m_Key: WhyThisJob
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3620217683968
+    m_Key: HowAnswer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3664232710144
+    m_Key: EnjoyThrill
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3711343132672
+    m_Key: TiredOfLeave
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3958672850944
+    m_Key: JobNotEveryone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3995310096384
+    m_Key: BetterOffCubicle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4081708564480
+    m_Key: LonelinessGet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4180341817344
+    m_Key: CityLife
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4224264568832
+    m_Key: AdaptToPark
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4284213755904
+    m_Key: SeeFriday
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4359937720320
+    m_Key: ParkTruck
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4407312384000
+    m_Key: ArrivingFriday
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4460613599232
+    m_Key: ParkYourTruck
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4527999287296
+    m_Key: GotIt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4561960566784
+    m_Key: OldHikingTrail
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4623713304576
+    m_Key: CoupleOfHours
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4716185124864
+    m_Key: SeeMarcel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17725989191680
+    m_Key: GotItThanks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2161199870820352
+    m_Key: WishHadAJobLikeYou
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2161285518508032
+    m_Key: ManagerIsJerk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2161389772128256
+    m_Key: WakingUpWithNature
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2161554520195072
+    m_Key: WishItWasThatEasy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2161648858480640
+    m_Key: DoneWithThisJob
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2161734682329088
+    m_Key: JoiningYouNextSeason
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2161834653564928
+    m_Key: YoureWelcomeHere
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2161948604416000
+    m_Key: IfNeedToTalkToJosh
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2162086718652416
+    m_Key: DefinitelyTimeForChange
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2162306613428224
+    m_Key: DidITellYouAboutTransfer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2162595139600384
+    m_Key: TransferQuestionMark
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2163750783598592
+    m_Key: TransferToIronBark
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2163891829653504
+    m_Key: IronbarkFromJunior
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2164093605036032
+    m_Key: YeahThatIronbark
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2164467216859136
+    m_Key: ComingOver
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2166271598051328
+    m_Key: IllCallYouBack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2166722234073088
+    m_Key: HowIsItLooking
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2166833735450624
+    m_Key: StillOnWay
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2167404131434496
+    m_Key: IsntItLate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2167463803797504
+    m_Key: IfIDontStraveToDeath
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2167992474845184
+    m_Key: IllbeFine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2172936045117440
+    m_Key: DidYouPassRosebourg
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2173156103471104
+    m_Key: NoWhy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2173196008079360
+    m_Key: RememeberThisDiner
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2173346575204352
+    m_Key: TheyHaveTheBestBurgers
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2174047783141376
+    m_Key: YouHaveToTry
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2174106302070784
+    m_Key: ICouldUseAGoodMeal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2174678325444608
+    m_Key: Thanks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31203201555808256
+    m_Key: GotMyID
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31207344735436800
+    m_Key: OrTheLackOf
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34129074281955328
+    m_Key: HowWasit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34146126367473664
+    m_Key: DidYouEndupGoing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34146267212201984
+    m_Key: ImHere
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34146370899591168
+    m_Key: StillEating
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34146472942813184
+    m_Key: ToldYou
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34146549937651712
+    m_Key: FoodRemindsMe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34146789436604416
+    m_Key: YouShouldSendRecipe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34147017472524288
+    m_Key: ImightGetToCook
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34147182417723392
+    m_Key: WowYes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34147236834623488
+    m_Key: SendYouInABit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37787657464053760
+    m_Key: SorryGotHome
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37787708299018240
+    m_Key: EasyToThrow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37789766922141696
+    m_Key: ReachYet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37789828926537728
+    m_Key: PixWhen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37789882718486528
+    m_Key: Jack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37789933746388992
+    m_Key: YouOkay
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37790007796826112
+    m_Key: HopeOkay
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37790087786397696
+    m_Key: ReplyBack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37791410606964736
+    m_Key: SorryKay
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37791421751230464
+    m_Key: NoGoodService
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37791474943393792
+    m_Key: ViewTower
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37791480354045952
+    m_Key: TryRecipeTonight
+    m_Metadata:
+      m_Items: []
+  - m_Id: 38116421259624448
+    m_Key: Attachment
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40288557969571840
+    m_Key: JealousView
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40288648763670528
+    m_Key: LookHome
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40288712160575488
+    m_Key: SameCasserole
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40288931673669632
+    m_Key: NomNom
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40289662224957440
+    m_Key: PhotoStomach
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40289828260675584
+    m_Key: RecipeNow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40294963460308992
+    m_Key: NotDelivered
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 4143017152649363456
+  references:
+    version: 2
+    RefIds:
+    - rid: 4143017152649363456
+      type:
+        class: DistributedUIDGenerator
+        ns: UnityEngine.Localization.Tables
+        asm: Unity.Localization
+      data:
+        m_CustomEpoch: 1680848641419

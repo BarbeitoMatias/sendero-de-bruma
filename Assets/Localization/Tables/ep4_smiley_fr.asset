@@ -1,0 +1,83 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: ep4_smiley_fr
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: fr
+  m_SharedData: {fileID: 11400000, guid: beeb2870a58169740898498ae954338f, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 9605611520
+    m_Localized: Bonjour à tous  C'est Smiley, ton fidèle assistant virtuel, là pour t'aider à tirer le meilleur partie de ton pc aujourd'hui
+    m_Metadata:
+      m_Items: []
+  - m_Id: 154581729280
+    m_Localized: Prêt à utiliser la magie numérique avec la console ? Taper "HELP" pour obtenir la liste des commandes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 201897672704
+    m_Localized: 'On dirait que tu es prêt à affronter des zombies et à t''éclater ! Bonne chance et vise la tête ! '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 273779654656
+    m_Localized: Bienvenue dans le logiciel de rapport de service de point développé par le QG d'Ironbark. Mesurez les conditions météorologiques à l'aide de l'équipement fourni et enregistrez des données précises qui seront envoyées au siège pour évaluation
+    m_Metadata:
+      m_Items: []
+  - m_Id: 409704464384
+    m_Localized: Voici la carte des sentiers d'Ironbark Sate Park ! Que vous planifiez une randonnée, que vous aidiez des randonneurs ou que vous souhaitiez simplement explorer la beauté du parc depuis le confort de votre écran, je suis là pour vous aider
+    m_Metadata:
+      m_Items: []
+  - m_Id: 427920326656
+    m_Localized: 'Surprise ! Tu m''as trouvé ! Comment je peux t''assister aujourd''hui ? '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 582253936640
+    m_Localized: Bonsoir Tour 11, comment se passe votre journée ?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 603674247168
+    m_Localized: Qu'est-ce qui vous préoccupe aujourd'hui ?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 633588023296
+    m_Localized: Comment puis-je améliorer votre journée ?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 666404257792
+    m_Localized: 'clickety-click ! Voici une anecdote pour vous : le miel ne s''abîme jamais. Des archéologues ont trouvé dans d''anciennes tombes égyptiennes des pots de miel vieux de plus de 3 000 ans et toujours parfaitement comestibles ! '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 695625973760
+    m_Localized: 'clickety-click ! Voici une anecdote pour vous : La forêt amazonienne produit 20% d''oxygène de la planète. Elle est souvent considérée comme le "poumon de la terre" en raison de son rôle crucial dans la production de l''oxygène que nous respirons'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 717801259008
+    m_Localized: 'Clickety-click ! Voici une anecdote pour vous : le mont Everest, la plus haut montagne du monde, continuer de s''élever d''environ 0.6 centimètre chaque année en raison des mouvements des plaques tectoniques ! '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 748662947840
+    m_Localized: 'Clickety-click ! Voici une anectode pour vous : le Grand Canyon aux Etats-Unis n''est pas seulement à couper le souffle, il est aussi incroyablement vieux. On estime qu''il a environ 6 millions d''années'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803335700480
+    m_Localized: 'Clickety-click ! Voici une anectode pour vous  : l''Antarctique est le continent le plus venteux del a planète, certaines zones côtières étant balayées par des vents atteignant jusqu''à 200 miles à l''heure'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2566097988091904
+    m_Localized: 'Célibataire ? Je connais quelques sites de rencontre pour vous ! '
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,271 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: ep4_intro_pt
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: pt
+  m_SharedData: {fileID: 11400000, guid: 5133f523a988b7342ac0d91007cbd1f0, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 12856197120
+    m_Localized: FEARS TO FATHOM EPISÓDIO 4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 271078522880
+    m_Localized: VIGIA DE IRONBARK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 696162844672
+    m_Localized: 12 de Maio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751439577088
+    m_Localized: 'hey, reparei que você estava à procura de submissões de histórias enquanto eu via um YouTuber a jogar ''Fears to Fathom: Carson House'''
+    m_Metadata:
+      m_Items: []
+  - m_Id: 808943484928
+    m_Localized: o que vou dizer agora aconteceu quando eu tinha cerca de 24 anos na altura
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847195537408
+    m_Localized: é meio estranho contar a alguém sobre isso por causa da natureza bizarra e absurda da cena toda
+    m_Metadata:
+      m_Items: []
+  - m_Id: 880510894080
+    m_Localized: mas eu sinto que fazer isso pode me ajudar a processar minhas memórias disso
+    m_Metadata:
+      m_Items: []
+  - m_Id: 922256801792
+    m_Localized: enquanto escrevo isto, esta foi a experiência mais assustadora da minha vida
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1011373178880
+    m_Localized: O meu nome é Jack Nelson, tive um pequeno emprego como guarda florestal em um parque estadual
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1167405481984
+    m_Localized: Eu era um vigia de incêndio estacionado em uma das maiores florestas do noroeste do Pacífico
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1194148364288
+    m_Localized: quilómetros e quilómetros de floresta densa gerida pelo serviço florestal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1209923141632
+    m_Localized: Eu tinha um salário que me permitia sobreviver
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1229032390656
+    m_Localized: mas eu não tinha dinheiro para me presentear com restaurantes, roupas bonitas, etc.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1244316434432
+    m_Localized: minha maior conquista até agora foi poder comprar uma autocaravana para mim com muita ajuda financeira do meu pai
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1260120571904
+    m_Localized: aquele trailer era a única sensação de lar que eu tinha na época.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1363510165504
+    m_Localized: desta vez fui transferido de um posto avançado para outro por causa de algumas circunstâncias oficiais
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1437753540608
+    m_Localized: foi um pouco inconveniente para mim, já que eu morava na minha caravana e gostava de viajar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1448776171520
+    m_Localized: Eu me despedi algumas vezes e fui para o novo local
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1460096598016
+    m_Localized: foram cerca de 2 horas de viagem
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1471224086528
+    m_Localized: eu queria incluir o local deste parque mas não quero que ninguem vá à procura dos horrores que vi naquela floresta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14097298355781632
+    m_Localized: 11:32 PM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16705741986070528
+    m_Localized: '3:26'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25691461400526848
+    m_Localized: noite 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30480794875723776
+    m_Localized: Eu não conseguia me livrar da sensação de que algo estava horrívelmente errado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30480835745021952
+    m_Localized: a minha mente não pode deixar de pensar no que poderia ter acontecido
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30480860533358592
+    m_Localized: será que os campistas encontraram um animal selvagem?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30480875062427648
+    m_Localized: eles estavam a tentar esconder-se de mim?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30480893500588032
+    m_Localized: ou era alguma cena muito mais sinistra?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30480917131296768
+    m_Localized: de qualquer forma eu tinha que reportar ao Connor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30481446184026112
+    m_Localized: enquanto eu caminhava de volta para minha torre no escuro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37715591062749184
+    m_Localized: no dia seguinte acordei sem ter tanta certeza se a noite passada foi real ou apenas um sonho
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37715676416835584
+    m_Localized: o Connor tentou argumentar que isso talvez tenha sido uma piada inofensiva de uns putos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37715693718339584
+    m_Localized: mas há algo naquela noite que parecia mais sombrio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37715782050381824
+    m_Localized: tem alguma coisa estranha a acontecer naquela floresta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53669340369256448
+    m_Localized: o meu desconforto estava a começar a crescer a cada dia que passava
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53669363056246784
+    m_Localized: então, quando terminei naquela noite, disse a mim mesmo que era apenas uma mudança de ambiente com a qual eu precisava me acostumar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53669381674762240
+    m_Localized: a estranheza que vi até agora naquela floresta não foi suficiente para alarmar muito ainda
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53669418358145024
+    m_Localized: no entanto, isso mudaria em breve
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53670129154260992
+    m_Localized: 2 noites depois
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53670820300062720
+    m_Localized: '21:18'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53673374832525312
+    m_Localized: o tempo estava a passar bué rápido
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53673438070046720
+    m_Localized: O gerador do Connor estava em manutenção, o que significava que tive de cobrir a área dele nos últimos dois dias.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53673451600871424
+    m_Localized: quando não havia incêndios, a única coisa que eu fazia era checar o Connor duas vezes por dia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53673463051321344
+    m_Localized: essa pode ter sido a única vez que eu falei
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53673474443051008
+    m_Localized: .. a não ser que eu estivesse a falar sozinho
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634142885347328
+    m_Localized: enquanto a adrenalina começava
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634222048641024
+    m_Localized: Bati no acelerador e dirigi para a cabine do guarda-parque
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634234312785920
+    m_Localized: sem ar, liguei pelo rádio para alertar o QG
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634252276989952
+    m_Localized: olha, Jack, todos nós ficamos um pouco doidos aqui', respondeu o Mitch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634368425656320
+    m_Localized: na manhã seguinte, as autoridades supostamente fizeram uma pequena investigação na área
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634425954729984
+    m_Localized: mas claro, eles não encontraram nenhum sinal de má conduta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634456820613120
+    m_Localized: ninguém nunca acreditou na minha história, descartando-a como um produto do isolamento
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634495290769408
+    m_Localized: só fica atento aos incêndios', disse o Mitch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634523476492288
+    m_Localized: de qualquer forma, aquela seria a última vez que pisaria naquela floresta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634566950453248
+    m_Localized: o desconforto ainda pesa no meu estômago
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634590639882240
+    m_Localized: mesmo que se tenham passado muitos anos, a experiencia ainda parece vivida na minha cabeça
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634621967138816
+    m_Localized: a minha familia pensava que eu estava a inventar isto tudo, o que realmente está fora do meu caráter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634657299955712
+    m_Localized: mas eu sei o que eu vi.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634692053958656
+    m_Localized: real ou não, depois de escurecer esta floresta pode se tornar o melhor sítio para atividades ilegais.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634719140773888
+    m_Localized: então se algum de vocês pensa em acampar em breve
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54704119584571392
+    m_Localized: Eu sabia que partilhar esta história em qualquer outro lugar seria uma má ideia porque as pessoas diriam que eu estaria a mentir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55131257135611904
+    m_Localized: por favor cuidem-se.
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

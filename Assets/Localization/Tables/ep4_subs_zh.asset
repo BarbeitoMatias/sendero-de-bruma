@@ -1,0 +1,539 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: ep4_subs_zh
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: zh
+  m_SharedData: {fileID: 11400000, guid: 6c9dae80f62cf4c46a84993bb9e95800, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 10219837092134912
+    m_Localized: 他就那样盯着我看
+    m_Metadata:
+      m_Items: []
+  - m_Id: 374128377856
+    m_Localized: 忘记关门了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 442122240000
+    m_Localized: 门开着我没法开车
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7658642220908544
+    m_Localized: 我需要小便
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8022600396177408
+    m_Localized: 我洒了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8022731820498944
+    m_Localized: 我已经完成了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10197671332151296
+    m_Localized: 我进了错误的隔间
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10216513429176320
+    m_Localized: 我太饿了，必须弄点吃的
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10216570362658816
+    m_Localized: 我起初错过了那家餐馆
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10231456908050432
+    m_Localized: 我过着非常孤独的生活
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10231515070464000
+    m_Localized: 这有助于使我的思绪平静，抑制记忆
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10611499027005440
+    m_Localized: 我把包落在外面了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10623370257891328
+    m_Localized: 我本该轻松点的
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10623412012187648
+    m_Localized: 我对自己的开车技术不是很自豪
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11615997648306176
+    m_Localized: 我看到凯拉提到的那家餐馆了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11650353238507520
+    m_Localized: 我还是需要小便
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11661798189694976
+    m_Localized: 我起初开过了小径
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11661901776420864
+    m_Localized: 我不得不重新开回小径
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13077167496364032
+    m_Localized: 起初我把包落在露营车里了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13077400783552512
+    m_Localized: 我必须拿到我的包
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14234522909016064
+    m_Localized: 卫生间的门奇怪地被堵住了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17053720609685504
+    m_Localized: 起初忘了打开发电机
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19625059145089024
+    m_Localized: 天气变得越来越冷
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20785406795186176
+    m_Localized: 我必须汇报今晚的情况
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22209774628765696
+    m_Localized: 温度是
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24315145992404992
+    m_Localized: 我总是在睡觉前关闭窗户
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24315646616141824
+    m_Localized: 我总是确保在睡觉前锁好门
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24317831852720128
+    m_Localized: 需要汽油
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24318422557523968
+    m_Localized: 需要点着它
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24319108158455808
+    m_Localized: 没有柴火
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25112887446601728
+    m_Localized: 某些地方看起来不太对劲
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31938571432017920
+    m_Localized: '我一直很热爱大自然
+
+      '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31939175210467328
+    m_Localized: '只要被大自然环绕就让我很快乐
+
+      '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31945947098824704
+    m_Localized: 我觉得自己就像是森林中的一员
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31946109238034432
+    m_Localized: 这里很美
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32017960828059648
+    m_Localized: 一旦你到了塔顶，你的工作就是寻找火情或任何异常情况
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35154797955514368
+    m_Localized: 康纳在无线电台上
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35168512763363328
+    m_Localized: 我意识到我新的消防瞭望塔区域没有手机信号
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35862664484356096
+    m_Localized: 我想可能在很长时间内我都吃不到这样的美食了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35882630004736000
+    m_Localized: 我一直有在吃饭前小便的习惯
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35883498569596928
+    m_Localized: 我真的很需要小便
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35947912379367424
+    m_Localized: 只有你和风，时间就像融化了一样
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35947994088603648
+    m_Localized: 烟是白色的，说明是营火
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37404641113800704
+    m_Localized: 我忘了带熊喷雾剂
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37772570758086656
+    m_Localized: 我必须把它扑灭
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39504334782332928
+    m_Localized: 天黑了，我想回去，但我必须检查烟的来源
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39514091916230656
+    m_Localized: 必须拿水来扑灭它
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39922990322417664
+    m_Localized: 我必须向康纳报告关于无人露营地的情况
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40619575280795648
+    m_Localized: 此时我已经非常饿了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40619611293089792
+    m_Localized: 凯拉食谱上要求的所有配料我都得弄到
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40623594069950464
+    m_Localized: 我不确定加了没有
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40623722864443392
+    m_Localized: 我需要再检查一遍配料表
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40625425332436992
+    m_Localized: 的确我饿了，但首先我必须向康纳报告露营地的情况
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40626086488965120
+    m_Localized: 我觉得还是缺了点什么
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40626164322664448
+    m_Localized: 我本该第一次就仔细看完食谱的
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40940936100446208
+    m_Localized: 我只记得新鲜烤焗奶酪的气味
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40945929813622784
+    m_Localized: 我必须向康纳报告露营地的情况
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40945993529294848
+    m_Localized: 太饿了，不能在没吃东西的情况下上床
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40946103914987520
+    m_Localized: 天气冷了，我想着把木炉点着
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40946174630952960
+    m_Localized: 我仍有义务汇报今晚的情况
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40950323640664064
+    m_Localized: 我喜欢在床上吃东西
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40967089280385024
+    m_Localized: 我已经吃得很饱了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40971622291210240
+    m_Localized: 我本可以把它放在冰箱里的
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40972945250189312
+    m_Localized: 我不断地检查烤箱，但它还在烹饪中
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40973221172477952
+    m_Localized: 与此同时，我想着汇报今天的情况
+    m_Metadata:
+      m_Items: []
+  - m_Id: 42449876776779776
+    m_Localized: 我被某种感觉惊醒，导致我的眼睛睁开了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45408296693792768
+    m_Localized: 我闻到淡淡的木火气味
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45408497957470208
+    m_Localized: 我跟着通往烟雾的小径
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45764117948661760
+    m_Localized: 我必须跟康纳说话
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47226692775313408
+    m_Localized: 康纳说的毫无意义
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47226776405540864
+    m_Localized: 但在黑暗中，我无法做太多其他事
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47231257998393344
+    m_Localized: 当时我不知道该如何看待这件事
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47231511401463808
+    m_Localized: 我能想到的唯一合乎逻辑的事就是联系康纳
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47232161392754688
+    m_Localized: 我感觉自己正被监视着
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47232188701868032
+    m_Localized: 我感觉外面有一个存在
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48663589716361216
+    m_Localized: 我大部分时间都在塔楼内外进行简单的维护
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48663664102342656
+    m_Localized: 要么扫视我周围树木的密集程度
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48663752790900736
+    m_Localized: 继昨晚之后，我对这片树林的偏执只增不减，这导致我在未来行事更加警惕
+    m_Metadata:
+      m_Items: []
+  - m_Id: 49717499856027648
+    m_Localized: 我不喜欢背对敞开的门
+    m_Metadata:
+      m_Items: []
+  - m_Id: 49717625337020416
+    m_Localized: 我的偏执促使我坐下前关闭门
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52581773968277504
+    m_Localized: 食物已经冷了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53670533128650752
+    m_Localized: 那个家伙散发着令人不舒服的气场
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53689747222691840
+    m_Localized: 在准备睡觉前我必须完成今晚的汇报
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53689825647788032
+    m_Localized: 我太饿了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54736120449728512
+    m_Localized: 我已经用完了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54749737215721472
+    m_Localized: 康纳在线上
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54750941706584064
+    m_Localized: 食物还在加热
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54760897197506560
+    m_Localized: 我不确定是否填写了正确的天气状况
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55897717654290432
+    m_Localized: 发电机没汽油了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56158867205783552
+    m_Localized: 我在雨中被淋湿了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56159098739752960
+    m_Localized: 停电了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56281623717085184
+    m_Localized: 那天晚上有些非常奇怪的事
+    m_Metadata:
+      m_Items: []
+  - m_Id: 57357879623680000
+    m_Localized: 不敢下楼，感觉并不安全
+    m_Metadata:
+      m_Items: []
+  - m_Id: 57365163267457024
+    m_Localized: 我不知道该如何看待这件事
+    m_Metadata:
+      m_Items: []
+  - m_Id: 57365171349880832
+    m_Localized: 当时唯一合理的做法就是收集证据
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58736444024283136
+    m_Localized: 我必须检查露营地
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63157226604986368
+    m_Localized: 最好不要过多谈论这个故事
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63167546274742272
+    m_Localized: 我以为他是在吓唬我，但他看起来非常认真
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63180664589647872
+    m_Localized: 那个地方以外的区域是关闭的
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63183957466415104
+    m_Localized: 我不可能就这么转身离开，我必须检查烟雾的来源
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63184048096935936
+    m_Localized: 我知道在返回瞭望塔前我需要扑灭营火
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64973097200435200
+    m_Localized: 在一个消防瞭望塔工作并不是一份光荣的工作
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64973254042238976
+    m_Localized: 想象一下，一个人在这里待上几周，这工作并不适合所有人
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64973346031714304
+    m_Localized: 但我一直钟爱大自然
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64994808637603840
+    m_Localized: 我想把这个公园的位置包括在内
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64995550949720064
+    m_Localized: 但我不想让任何人寻找我在这片树林中见识到的可怕事情
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65620070634225664
+    m_Localized: 这是一次漫长的远足，天气开始变冷了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65623401612050432
+    m_Localized: 无线电设备放在一个木桌上，是我的主要通讯方式
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65623550086217728
+    m_Localized: 小屋里充满木头的芳香，给我一种舒适感
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65623738276249600
+    m_Localized: 我终于来到了未来几个月的新家
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65960282891616256
+    m_Localized: 第一天晚上，离开小屋给了我一种奇怪的感觉
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65960387011018752
+    m_Localized: 被单独留在这里有些令人不安
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65960748371279872
+    m_Localized: 我爬上楼梯到达塔顶
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65962430220075008
+    m_Localized: 奥斯本探火器，它像个巨大的披萨大小的指南针
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65962513942577152
+    m_Localized: 我们用它在地图上定位火源
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66735769763889152
+    m_Localized: 我开着露营车驶上步行小径
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66736114678284288
+    m_Localized: 我记得米奇说从这里开始我需要步行
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67513801310339072
+    m_Localized: 门是敞开的
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67517356897337344
+    m_Localized: 天气越来越冷，而且我需要小便
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67518607752036352
+    m_Localized: 在回塔之前我真的需要小便
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67856726842015744
+    m_Localized: 我的手已经满了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 68588266484006912
+    m_Localized: 我走错了路径
+    m_Metadata:
+      m_Items: []
+  - m_Id: 68612510056054784
+    m_Localized: 我必须快跑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70775040640466944
+    m_Localized: 我回去了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70784527648604160
+    m_Localized: 我再次猜测我转会的决定
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70835064016388096
+    m_Localized: 它已被锁定
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70899750858571776
+    m_Localized: I threw it off the tower
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71839757232422912
+    m_Localized: I fell off the map
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

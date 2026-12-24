@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: ep4_smiley_de
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: de
+  m_SharedData: {fileID: 11400000, guid: beeb2870a58169740898498ae954338f, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 9605611520
+    m_Localized: Halli Hallo! Ich bin Smiley, Ihr geschätzter virtueller Assistent hier, um Ihnen zu helfen, das Beste aus Ihrem Computer heraus zu holen.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 154581729280
+    m_Localized: Sind Sie bereit für ein bisschen digitale Magie mit der Konsole? Geben Sie "HELP" ein, um die Befehlsliste zu sehen.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 201897672704
+    m_Localized: Sieht wohl so aus, als wären Sie bereit, es mit ein paar Zombies aufzunehmen und dabei einen Riesenspaß zu haben! Viel Glück und immer schön auf den Kopf zielen!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 273779654656
+    m_Localized: Herzlich willkommen bei der hochmodernen, von Ironbark HQ entwickelten, Software für Serviceberichte. Messen Sie die Wetterbedingungen mit der Ihnen zur Verfügung gestellten Ausrüstung und zeichnen Sie so genaue Daten auf. Diese werden zur Auswertung an die Zentrale gesendet.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 409704464384
+    m_Localized: Hier ist die Karte des Ironbark State Parks! Egal ob Sie eine Wanderung planen, anderen dabei helfen oder einfach nur die Schönheit des Parks komfortabel über das Display erkunden wollen, stehe ich Ihnen gerne zur Verfügung.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 427920326656
+    m_Localized: Überraschung! Sie haben mich gefunden! Wie kann ich Ihnen heute behilflich sein?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 582253936640
+    m_Localized: Guten Abend, Turm 11, wie läuft Ihr Tag bisher?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 603674247168
+    m_Localized: Woran denken Sie heute?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 633588023296
+    m_Localized: Wie kann ich Ihren Tag verschönern?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 666404257792
+    m_Localized: 'Klickety-klick! Hier habe ich einen zufälligen Fakt für Sie:
+
+      Honig verdirbt nie. Archäologen haben Krüge voll mit Honig in ägyptischen Grabstätten gefunden. Sie sind über 3.000 Jahre alt und noch immer vollkommen genießbar!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 695625973760
+    m_Localized: 'Klickety-klick! Hier habe ich einen zufälligen Fakt für Sie:
+
+      Der Amazonas-Regenwald produziert 20 % des weltweiten Sauerstoffs. Wegen seiner entscheidenden Rolle bei der Erzeugung des Sauerstoffs, den wir atmen, bezeichnen wir ihn oft auch als die ''Lunge der Erde''. '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 717801259008
+    m_Localized: 'Klickety-klick! Hier habe ich einen zufälligen Fakt für Sie:
+
+      Der Mount Everest, der weltweit größte Berg, wächst aufgrund der tektonischen Plattenbewegung jedes Jahr in die Höhe. Und das um etwa 0,6 Zentimeter!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 748662947840
+    m_Localized: 'Klickety-klick! Hier habe ich einen zufälligen Fakt für Sie:
+
+      Der Grand Canyon in den Vereinigten Staaten ist nicht nur wunderschön, sondern auch außerordentlich alt. Es wird geschätzt, dass er um die 6 Millionen Jahre alt ist.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803335700480
+    m_Localized: 'Klickety-klick! Hier habe ich einen zufälligen Fakt für Sie:
+
+      Die Antarktis ist der weltweit windigste Kontinent. In einigen Küstengebieten herrschen Windgeschwindigkeiten von bis zu 300 Kilometern pro Stunde.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2566097988091904
+    m_Localized: Single? Ich habe ein paar Datingwebsites, die Sie interessieren könnten!
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,83 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: ep4_smiley_zh
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: zh
+  m_SharedData: {fileID: 11400000, guid: beeb2870a58169740898498ae954338f, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 9605611520
+    m_Localized: 你好！我是笑脸，你值得信赖的虚拟助手，今天我会全力帮助你最大限度地发挥电脑的功能。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 154581729280
+    m_Localized: 准备用控制台施展些数字魔法吗？输入“帮助”获取命令列表。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 201897672704
+    m_Localized: 看起来你已准备好战胜一些丧尸，全力以赴！祝你好运，记住要瞄准头部！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 273779654656
+    m_Localized: 欢迎使用铁皮林总部研发的最先进的服务报告软件。用提供的设备测量天气状况，记录精确的数据发送到总部进行评估。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 409704464384
+    m_Localized: 这是铁皮林州立公园的步道地图！无论你是计划远足，帮助远足者，还是仅仅想要从屏幕舒适之中探索公园的美景，我都会帮助你。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 427920326656
+    m_Localized: 惊喜！你找到我了！今天我如何能为你效劳？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 582253936640
+    m_Localized: 晚上好，11号瞭望塔，你今天过得如何？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 603674247168
+    m_Localized: 你今天有什么想法？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 633588023296
+    m_Localized: 我该如何让你今天过得更好？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 666404257792
+    m_Localized: 咔嗒！给你一个随机有趣事实：蜂蜜永远不会变质。考古学家在3000多年历史的古埃及陵墓里发现了完全可以食用的蜂蜜罐。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 695625973760
+    m_Localized: 咔嗒！给你一个随机有趣事实：亚马逊雨林产生了世界上20%的氧气。由于其在产生我们所呼吸的氧气方面发挥着重要作用，它常被称为“地球的肺部”。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 717801259008
+    m_Localized: 咔嗒！给你一个随机有趣事实：世界最高的珠穆朗玛峰每年随着构造板块运动增高大约0.6厘米！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 748662947840
+    m_Localized: 咔嗒！给你一个随机有趣事实：美国大峡谷不仅令人叹为观止，而且非常古老。据估计，它已有约600万年的历史。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803335700480
+    m_Localized: 咔嗒！给你一个随机有趣事实：南极洲是地球上有着最风大的大陆，一些沿海地区的风速可达到每小时200英里！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2566097988091904
+    m_Localized: 单身？我知道一些专为你而设的约会网站！
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,3897 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Dialogue_ru-RU
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: ru-RU
+  m_SharedData: {fileID: 11400000, guid: 77902798b25dd1e448d8c5be82617a57, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 407543991418893
+    m_Localized: Добро пожаловать в закусочную Twin River, как у вас дела сегодня?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418894
+    m_Localized: хорошо, а у вас?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418895
+    m_Localized: не так уж и плохо
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418896
+    m_Localized: Располагайтесь в любом месте, я скоро подойду!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418897
+    m_Localized: хорошо, спасибо
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418920
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418921
+    m_Localized: Здесь довольно тихо
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418922
+    m_Localized: Не могли бы вы показать мне где туалет?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418923
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418924
+    m_Localized: ^выход+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418925
+    m_Localized: Да, так уже давно. С тех пор, как новое шоссе провели мимо этого города, дела идут довольно медленно.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418926
+    m_Localized: Очень жаль. Вроде бы неплохое место
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418927
+    m_Localized: Раньше так и было. Но видимо времена меняются.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418928
+    m_Localized: Не могли бы вы показать мне где туалет?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418929
+    m_Localized: ^выход+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418930
+    m_Localized: прямо вон там
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418931
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418932
+    m_Localized: Спасибо
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418933
+    m_Localized: ^выход+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543974641664
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418880
+    m_Localized: кто тут?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418881
+    m_Localized: выходи
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418882
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418883
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418884
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418885
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418886
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418887
+    m_Localized: кто здесь?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418888
+    m_Localized: покажись
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418889
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418890
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418891
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418892
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418898
+    m_Localized: Добрый вечер, я Барбара, готовы сделать заказ?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418899
+    m_Localized: да
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418900
+    m_Localized: нет
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418901
+    m_Localized: Хорошо, не торопитесь, сэр. Я скоро вернусь.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418902
+    m_Localized: спасибо
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418903
+    m_Localized: Итак, что же вы надумали?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418904
+    m_Localized: чизбургер и картошку фри
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418905
+    m_Localized: сэндвич с жареным сыром и луковыми кольцами
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418906
+    m_Localized: фрикадельковый сэндвич и куриные наггетсы
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418907
+    m_Localized: Ага, наши бургеры - лучшие на западе! <br>будете что-нибудь пить?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418908
+    m_Localized: Будете что-нибудь пить?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418909
+    m_Localized: Замечательно. Будете что-нибудь пить?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418910
+    m_Localized: большую колу
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418911
+    m_Localized: кофе
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418912
+    m_Localized: Клубничный слаш
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418913
+    m_Localized: Прекрасно. Что-нибудь еще?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418914
+    m_Localized: этого достаточно, спасибо
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418915
+    m_Localized: это все
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418916
+    m_Localized: нет
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418917
+    m_Localized: Отлично, я принесу ваш заказ как только он будет готов, зовите меня если вам нужно будет что-нибудь еще!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418918
+    m_Localized: позову
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418919
+    m_Localized: звучит хорошо, спасибо вам
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418934
+    m_Localized: Вам понравилась еда?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418935
+    m_Localized: да, она была отличной
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418936
+    m_Localized: вам нужно что-нибудь еще, или мне принести счет?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418937
+    m_Localized: счет, пожалуйста
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418938
+    m_Localized: Хорошо, вернусь с минуты на минуту!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418939
+    m_Localized: спасибо
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418940
+    m_Localized: Вот ваш счет. Все вместе - {0}$
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418941
+    m_Localized: '[ЗАПЛАТИТЬ {0}$]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418942
+    m_Localized: '[ЗАПЛАТИТЬ {0}$ и 15% ЧАЕВЫХ]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418943
+    m_Localized: '[ЗАПЛАТИТЬ {0}$ и 50% ЧАЕВЫХ]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418944
+    m_Localized: …
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418945
+    m_Localized: ^выход+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418946
+    m_Localized: Надеюсь вы насладитесь оставшейся поездкой!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418947
+    m_Localized: спасибо
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418948
+    m_Localized: Спасибо за щедрые чаевые!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418949
+    m_Localized: Да!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418950
+    m_Localized: Вы выглядите немного потерянным
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418951
+    m_Localized: Просто устал
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418952
+    m_Localized: Если у вас есть желание выпить кофе, то это место просто идеально
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418953
+    m_Localized: …
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418954
+    m_Localized: как видите, обычно я выбираю ванильный латте
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418955
+    m_Localized: …
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418956
+    m_Localized: Я просто проезжаю мимо
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418957
+    m_Localized: Так, а куда вы направляетесь?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418958
+    m_Localized: на мою новую работу, в государственный парк
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418959
+    m_Localized: 'Ох, это прекрасно! Не думал что эти работы еще существуют '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418960
+    m_Localized: А чем вы занимаетесь?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418961
+    m_Localized: ^выход+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418962
+    m_Localized: это не ваше дело
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418963
+    m_Localized: думаю нет
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418964
+    m_Localized: ^выход+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418965
+    m_Localized: Я работаю в сфере финансов. Я финансовый аналитик в крупной фирме в центре города.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418966
+    m_Localized: Звучит интересно
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418967
+    m_Localized: Вам нравится ваша работа?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418968
+    m_Localized: Да, это не легко, но мне нравится. Как минимум я всегда занят.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418969
+    m_Localized: Это удивительно.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418970
+    m_Localized: Да, наверное, иногда я могу быть непредсказуем, но я не ненавижу то, чем занимаюсь.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418971
+    m_Localized: ^выход+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418972
+    m_Localized: Не думаю, что я смогу выдержать такую работу.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418973
+    m_Localized: Это точно не для всех. Но я нахожу это очень приятным.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418974
+    m_Localized: ^выход+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418975
+    m_Localized: Весь день в поездке, да?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418976
+    m_Localized: Куда вы направляетесь?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418977
+    m_Localized: Я направляюсь на север, чтобы доставить заказ. А вы?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418978
+    m_Localized: Я сотрудник государственного парка Айронбарк
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418979
+    m_Localized: так это правда?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418980
+    m_Localized: …
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418981
+    m_Localized: прямо по дороге
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418982
+    m_Localized: …
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418983
+    m_Localized: …
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418984
+    m_Localized: по их словам, что случилось с теми детьми тогда, это правда?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418985
+    m_Localized: наверное
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418986
+    m_Localized: Не могу представить через что пришлось пройти родителям. Это кошмар.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418987
+    m_Localized: …
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418988
+    m_Localized: не могу сказать
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418989
+    m_Localized: Не могу представить через что пришлось пройти родителям. Это кошмар.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418990
+    m_Localized: …
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418991
+    m_Localized: что?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418992
+    m_Localized: мне пора
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418993
+    m_Localized: …
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418994
+    m_Localized: Пожалуйста, отстаньте от меня
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418995
+    m_Localized: …
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418996
+    m_Localized: …
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418997
+    m_Localized: Как вам еда?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418998
+    m_Localized: вы не против если я присоединюсь?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418999
+    m_Localized: Довольно сложный день на работе, да?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419000
+    m_Localized: …
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419001
+    m_Localized: …
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419002
+    m_Localized: …
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419003
+    m_Localized: Понравился бургер?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419004
+    m_Localized: Этот маленький кусочек рая? Это мое любимое место на выходных
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419005
+    m_Localized: …
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419006
+    m_Localized: Вы тут новенький?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419007
+    m_Localized: Просто проезжал мимо
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419008
+    m_Localized: Хорошего пути!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419009
+    m_Localized: …
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419010
+    m_Localized: Я новый сотрудник государственного парка Айронбарк
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419011
+    m_Localized: Куда вы направляетесь?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419012
+    m_Localized: Я из Роузберга. Это место - мое любимое на выходных
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419013
+    m_Localized: …
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419014
+    m_Localized: А что насчет вас?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419015
+    m_Localized: Просто проезжал мимо
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419016
+    m_Localized: Хорошего пути!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419017
+    m_Localized: …
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419018
+    m_Localized: Я новый сотрудник государственного парка Айронбарк
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419019
+    m_Localized: Тогда вы наверное слышали новости?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419020
+    m_Localized: Какие новости?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419021
+    m_Localized: Ну, несколько недель назад, трое детей пропали в парке без вести. Это было во всех новостях.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419022
+    m_Localized: что с ними случилось?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419023
+    m_Localized: Никто не знает…
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419024
+    m_Localized: …
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419025
+    m_Localized: В официальном отчете говорится, что они заблудились, но местные думают, что произошло что-то еще.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419026
+    m_Localized: …
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419027
+    m_Localized: Что-то еще?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419028
+    m_Localized: Ходят слухи, что какое-то существо поймало их.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419029
+    m_Localized: …
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419030
+    m_Localized: существо?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419031
+    m_Localized: Ну да, по типу Бигфута или человека-козла. Люди говорят что-то подобное живет в этих лесах.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419032
+    m_Localized: вы верите в это?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419033
+    m_Localized: ^выход+ мне пора
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419034
+    m_Localized: В этом лесу пропадает много туристов и отдыхающих
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419035
+    m_Localized: …
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419036
+    m_Localized: Некоторые из них возвращались с рассказами, в которые нереально поверить
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419037
+    m_Localized: …
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419038
+    m_Localized: А некоторые и вовсе не возвращались
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419039
+    m_Localized: ^exit+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419040
+    m_Localized: '[nomarkup][ПОМЕХИ][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419041
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419042
+    m_Localized: '[nomarkup][ПОМЕХИ][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419043
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419044
+    m_Localized: Новенький, я не знаю твоего имени, как тебя зовут?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419045
+    m_Localized: 'Кто это?Green
+
+      '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419046
+    m_Localized: Я ДжекGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419047
+    m_Localized: Я увидел что ты включил свет. Должен сказать, я рад что вышка номер 11 снова жива
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419048
+    m_Localized: кто это?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419049
+    m_Localized: Я Коннор. Пожарная вышка номер 12.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419050
+    m_Localized: ты за мной наблюдал?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419051
+    m_Localized: Ну, это моя работа? Мне пришлось присматривать за твоей территорией пока ты не приедешь.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419052
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419053
+    m_Localized: ты за мной наблюдал?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419054
+    m_Localized: Ну, это моя работа? Мне пришлось присматривать за твоей территорией пока ты не приедешь. Я Коннор. Пожарная вышка номер 12.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419055
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419056
+    m_Localized: Я Коннор. Пожарная вышка 12. Я увидел что у тебя включился свет
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419057
+    m_Localized: я думал что буду здесь одинGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419058
+    m_Localized: ты за мной наблюдал?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419059
+    m_Localized: Ну, это моя работа? Мне пришлось присматривать за твоей территорией пока ты не приедешь.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419060
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419061
+    m_Localized: ты никогда не был один в этих лесах. Мне пришлось присматривать за твоей территорией пока ты не приедешь.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419062
+    m_Localized: спасибо, я полагаю?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419063
+    m_Localized: так что?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419064
+    m_Localized: что?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419065
+    m_Localized: как тебя зовут?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419066
+    m_Localized: а, да - Джек, я Джек НельсонGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419067
+    m_Localized: В любом случае, что привело тебя в этот райский уголок?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419068
+    m_Localized: Просто ищу измененийGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419069
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419070
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419071
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419072
+    m_Localized: Меня перевели сюда из АйронХорсаGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419073
+    m_Localized: опытный товарищ, значит. Теперь я понимаю, почему Митч выбрал тебя
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419074
+    m_Localized: Я очень усталGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419075
+    m_Localized: Я очень усталGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419076
+    m_Localized: у тебя огонь разведен?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419077
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419078
+    m_Localized: НетGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419079
+    m_Localized: Зажги его. Температура вот-вот упадет. Ты ведь не хочешь сидеть и дрожать во время шторма.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419080
+    m_Localized: понял, спасибоGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419081
+    m_Localized: Я не вижу дыма, ты уже поджег?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419082
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419083
+    m_Localized: печка должна быть у входа, зажги ее.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419084
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419085
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419086
+    m_Localized: здесь нет дровGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419087
+    m_Localized: Дров нет? В хижине должно быть полно дров, Марли только это и сделала
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419088
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419089
+    m_Localized: Бензин должен быть в твоей хижине, но если его нет, то ты всегда можешь взять припасы из складской хижины
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419090
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419091
+    m_Localized: Марли?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419092
+    m_Localized: Сотрудник, который был смотрителем до тебя.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419093
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419094
+    m_Localized: Она была суровой женщиной.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419095
+    m_Localized: …Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419096
+    m_Localized: В любом случае, тебе лучше разжечь огонь, так ты в комфорте переждешь шторм.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419097
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419098
+    m_Localized: бензин должен быть в твоей хижине, но если его нет, то ты всегда можешь взять припасы из складской хижины
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419099
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419100
+    m_Localized: 'Ага! Я вижу. Вижу дым. '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419101
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419102
+    m_Localized: 'Приятно видеть 11-ю вышку снова живой. '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419103
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419104
+    m_Localized: ты уже отметился на ночь?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419105
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419106
+    m_Localized: ты уже отметился на ночь?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419107
+    m_Localized: Да, сделаноGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419108
+    m_Localized: Отлично, тогда я заканчиваю на сегодня
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419109
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419110
+    m_Localized: Вышка номер 12 отключается. <br>Спокойной ночи, новичок.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419111
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419112
+    m_Localized: И не давай клопам себя кусать
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419114
+    m_Localized: '[ВЫХОД] Спокойной ночи. Конец связи.Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419115
+    m_Localized: ты уже отметился на ночь?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419116
+    m_Localized: Нет, сейчас займусь этимGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419117
+    m_Localized: Давай, и побыстрее, здесь в Айронбарк, ты ОБЯЗАН сообщать об этом каждый вечер, прежде чем уйти.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419118
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419119
+    m_Localized: Ты же не хочешь разочаровать Митча в твою первую ночь.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419120
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419121
+    m_Localized: '[nomarkup][Неразборчиво][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419122
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419123
+    m_Localized: '[nomarkup][Неразборчиво][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419124
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419125
+    m_Localized: '[nomarkup][Неразборчиво][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419126
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419127
+    m_Localized: '[nomarkup][ПОМЕХИ][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419128
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419129
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419130
+    m_Localized: коннор?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419131
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419132
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419133
+    m_Localized: Как слышно, новичок?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419134
+    m_Localized: я здесьGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419135
+    m_Localized: Вышка номер 11, слышно хорошо
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419136
+    m_Localized: Думаю на сегодня я буду заканчивать
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419137
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419138
+    m_Localized: Вышка номер 12 отключается. <br>Спокойной ночи, новичок.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419139
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419140
+    m_Localized: И не давай клопам себя кусать
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419141
+    m_Localized: '[ВЫХОД] спокойной ночи, Коннор, поговорим завтраGreen'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419143
+    m_Localized: '[nomarkup][ПОМЕХИ][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419144
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419145
+    m_Localized: Новичок, как слышно?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419146
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419147
+    m_Localized: Это коннор с вышки номер 12, как слышно?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419148
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419149
+    m_Localized: Вышка 11, как слышно?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419150
+    m_Localized: слышно хорошо, коннор. как дела?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419151
+    m_Localized: я здесьGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419152
+    m_Localized: ВОТ ЖЕ СУКИН СЫН
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419153
+    m_Localized: извини?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419154
+    m_Localized: че?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419155
+    m_Localized: В наши дни никто не удосуживается получить разрешение на кемпинг
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419156
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419157
+    m_Localized: Ты видишь дым к северу от своей позиции?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419159
+    m_Localized: Мне нужно твое подтверждение
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419160
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419161
+    m_Localized: Видишь этот дым на севере?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419162
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419163
+    m_Localized: Ты увидел этот белый дым на севере?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419164
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419165
+    m_Localized: да, вижуGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419166
+    m_Localized: Похоже, он находится в секторе Лейси-Трейл, который НЕ является зарегистрированным местом для кемпинга
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419167
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419168
+    m_Localized: Такие люди даже не удосуживаются убрать за собой
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419169
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419170
+    m_Localized: и риск пожара высок в это время года
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419171
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419172
+    m_Localized: ты не против сходить проверить?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419173
+    m_Localized: окей, направляюсь на север, доложу обстановкуGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419174
+    m_Localized: да, у тебя есть еще какие нибудь подробности?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419175
+    m_Localized: На данный момент никаких подробностей нет, просто следуй по тропе и следи за любыми признаками костра или потенциальных опасностей на пути
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419176
+    m_Localized: окей, направляюсь на север, доложу обстановкуGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419177
+    m_Localized: это безопасно?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419178
+    m_Localized: Будь осторожен и носи с собой свой спрей от медведей, и все будет в порядке
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419179
+    m_Localized: окей, направляюсь на север, доложу обстановкуGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419180
+    m_Localized: у тебя есть еще какие нибудь подробности?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419181
+    m_Localized: На данный момент никаких подробностей нет, просто следуй по тропе и следи за любыми признаками костра или потенциальных опасностей на пути
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419182
+    m_Localized: окей, направляюсь на север, доложу обстановкуGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419184
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419185
+    m_Localized: Не забывай носить с собой свой спрей от медведей, новичок.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419186
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419187
+    m_Localized: Конец связи.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419188
+    m_Localized: '[ВЫХОД] конец связиGreen'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419189
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419190
+    m_Localized: Коннор, прием?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419191
+    m_Localized: Вышка 12, прием?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419192
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419193
+    m_Localized: Эй, Коннор, как слышно?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419194
+    m_Localized: Громко и ясно, новичок<br> Я просто готовил себе немного горячего- ..но для начала, как твои дела?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419195
+    m_Localized: '[ПОГОВОРИТЬ О ЛАГЕРЕ]Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419196
+    m_Localized: Ты шутишь?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419197
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419198
+    m_Localized: Вот же сукины дети
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419199
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419200
+    m_Localized: они никогда не учатся, не так ли?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419201
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419202
+    m_Localized: о чем ты?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419203
+    m_Localized: о ком ты говоришь?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419204
+    m_Localized: Я устал от этих ублюдков, это невыносимо
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419205
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419206
+    m_Localized: Часто такое бывает?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419207
+    m_Localized: Это уже третий раз за этот месяц!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419208
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419209
+    m_Localized: Ты что-нибудь еще замечаешь в этих лесах?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419210
+    m_Localized: Не особоGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419211
+    m_Localized: Знаешь, я слышал от рейнджеров, что в последнее время многие туристы стекаются в этот район из-за исчезновения тех трех детей
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419212
+    m_Localized: Дети пропали в этой местности?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419213
+    m_Localized: Исчезновения детей?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419214
+    m_Localized: '[УПОМЯНУТЬ КРИК]Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419215
+    m_Localized: Крик?<br> Должно быть это одна из тех красных лисиц, они звучат почти как кричащая посреди ночи леди.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419216
+    m_Localized: Это был мужской крикGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419217
+    m_Localized: Не понимаю о чем ты говоришь, новичок.<br> Но я слышал от рейнджеров, что в последнее время многие туристы стекаются в этот район из-за исчезновения тех трех детей
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419218
+    m_Localized: Дети пропали в этой местности?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419219
+    m_Localized: около месяца назад.<br> Они пошли в поход со своими семьями, позже сошли с тропинки и просто исчезли. Ни следа от них с того момента.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419220
+    m_Localized: и какое отношение это имеет к туристам?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419221
+    m_Localized: Ну, люди начали распространять слухи о том что на этой территории обитают какие-то "сущности"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419222
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419223
+    m_Localized: что случилось с теми детьми?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419224
+    m_Localized: Мы не знаем, их родители сказали, что какой-то свист согнал их с пути, это невероятно.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419225
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419226
+    m_Localized: Люди начали распространять слухи о том что на этой территории обитают какие-то "сущности"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419227
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419228
+    m_Localized: Знаю, звучит безумно.<br>Можно предположить что эти слухи отпугнут людей, но как ни странно, все наоборот.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419229
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419230
+    m_Localized: Иногда, я только и хочу, чтобы они были правдой
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419231
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419232
+    m_Localized: Ну.. теперь ты знаешь зачем Митч срочно пытался найти кого-то на 11-ю вышку
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419233
+    m_Localized: это тревожитGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419234
+    m_Localized: Эй, новичок?<br>Надеюсь ты не веришь в эти слухи, да?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419235
+    m_Localized: нетGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419236
+    m_Localized: ох, конечно нетGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419237
+    m_Localized: рад служитьGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419238
+    m_Localized: Отлично, в любом случае, спасибо за бдительность.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419239
+    m_Localized: …Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419240
+    m_Localized: Я должен связаться с властями, чтобы они позаботились об этом беспорядке первым делом с утра, мы больше не можем терпеть этих болванов
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419241
+    m_Localized: …Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419242
+    m_Localized: Если они их найдут, я лично позабочусь о том, чтобы они больше никогда не ступали в этот лес
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419243
+    m_Localized: СогласенGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419244
+    m_Localized: Будь осторожен, новичок. Конец связи
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419245
+    m_Localized: ты тоже. Конец связиGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419246
+    m_Localized: Будь на связи
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419247
+    m_Localized: Буду. Конец связи
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419248
+    m_Localized: Конец связиGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419249
+    m_Localized: Новичок, ты там?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419250
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419251
+    m_Localized: '[nomarkup][ПОМЕХИ][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419252
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419253
+    m_Localized: Новичок, прием?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419254
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419255
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419256
+    m_Localized: что такое?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419257
+    m_Localized: Коннор?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419258
+    m_Localized: '*ЗЕВОК*<br>Только что нажаловался на их задницу властям'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419259
+    m_Localized: Хорошая работаGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419260
+    m_Localized: что они сказали?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419261
+    m_Localized: Не переживай, лесная служба позаботится об этом с утра.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419262
+    m_Localized: …Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419263
+    m_Localized: ОблегчаетGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419264
+    m_Localized: Надеюсь, они смогут их разыскать и дать им по рукам
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613184
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613185
+    m_Localized: '*ЗЕВОК* Я буду приглядывать за всем отсюда, а ты сохраняй бдительность в отношении подобных вещей'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613186
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613187
+    m_Localized: Кстати, не вижу твоего имени тут, ты уже отметился на ночь?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613188
+    m_Localized: только собирался сделать этоGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613189
+    m_Localized: я забылGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613190
+    m_Localized: Это работа, которую я выбралGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613191
+    m_Localized: Говоря о работе, я не вижу тут твоего имени, ты уже отметился на ночь?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613192
+    m_Localized: только собирался сделать этоGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613193
+    m_Localized: я забылGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613194
+    m_Localized: Лучше бы тебе это сделать поскорее, Митч не в лучшем настроении сегодня
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613195
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613196
+    m_Localized: понялGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613197
+    m_Localized: '*ЗЕВОК*<br>вот что я тебе скажу, я пожалуй пойду спать'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613198
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613199
+    m_Localized: Я знаю, это был трудный день, но ты отлично справляешься
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613200
+    m_Localized: Спасибо, коннорGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613201
+    m_Localized: С удовольствиемGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613202
+    m_Localized: Я очень усталGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613203
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613204
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613205
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613206
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613207
+    m_Localized: '*ЗЕВОК*<br>Вышка 12 отбой, конец связи'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613208
+    m_Localized: '[ВЫХОД] Спокойной ночи, КоннорGreen'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613209
+    m_Localized: '[ВЫХОД] Конец связиGreen'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613210
+    m_Localized: …
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613211
+    m_Localized: что такое?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613212
+    m_Localized: Коннор?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613213
+    m_Localized: '*ЗЕВОК*<br>Только что нажаловался на их задницу властям'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613214
+    m_Localized: МолодецGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613215
+    m_Localized: что они сказали?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613216
+    m_Localized: Не переживай, лесная служба позаботится об этом с утра
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613217
+    m_Localized: …Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613218
+    m_Localized: ОблегчаетGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613219
+    m_Localized: Надеюсь, они смогут их разыскать и дать им по рукам
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613220
+    m_Localized: …Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613221
+    m_Localized: '*ЗЕВОК*<br>вот что я тебе скажу, я пожалуй пойду спать'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613222
+    m_Localized: …Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613223
+    m_Localized: Я знаю, это был трудный день, но ты отлично справляешься
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613224
+    m_Localized: Спасибо, КоннорGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613225
+    m_Localized: Спокойной ночиGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613226
+    m_Localized: …
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613227
+    m_Localized: …Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613228
+    m_Localized: …
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613229
+    m_Localized: …Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613230
+    m_Localized: '*ЗЕВОК*<br>Вышка 12 отбой, конец связи'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613231
+    m_Localized: '[ВЫХОД] Спокойной ночи, КоннорGreen'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613232
+    m_Localized: '[ВЫХОД] Конец связиGreen'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613233
+    m_Localized: '[nomarkup][ПОМЕХИ][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613234
+    m_Localized: Коннор, прием?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613235
+    m_Localized: ПроснисьGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613236
+    m_Localized: '[nomarkup][ПОМЕХИ][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613237
+    m_Localized: …Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613238
+    m_Localized: '[nomarkup][ПОМЕХИ][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613239
+    m_Localized: как слышно?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613240
+    m_Localized: Мне нужно поговорить с тобой, это очень срочноGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613241
+    m_Localized: …
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613242
+    m_Localized: привет?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613243
+    m_Localized: ты тут?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613244
+    m_Localized: Ты хоть знаешь сколько сейчас время?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613245
+    m_Localized: там что-то есть, прямо за моей дверьюGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613246
+    m_Localized: Не могло ли это подождать до утра?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613247
+    m_Localized: '[УПОМЯНУТЬ ПРО ЧЕРЕП]Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613248
+    m_Localized: что-то зловещее происходит в этом местеGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613249
+    m_Localized: И теперь ты звучишь как Марли, ну что такое?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613250
+    m_Localized: '[УПОМЯНУТЬ ПРО ЧЕРЕП]Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613251
+    m_Localized: '*ВЗДОХ*<br>Знаешь что скажу, новичок-<br> Лучше игнорировать этих детей, валяющих дурака. Я подозреваю что это то, от чего устала Марли.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613252
+    m_Localized: не думаю что это сделали детишкиGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613253
+    m_Localized: а что если это не пранк?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613254
+    m_Localized: От этих детей можно ожидать все что угодно. Может насмотрелись ужастиков, и считают что это смешно.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613255
+    m_Localized: такое ощущение, будто это ритуалGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613256
+    m_Localized: это серьезно, ты не понимаешь?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613257
+    m_Localized: Давай не будем горячиться, новичок.<br>Мы в самом центре глуши.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613258
+    m_Localized: …Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613259
+    m_Localized: Ладно, вот что мы сделаем. Я пошлю тебе кого-нибудь, что-бы там все проверили завтра
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613260
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613261
+    m_Localized: А сейчас, просто закрой дверь, глубоко вдохни, и отдохни. Мы мало что можем сделать в темноте.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613262
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613263
+    m_Localized: Настанет утро, а ты даже не заметишь как быстро пролетело время.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613264
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613265
+    m_Localized: '*Зевает* Попробуй уснуть, Джек. <br>Конец связи.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613266
+    m_Localized: ^выход+...Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613267
+    m_Localized: ^выход+извини что побеспокоилGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613268
+    m_Localized: ^выход+спокойной ночи, коннорGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613269
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613270
+    m_Localized: ты напугал меня до чертиковYellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613271
+    m_Localized: Я понимаю, что одиночество может побуждать твой разум играть с тобой злые шутки.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613272
+    m_Localized: Как твое имя?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613273
+    m_Localized: Имена бывают обманчивы.<br>Зови меня Сайлас.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613274
+    m_Localized: Кто ты?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613275
+    m_Localized: Не надо тревожиться.<br>..Я работник, я просто проводил регулярное техническое обслуживание на радиовышке неподалеку.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613276
+    m_Localized: …Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613277
+    m_Localized: Думал смогу сказать привет новенькому о котором все говорят
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613278
+    m_Localized: Приятно познакомитьсяYellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613279
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613280
+    m_Localized: так, получается ты всегда работаешь так поздно?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613281
+    m_Localized: ты всегда работаешь так поздно?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613282
+    m_Localized: Что ты тут делаешь?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613283
+    m_Localized: Не надо тревожиться.<br>..Я работник, я просто проводил регулярное техническое обслуживание на радиовышке неподалеку.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613284
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613285
+    m_Localized: Думал смогу сказать привет новенькому о котором все говорят
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613286
+    m_Localized: Приятно познакомитьсяYellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613287
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613288
+    m_Localized: ты всегда работаешь так поздно?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613289
+    m_Localized: ты всегда работаешь так поздно?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613290
+    m_Localized: Кто ты?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613291
+    m_Localized: Не надо тревожиться.<br>..Я работник, я просто проводил регулярное техническое обслуживание на радиовышке неподалеку.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613292
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613293
+    m_Localized: Думал смогу сказать привет новенькому о котором все говорят
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613294
+    m_Localized: Приятно познакомитьсяYellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613295
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613296
+    m_Localized: так, получается ты всегда работаешь так поздно?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613297
+    m_Localized: ты всегда работаешь так поздно?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613298
+    m_Localized: Что ты тут делаешь?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613299
+    m_Localized: Не надо тревожиться.<br>..Я работник, я просто проводил регулярное техническое обслуживание на радиовышке неподалеку.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613300
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613301
+    m_Localized: Думал смогу сказать привет новенькому о котором все говорят
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613302
+    m_Localized: Приятно познакомитьсяYellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613303
+    m_Localized: …
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613304
+    m_Localized: так, получается ты всегда работаешь так поздно?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613305
+    m_Localized: ты всегда работаешь так поздно?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613306
+    m_Localized: Кто ты?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613307
+    m_Localized: Не надо тревожиться.<br>..Я работник, я просто проводил регулярное техническое обслуживание на радиовышке неподалеку.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613308
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613309
+    m_Localized: Думал смогу сказать привет новенькому о котором все говорят
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613310
+    m_Localized: Как твое имя?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613311
+    m_Localized: Имена бывают обманчивы.<br>Зови меня Сайлас.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613312
+    m_Localized: Приятно познакомитьсяYellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613313
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613314
+    m_Localized: так, получается ты всегда работаешь так поздно?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613315
+    m_Localized: ты всегда работаешь так поздно?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613316
+    m_Localized: Что ты тут делаешь?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613317
+    m_Localized: Не надо тревожиться.<br>..Я работник, я просто проводил регулярное техническое обслуживание на радиовышке неподалеку.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613318
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613319
+    m_Localized: Думал смогу сказать привет новенькому о котором все говорят
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613320
+    m_Localized: Как твое имя?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613321
+    m_Localized: Имена бывают обманчивы.<br>Зови меня Сайлас.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613322
+    m_Localized: Приятно познакомитьсяYellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613323
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613324
+    m_Localized: так, получается ты всегда работаешь так поздно?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613325
+    m_Localized: ты всегда работаешь так поздно?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613326
+    m_Localized: '...Каждое воскресенье. Просто пытаюсь поддерживать линии связи открытыми.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613327
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613328
+    m_Localized: Нам нужно убедиться, что нужные сообщения доходят до нужных мест, согласен?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613329
+    m_Localized: согласен, мы пользуемся информацией об обнаружении пожаровYellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613330
+    m_Localized: я согласен, риск пожара высок в этом сезонеYellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613331
+    m_Localized: Абсолютно.<br>Но некоторые пожары предназначены для того чтобы гореть, и никакая подготовка не остановит их.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613332
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613333
+    m_Localized: Что ты имеешь в виду?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613334
+    m_Localized: У природы свои планы. Какие-то вещи нельзя проконтролировать, как бы мы не старались.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613335
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613336
+    m_Localized: И иногда стихийные бедствия просто являются другой формой очистки. Способ для земли для самоочистки.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613337
+    m_Localized: Мне стоит вернуться на вышкуYellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613338
+    m_Localized: Уже становится поздноYellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613339
+    m_Localized: Увидимся позже, Сайлас?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613340
+    m_Localized: Спокойной ночи, Джек.<br>Надеюсь ты хорошо выспишься. но помни...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613341
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613342
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613343
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613344
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613345
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613346
+    m_Localized: твое любопытство может привести тебя туда, куда лучше никогда не соваться.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613347
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613348
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613349
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613350
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613351
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613352
+    m_Localized: Прощай, Джек
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613353
+    m_Localized: ^ВЫХОД+...Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613354
+    m_Localized: Елки-палки, что ты там так долго делал
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613355
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613356
+    m_Localized: Я стучался целую вечность, меня попросили тебя проверить.<br>чем ты там занимаешься, приятель?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613357
+    m_Localized: я помогал заблудившемуся туристуYellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613358
+    m_Localized: В такой поздний час?<br>Да благословит его бог.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613359
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613360
+    m_Localized: В любом случае, я принес припасы для вышки, просто обычные вещи первой необходимости.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613361
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613362
+    m_Localized: просто пишу отчетYellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613363
+    m_Localized: Не волнуйся, приятель.<br>Я принес припасы для вышки, просто обычные вещи первой необходимости.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613364
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613365
+    m_Localized: да ничем, особоYellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613366
+    m_Localized: Я принес припасы для вышки, просто обычные вещи первой необходимости.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613367
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613368
+    m_Localized: Держи<br>Я сейчас потеряю сознание, если продолжу держать это
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613369
+    m_Localized: ^ВЗЯТЬ ПРИПАСЫ+Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613370
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613371
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613372
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613373
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613374
+    m_Localized: Что ты там делал прошлой ночью?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613375
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613376
+    m_Localized: Что ты имеешь в виду?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613377
+    m_Localized: Ну там, на севере, почему ты там был?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613378
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613379
+    m_Localized: Я бы не разгуливался там, приятель
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613380
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613381
+    m_Localized: противные там дела, парень
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613382
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613383
+    m_Localized: Мне надо было проверить дым от костраYellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613384
+    m_Localized: Господи спаси и сохрани...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613385
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613386
+    m_Localized: противные там дела, парень
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613387
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613388
+    m_Localized: рыси и медведи...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613389
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613390
+    m_Localized: Будь осторожен там, приятель, эти леса ненормальные и тут есть вещи, которые хотели бы тобой полакомиться.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613391
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613392
+    m_Localized: Не говоря уже о том, что в случае чего - ты окажешься на огромном расстоянии от помощи.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613393
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613394
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613395
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613396
+    m_Localized: у меня и здесь хватает заботYellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613397
+    m_Localized: Конечно, эта работа довольно занятая
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613398
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613399
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613400
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613401
+    m_Localized: Я слышал ты немного не в себе был.<br>Все в порядке?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613402
+    m_Localized: Просто пытаюсь привыкнуть к новой обстановкеYellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613403
+    m_Localized: Вот это дух!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613404
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613405
+    m_Localized: Ты увидел что-нибудь необычное на своей вчерашней прогулке?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613406
+    m_Localized: ^УПОМЯНУТЬ ЧЕРЕП+Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613407
+    m_Localized: ^УПОМЯНУТЬ ЧЕРЕП+Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613408
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613409
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613410
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613411
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613412
+    m_Localized: Господи, спаси и сохрани...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613413
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613414
+    m_Localized: Ты снял его на фото перед тем, как убрать?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613415
+    m_Localized: НетYellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613416
+    m_Localized: Я не думал об этомYellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613417
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613418
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613419
+    m_Localized: Знаешь, лучше не зацикливаться на таких вещах, парень.<br>К тому же, мы не можем ничего сделать без доказательств.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613420
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613421
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613422
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613423
+    m_Localized: В любом случае, уже поздно, я должен идти. Просто продолжай наблюдать.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613424
+    m_Localized: Спасибо за припасыYellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613425
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613426
+    m_Localized: Как слышно сейчас?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613427
+    m_Localized: я здесьGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613428
+    m_Localized: это джекGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613429
+    m_Localized: громко и ясноGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613430
+    m_Localized: '*ВЗДОХ* Наконец-то. Я пытаюсь связаться с тобой уже какое-то время. Где ты был?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613431
+    m_Localized: спустился вниз за дровамиGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613432
+    m_Localized: Дрова не требуют столько времени.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613433
+    m_Localized: встретил работника радиовышкиGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613434
+    m_Localized: встретил Сайласа внизуGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613435
+    m_Localized: встретил кого?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613436
+    m_Localized: парня, следящего за вышкой неподалекуGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613437
+    m_Localized: работник вышки неподалекуGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613438
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613439
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613440
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613441
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613442
+    m_Localized: '*СМЕШОК* это по поводу вчерашнего?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613443
+    m_Localized: что?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613444
+    m_Localized: что ты имеешь в виду?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613445
+    m_Localized: Ты пытаешься меня надурить?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613446
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613447
+    m_Localized: что ты имеешь в виду?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613448
+    m_Localized: Та радиовышка не работает уже несколько лет
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613449
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613450
+    m_Localized: Она была закрыта несколько лет назад после того как в нее ударила молния, а ремонт был оценен как слишком дорогостоящий.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613451
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613452
+    m_Localized: Ее дата починки была отложена до следующего большого финансирования, которое произойдет не скоро, судя по словам Митча
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613453
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613454
+    m_Localized: тогда с кем я только что разговаривал?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613455
+    m_Localized: Смотри, если то, что ты сейчас говоришь является правдой, это мог быть очередной из тех болванов, подшучивающих над тобой.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613456
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613457
+    m_Localized: Люди могут быть странными.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613458
+    m_Localized: ты прав, лучше проигнорироватьGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613459
+    m_Localized: Но притворяться работником парка строго запрещено, исходя из правил парка
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613460
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613461
+    m_Localized: Я не думаю, что это был просто путникGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613462
+    m_Localized: Что ты пытаешься этим сказать?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613463
+    m_Localized: Он знал мое имяGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613464
+    m_Localized: Знал твое имя?<br>Ты думаешь он нас подслушивал?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613465
+    m_Localized: ВозможноGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613466
+    m_Localized: В любом случае, притворяться работником парка строго запрещено, исходя из правил парка
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613467
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613468
+    m_Localized: я не уверенGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613469
+    m_Localized: В любом случае, притворяться работником парка строго запрещено, исходя из правил парка
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613470
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613471
+    m_Localized: Я не знаюGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613472
+    m_Localized: В любом случае, притворяться работником парка строго запрещено, исходя из правил парка
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613473
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613474
+    m_Localized: Он знал мое имяGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613475
+    m_Localized: Знал твое имя?<br>Ты думаешь он нас подслушивал?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613476
+    m_Localized: ВозможноGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613477
+    m_Localized: В любом случае, притворяться работником парка строго запрещено, исходя из правил парка
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613478
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613479
+    m_Localized: Я не уверенGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613480
+    m_Localized: В любом случае, притворяться работником парка строго запрещено, исходя из правил парка
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613481
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613482
+    m_Localized: я не знаюGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613483
+    m_Localized: В любом случае, притворяться работником парка строго запрещено, исходя из правил парка
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613484
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613485
+    m_Localized: Когда ты его снова увидишь, возьми его данные или сделай фото.<br>Нам нужно выяснить поподробнее.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613486
+    m_Localized: КонечноGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613487
+    m_Localized: Я понялGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613488
+    m_Localized: В любом случае, я вижу что ты уже отметился.<br>Думаю я пойду посплю.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613489
+    m_Localized: Спокойной ночи, КоннорGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613490
+    m_Localized: Давай, я тожеGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613491
+    m_Localized: Вышка 12, отбой. Конец связи.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613492
+    m_Localized: ^ВЫХОД+ ...Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613493
+    m_Localized: ^ВЫХОД+ Спокойной ночи. Конец связиGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613494
+    m_Localized: Я вижу дым, который исходит из твоей вышки, только не говори мне, что ты не там.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613495
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613496
+    m_Localized: Новенький...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613497
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613498
+    m_Localized: Ты там?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613499
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613500
+    m_Localized: Эй? Есть кто-нибудь?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613501
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613502
+    m_Localized: Мне… мне нужна помощь
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613503
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613504
+    m_Localized: Пожалуйста, ответьте кто-нибудь
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613505
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613506
+    m_Localized: Эй?<br>Меня кто-нибудь слышит?<br>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613507
+    m_Localized: Это Джек, вышка номер 11Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613508
+    m_Localized: Я слышу вас, громко и ясноGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613509
+    m_Localized: Кто это?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613510
+    m_Localized: Ох, господи, спасибо… я заблудился и я… я действительно начинаю сходить с ума.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613511
+    m_Localized: Что происходит?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613512
+    m_Localized: Глубоко вдохнитеGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613513
+    m_Localized: Ладно… ладно… *ГЛУБОКИЙ ВДОХ*
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613514
+    m_Localized: Что происходит?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613515
+    m_Localized: Что случилось?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613516
+    m_Localized: Я… я даже не знаю с чего начать. Я пошел исследовать эту территорию и сбился со времени.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613517
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613518
+    m_Localized: А теперь темно, и я не могу вспомнить дорогу до своего грузовика
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613519
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613520
+    m_Localized: Думаю… думаю я заблудился
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613521
+    m_Localized: Вы можете описать свою одежду?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613522
+    m_Localized: На мне сейчас красная куртка, камуфляжные штаны, и зеленый рюкзак.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613523
+    m_Localized: Какие принадлежности у вас сейчас при себе?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613524
+    m_Localized: У меня есть фонарик, компас, полностью заряженная радиостанция двусторонней связи, ракетница и кое-какое походное снаряжение
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613525
+    m_Localized: Где вы сейчас находитесь?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613526
+    m_Localized: Где вы сейчас находитесь?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613527
+    m_Localized: Где вы сейчас находитесь?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613528
+    m_Localized: Какие принадлежности у вас сейчас при себе?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613529
+    m_Localized: У меня есть фонарик, компас, полностью заряженная радиостанция двусторонней связи, ракетница и мое походное снаряжение.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613530
+    m_Localized: Ты можешь описать свою одежду?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613531
+    m_Localized: На мне надета красная куртка, камуфляжные штаны, и зеленый рюкзак.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613532
+    m_Localized: Где вы сейчас находитесь?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613533
+    m_Localized: Где вы сейчас находитесь?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613534
+    m_Localized: Я-я в середине леса, на этой тропе, окруженной деревьями. Ночью все выглядит иначе.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613535
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613536
+    m_Localized: Я думал, что несколько выстрелов из ракетницы могут привлечь чье-то внимание, но пока никто не пришел.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613537
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613538
+    m_Localized: Все что это сделало, это подсветило деревья, и теперь все выглядит еще страшнее. Я просто хочу найти выход отсюда.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613539
+    m_Localized: Можете описать все что видите?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613540
+    m_Localized: Я окружен деревьями, и я помню, как раньше проходил мимо небольшого ручья
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613541
+    m_Localized: В каком направлении вы сейчас смотрите?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613542
+    m_Localized: Прямо сейчас я иду на запад, потому что помню, как шел на восток, когда приехал сюда
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613543
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613544
+    m_Localized: Помните ли вы какие-нибудь ориентиры?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613545
+    m_Localized: Я помню, как ранее проходил мимо небольшого ручья
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613546
+    m_Localized: В каком направлении вы сейчас смотрите?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613547
+    m_Localized: Прямо сейчас я иду на запад, потому что помню, как шел на восток, когда приехал сюда
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613548
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613549
+    m_Localized: В какую сторону вы сейчас смотрите?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613550
+    m_Localized: Прямо сейчас я иду на запад, потому что помню, как шел на восток, когда приехал сюда.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613551
+    m_Localized: Вы помните какие-нибудь ориентиры?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613552
+    m_Localized: Я помню, как ранее проходил мимо небольшого ручья
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613553
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613554
+    m_Localized: Ох, спасибо господи… вижу
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613555
+    m_Localized: что вы видите?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613556
+    m_Localized: что там?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613557
+    m_Localized: Сейчас я нахожусь на перекрестке троп, но не могу вспомнить, мне нужно пойти налево, или направо, чтобы вернуться к началу тропы?<br>Вы можете мне помочь?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613558
+    m_Localized: Идите по правой тропеGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613559
+    m_Localized: Я буду честен, у меня были подозрения насчет левой тропы, но если вы так говорите - правая, значит правая!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613560
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613561
+    m_Localized: Идите по левой тропеGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613562
+    m_Localized: Ага! Так и знал! Мне она сразу показалась знакомой
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613563
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613564
+    m_Localized: ^выход+ подождите, я проверю карту и вернусь к вамGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613565
+    m_Localized: Я бы не доверил себе такое решение. Спасибо за помощь в этом!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613566
+    m_Localized: Не за чтоGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613567
+    m_Localized: Принятие решений в темноте может быть непростой задачейGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613568
+    m_Localized: Надеюсь, вы благополучно доберетесь до начала тропыGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613569
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613570
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613571
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613572
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613573
+    m_Localized: Я ПРЯМО ТУТ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613574
+    m_Localized: Что?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613575
+    m_Localized: Что вы имеете в виду?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613576
+    m_Localized: Я слышу вас
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613577
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613578
+    m_Localized: Я слышу ваш свист
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613579
+    m_Localized: Это не яGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613580
+    m_Localized: Я сейчас в своей вышкеGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613581
+    m_Localized: Что? Я ВИЖУ ВАС, вы за деревьями справа от меня
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613582
+    m_Localized: Вы уверены?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613583
+    m_Localized: Это не яGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613584
+    m_Localized: ты меня сейчас пугаешь, чувак
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613585
+    m_Localized: Стойте там, где стоитеGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613586
+    m_Localized: Бегите!Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613587
+    m_Localized: Как оно выглядит?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613588
+    m_Localized: Эй?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613589
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613590
+    m_Localized: Вы еще тут?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613591
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613592
+    m_Localized: Обе тропы выглядят довольно знакомо
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613593
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613594
+    m_Localized: Я просто так боюсь совершить ошибку и отойти дальше от дороги. Пожалуйста помогите.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613595
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613596
+    m_Localized: Сейчас я нахожусь на перекрестке троп, но не могу вспомнить, мне нужно пойти налево, или направо, чтобы вернуться к началу тропы?<br>Вы можете мне помочь?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613597
+    m_Localized: Идите по правой тропеGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613598
+    m_Localized: Я буду честен, у меня были подозрения насчет левой тропы, но если вы так говорите - правая, значит правая!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613599
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613600
+    m_Localized: Идите по левой тропеGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613601
+    m_Localized: Ага! Так и знал! Мне она сразу показалась знакомой
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613602
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613603
+    m_Localized: ^exit+ подождите, я проверю карту и вернусь к вамGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613604
+    m_Localized: Я бы не доверил себе такое решение! Спасибо за помощь в этом!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613605
+    m_Localized: Не за чтоGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613606
+    m_Localized: Принятие решений в темноте может быть непростой задачейGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613607
+    m_Localized: Надеюсь, вы благополучно доберетесь до начала тропыGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613608
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613609
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613610
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613611
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613612
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613613
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613614
+    m_Localized: Я ПРЯМО ЗДЕСЬ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807488
+    m_Localized: Что?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807489
+    m_Localized: Что вы имеете в виду?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807490
+    m_Localized: Я слышу тебя
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807491
+    m_Localized: '... Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807492
+    m_Localized: Я слышу твой свист
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807493
+    m_Localized: Это не яGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807494
+    m_Localized: Я сейчас в своей вышкеGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807495
+    m_Localized: Что? Я ВИЖУ ТЕБЯ за деревьями справа от меня
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807496
+    m_Localized: Вы уверены?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807497
+    m_Localized: Это не яGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807498
+    m_Localized: ты меня сейчас пугаешь, чувак
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807499
+    m_Localized: Стойте там, где стоитеGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807500
+    m_Localized: Бегите!Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807501
+    m_Localized: Как оно выглядит?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807502
+    m_Localized: Новичок, у тебя найдется минутка?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807503
+    m_Localized: КонечноGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807504
+    m_Localized: Я слушаюGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807505
+    m_Localized: Что такое?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807506
+    m_Localized: Что ж, хорошие новости, только что получили сообщение из штаб-квартиры, они говорят, что у нас на компьютере новое системное обновление.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807507
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807508
+    m_Localized: Митч хотел, чтобы я сообщил тебе, они говорят, что это важное обновление системы безопасности.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807509
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807510
+    m_Localized: Думаю, больше никаких шпионов.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807511
+    m_Localized: ^ВЫХОД+ спасибо, что дал мне знать.Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807512
+    m_Localized: Как мне обновить компьютер?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807513
+    m_Localized: О чем оно?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807514
+    m_Localized: Ну, они говорят, что оптимизировали ПО для создания отчетов, улучшили систему связи и несколько крайне необходимых исправлений безопасности.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807515
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807516
+    m_Localized: Но знаешь, на мой взгляд, все это выглядит одинаково
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807517
+    m_Localized: Как мне обновить компьютер?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807518
+    m_Localized: Ну, если честно - все эти новые технологии ...на самом деле это не мое
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807519
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807520
+    m_Localized: Осмелюсь сказать, что однажды, эти компьютеры заберут всю нашу работу
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807521
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807522
+    m_Localized: В любом случае, используй консоль для запуска нового системного обновления.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807523
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807524
+    m_Localized: Я уверен, что такой молодой парень как ты, сможет разобраться в этом
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807525
+    m_Localized: ^ВЫХОД+ Спасибо, я понял.Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807526
+    m_Localized: ^ВЫХОД+ Спасибо, что дал мне знать.Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807527
+    m_Localized: ^ВЫХОД+ Сейчас сделаю.Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807528
+    m_Localized: ^ПОМЕХИ+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807529
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807530
+    m_Localized: Как мне обновить компьютер?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807531
+    m_Localized: '*ВЗДОХ* Еще один'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807532
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807533
+    m_Localized: Я знаю, что уже поздно, но ты захочешь это увидеть, Джек
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807534
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807535
+    m_Localized: '*ВЗДОХ*'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807536
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807537
+    m_Localized: Джек?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807538
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807539
+    m_Localized: ДЖЕК?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807540
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807541
+    m_Localized: Просыпайся
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807542
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807543
+    m_Localized: Как слышно?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807544
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807545
+    m_Localized: Джек, ты меня слышишь?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807546
+    m_Localized: я здесь, коннорGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807547
+    m_Localized: почему ты все еще не спишьGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807548
+    m_Localized: Ладно, вот что я тебе скажу - у меня сейчас совсем нет сил на это
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807549
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807550
+    m_Localized: Что случилось?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807551
+    m_Localized: Я тут надрывал свою задницу, работая над этим старым мусорным генератором
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807552
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807553
+    m_Localized: И теперь я вижу это..
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807554
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807555
+    m_Localized: Я вижу еще один дым к западу от себя, похоже, у нас появился еще один турист.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807556
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807557
+    m_Localized: Похоже это в твоем секторе, посмотри, ты сможешь увидеть этот лагерь со своей вышки?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807558
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807559
+    m_Localized: ^ВЫХОД+ Сейчас взглянуGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807560
+    m_Localized: Я вижу еще один дым к западу от себя, похоже, у нас появился еще один турист.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807561
+    m_Localized: '... Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807562
+    m_Localized: Похоже это в твоем секторе, посмотри, ты сможешь увидеть этот лагерь со своей вышки?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807563
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807564
+    m_Localized: ^ВЫХОД+ Сейчас взглянуGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807565
+    m_Localized: '[nomarkup][ПОМЕХИ][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807566
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807567
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807568
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807569
+    m_Localized: А знаешь что...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807570
+    m_Localized: Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807571
+    m_Localized: У меня нет сил разбираться с этим дерьмом сегодня. Я позволю тебе разобраться с этим.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807572
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807573
+    m_Localized: Если на этот раз они не убегут, сфоткай их лицо и паспорт.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807574
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807575
+    m_Localized: И если ситуация ухудшится, не стесняйся обращаться за помощью в штаб-квартиру.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807576
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807577
+    m_Localized: Сообщи мне завтра утром.<br>Я собираюсь немного отдохнуть.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807578
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807579
+    m_Localized: '[nomarkup][ПОМЕХИ][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807580
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807581
+    m_Localized: привет
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807582
+    m_Localized: привет
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807583
+    m_Localized: прив
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807584
+    m_Localized: проехали
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807585
+    m_Localized: Елки-палки! Ты напугал меня, я думал, ты один из них-
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807586
+    m_Localized: Ты напугал МЕНЯ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807587
+    m_Localized: один из кого?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807588
+    m_Localized: что ты имеешь в виду?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807589
+    m_Localized: Да благословит нас бог
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807590
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807591
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807592
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807593
+    m_Localized: Могу ли я взглянуть на ваше разрешение, пожалуйста?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807594
+    m_Localized: Оу, я не турист
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807595
+    m_Localized: ты ведь билли, верно?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807596
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807597
+    m_Localized: Я новый смотритель, меня перевели сюда
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807598
+    m_Localized: Мне было велено доложить сюда
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807599
+    m_Localized: о чем?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807600
+    m_Localized: Я новый смотритель, меня перевели сюда
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807601
+    m_Localized: Это правда? Я не знал, что мы принимаем на работу в этом сезоне
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807602
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807603
+    m_Localized: Подожди, дай мне это проверить.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807604
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807605
+    m_Localized: Ладно, приятель, можешь идти, ты работаешь на пожарной вышке номер 11
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807606
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807607
+    m_Localized: Я приношу извинения за путаницу, у меня сложилось впечатление, что вышка останется без персонала на весь сезон, но вот твои ключи
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807608
+    m_Localized: ^ВЗЯТЬ КЛЮЧИ+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807609
+    m_Localized: Позволь мне открыть для тебя ворота на тропу
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807610
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807611
+    m_Localized: Поскольку ты приехал так поздно, тебе может понадобится этот фонарик для долгой прогулки к вышке
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807612
+    m_Localized: Спасибо билли
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807613
+    m_Localized: Я как раз думал что он мне понадобится
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807614
+    m_Localized: Будь осторожен, возьми это
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807615
+    m_Localized: ^ВЗЯТЬ ФОНАРИК+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807616
+    m_Localized: Добро пожаловать в Айронбарк, приятель
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807617
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807618
+    m_Localized: И еще- когда ты доберешься до своей вышки, не забудь сделать отчет о погоде в твоей системе, так мы будем знать что ты добрался, и что с тобой все в порядке
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807619
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807620
+    m_Localized: Если понадобится, ты можешь связаться с вышкой номер 12 во время работы, он хороший парень
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807621
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807622
+    m_Localized: Он будет твоим ближайшим контактом в случае необходимости
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807623
+    m_Localized: Спасибо билли
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807624
+    m_Localized: хорошего дня
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807625
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807626
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807627
+    m_Localized: Эй?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807628
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807629
+    m_Localized: Небольшой совет.. <br>Не уходи дальше, чем на полмили или около того к северу от своей вышки
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807630
+    m_Localized: окей
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807631
+    m_Localized: почему?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807632
+    m_Localized: Опасные леса в той стороне, приятель
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807633
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807634
+    m_Localized: рыси и медведи
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807635
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807636
+    m_Localized: плохие дела
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807637
+    m_Localized: окей
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807638
+    m_Localized: увидимся
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419113
+    m_Localized: '[ВЫХОД] спокойной ночи, Коннор, поговорим завтраGreen'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419142
+    m_Localized: '[ВЫХОД] Спокойной ночи. Конец связи.Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419183
+    m_Localized: Stay safe out there.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419158
+    m_Localized: ^ВЫХОД+ Сейчас взглянуGreen
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

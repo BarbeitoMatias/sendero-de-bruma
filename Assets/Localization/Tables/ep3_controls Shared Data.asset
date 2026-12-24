@@ -1,0 +1,275 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -299433217, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: ep3_controls Shared Data
+  m_EditorClassIdentifier:
+  m_TableCollectionName: ep4_controls
+  m_TableCollectionNameGuidString: 7562aa8cd78aadc4c9aabdd3556f3758
+  m_Entries:
+  - m_Id: 176501997568
+    m_Key: Crouch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4085905603608576
+    m_Key: GetUp
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6724242063671296
+    m_Key: GetOut
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7855080050442240
+    m_Key: GtoThrow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8995552730988544
+    m_Key: EscToRead
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10814857462333440
+    m_Key: ThrowAndUse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11865640068890624
+    m_Key: PetSnuggy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12580979735969792
+    m_Key: FlashlightUse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22173448286945280
+    m_Key: GetOff
+    m_Metadata:
+      m_Items: []
+  - m_Id: 50291152055091200
+    m_Key: WASDtoRide
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54331795442155520
+    m_Key: ThrowAndDrink
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54593912716050432
+    m_Key: SearchHeader
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54594174654529536
+    m_Key: SearchSubHeader
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54594755896983552
+    m_Key: NewsTime
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54594966232940544
+    m_Key: NewsURL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54595177596502016
+    m_Key: MainNewsHeader
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54595373386612736
+    m_Key: NewsContent1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54595924820148224
+    m_Key: NewsContent2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54596100787978240
+    m_Key: SubscribeToHunterNews
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60931095685152768
+    m_Key: ESCtoTextAndy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66271829640527872
+    m_Key: Episodes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66271882320986112
+    m_Key: Discord
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66271902877270016
+    m_Key: Options
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66272083328811008
+    m_Key: Credits
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66272113951424512
+    m_Key: Exit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66272159572869120
+    m_Key: Back
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66272253793714176
+    m_Key: PickSaved
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66272314116194304
+    m_Key: NewGame
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66272469771010048
+    m_Key: Store
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66272587165384704
+    m_Key: AfterStore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66272912471408640
+    m_Key: PowerOut
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66273029953863680
+    m_Key: PowerBack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66274151133265920
+    m_Key: IfYouHaveAStory
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66274327675715584
+    m_Key: AboutF2F
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67333991150567424
+    m_Key: ShiftToSprint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 102783405020282880
+    m_Key: WASDtoDrive
+    m_Metadata:
+      m_Items: []
+  - m_Id: 118308665693962240
+    m_Key: BinocularsUse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 118327997564059648
+    m_Key: Zoom
+    m_Metadata:
+      m_Items: []
+  - m_Id: 120617519802875904
+    m_Key: Match
+    m_Metadata:
+      m_Items: []
+  - m_Id: 122362167776903168
+    m_Key: Gas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 122714124366512128
+    m_Key: Wood
+    m_Metadata:
+      m_Items: []
+  - m_Id: 128807471308996608
+    m_Key: ClickToPee
+    m_Metadata:
+      m_Items: []
+  - m_Id: 128948085744861184
+    m_Key: SpaceGetBack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 130042921600286720
+    m_Key: SpacePee
+    m_Metadata:
+      m_Items: []
+  - m_Id: 132613576699019264
+    m_Key: Gamma
+    m_Metadata:
+      m_Items: []
+  - m_Id: 132619816409890816
+    m_Key: Done
+    m_Metadata:
+      m_Items: []
+  - m_Id: 139046519755636736
+    m_Key: Sip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 140085270556573696
+    m_Key: ClickPicture
+    m_Metadata:
+      m_Items: []
+  - m_Id: 142684612090003456
+    m_Key: FirstNight
+    m_Metadata:
+      m_Items: []
+  - m_Id: 142684632189108224
+    m_Key: SmokeWoods
+    m_Metadata:
+      m_Items: []
+  - m_Id: 151739625265299456
+    m_Key: Seq6BinoUse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 151740643596173312
+    m_Key: ZoomClean
+    m_Metadata:
+      m_Items: []
+  - m_Id: 152836754972999680
+    m_Key: Seq6BinoUse2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 160760765312794624
+    m_Key: TakePhoto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 163304503125868544
+    m_Key: Hide
+    m_Metadata:
+      m_Items: []
+  - m_Id: 169119981857538048
+    m_Key: SomethingStrange
+    m_Metadata:
+      m_Items: []
+  - m_Id: 169120001440743424
+    m_Key: LostHiker
+    m_Metadata:
+      m_Items: []
+  - m_Id: 169120073129787392
+    m_Key: Abandoned
+    m_Metadata:
+      m_Items: []
+  - m_Id: 170567792125935616
+    m_Key: SleepHide
+    m_Metadata:
+      m_Items: []
+  - m_Id: 170567825139302400
+    m_Key: Sleep
+    m_Metadata:
+      m_Items: []
+  - m_Id: 172907739785641984
+    m_Key: ReportCampsite
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 3980692271284879360
+  references:
+    version: 2
+    RefIds:
+    - rid: 3980692271284879360
+      type:
+        class: DistributedUIDGenerator
+        ns: UnityEngine.Localization.Tables
+        asm: Unity.Localization
+      data:
+        m_CustomEpoch: 1656178693506

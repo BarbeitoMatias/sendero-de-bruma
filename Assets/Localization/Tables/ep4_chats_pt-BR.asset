@@ -1,0 +1,379 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: ep4_chats_pt-BR
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: pt-BR
+  m_SharedData: {fileID: 11400000, guid: f1e2da9db3a730e41a104fe9d08dee00, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 1014384689152
+    m_Localized: Parabéns pela transferência, pronto para a mudança?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1731887497216
+    m_Localized: Quem é?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1774728118272
+    m_Localized: Bem vindo a bordo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1856869367808
+    m_Localized: Estou te contatando só para dizer que você foi designado para a Torre 11
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1955750084608
+    m_Localized: é o Mitch por sinal, de Ironbark
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2027250384896
+    m_Localized: Obrigado, o Josh falou muito sobre você, estou muito animado para conhecer você logo :)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3248371662848
+    m_Localized: seu turno começa no dia 12
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3296098648064
+    m_Localized: beleza, vou estar lá - alguma coisa que eu preciso saber?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3339421614080
+    m_Localized: eu tenho sua papelada, só falta trazer seu ID
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375031255040
+    m_Localized: Josh me contou que o trabalho não é nenhuma novidade pra você, posso perguntar uma única coisa?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3418224197632
+    m_Localized: claro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3545760399360
+    m_Localized: Por que você escolheu esse trabalho inicialmente?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3620217683968
+    m_Localized: não sei como te responder bem isso
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3664232710144
+    m_Localized: eu gosto da emoção que dá
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3711343132672
+    m_Localized: Desculpa, é que eu faço essa pergunta para todos que estão entrando nessa área de trabalho
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3958672850944
+    m_Localized: Você provavelmente já deve saber isso nessa altura, esse trabalho não é para qualquer um
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3995310096384
+    m_Localized: O pessoal entra procurando uma distração ou uma forma de "descobrir como elas são", só para depois sair sem avisar, acho que eles estarão melhor num cubículo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4081708564480
+    m_Localized: Pra ser sincero eu entrei na Ironhorse ano passado sem saber o que esperar mas essa vida solitária tomou conta de mim
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4180341817344
+    m_Localized: A vida na cidade não é para mim, aqui é o meu lugar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4224264568832
+    m_Localized: e eu tenho certeza que iria me adaptar facilmente na Ironbark
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4284213755904
+    m_Localized: ótimo, espero que você tenha uma estadia melhor que a última moça
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4359937720320
+    m_Localized: onde posso estacionar minha van?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4407312384000
+    m_Localized: Então você chegará numa Sexta-feira
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4460613599232
+    m_Localized: Só estacionar sua caminhonete nos fundos do parque de cascalho lá no portão D
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4527999287296
+    m_Localized: beleza
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4561960566784
+    m_Localized: E a partir de lá você vai estar à pé, pegue a trilha de Gold Creek
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4623713304576
+    m_Localized: De lá você vai demorar algumas horas até chegar na sua torre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4716185124864
+    m_Localized: você vai provavelmente ver o Billy no portão, é só mostrar o seu ID
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17725989191680
+    m_Localized: beleza, valeu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2161199870820352
+    m_Localized: sinceramente, as vezes eu gostaria de ter um emprego igual ao seu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2161285518508032
+    m_Localized: esse novo gerente regional é um corno da peste
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2161389772128256
+    m_Localized: Acordar com a natureza, longe das pessoas e sendo pago para ver o vento soprar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2161554520195072
+    m_Localized: queria que meu trabalho fosse tão fácil assim :)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2161648858480640
+    m_Localized: Eu sinceramente to cansando desse trabalho
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2161734682329088
+    m_Localized: quase certeza que eu vou me juntar contigo na próxima temporada kkkkk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2161834653564928
+    m_Localized: como eu disse, você é sempre bem vindo aqui
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2161948604416000
+    m_Localized: me avisa se você precisar que eu fale com o Josh
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2162086718652416
+    m_Localized: definitivamente é a hora de uma mudança
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2162306613428224
+    m_Localized: falando de mudança
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2162595139600384
+    m_Localized: Ironbark??
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2163750783598592
+    m_Localized: eles me designaram para Ironbark no mês que vem
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2163891829653504
+    m_Localized: Aquele depois de Roseburg?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2164093605036032
+    m_Localized: Aham, ouvi que eles tem cabines maiores para os empregados e menos pessoas acampando
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2164467216859136
+    m_Localized: me liga
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2166271598051328
+    m_Localized: com o pai, eu te ligo de volta!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2166722234073088
+    m_Localized: como que ta indo?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2166833735450624
+    m_Localized: ainda a caminho, a van decidiu estourar um pneu justo hoje
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2167404131434496
+    m_Localized: não é tarde?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2167463803797504
+    m_Localized: se eu não morrer de fome antes de chegar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2167992474845184
+    m_Localized: vou ficar bem
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2172936045117440
+    m_Localized: você ja passou de Roseburg?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2173156103471104
+    m_Localized: não, porque?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2173196008079360
+    m_Localized: eu lembro que tem uma lanchonete passando por Rosebourg
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2173346575204352
+    m_Localized: eles tem o melhor hambúrger da cidade
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2174047783141376
+    m_Localized: você PRECISA experimentar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2174106302070784
+    m_Localized: Eu realmente podia comer bem antes de começar a trabalhar, obrigado Kay
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2174678325444608
+    m_Localized: obrigado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31203201555808256
+    m_Localized: Acabei de conseguir meu ID!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31207344735436800
+    m_Localized: ou a falta disso, eu acho
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34129074281955328
+    m_Localized: como foi?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34146126367473664
+    m_Localized: e você acabou indo?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34146267212201984
+    m_Localized: estou aqui
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34146370899591168
+    m_Localized: to comendo ainda, tá muito bom
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34146472942813184
+    m_Localized: te falei kkkk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34146549937651712
+    m_Localized: essa comida me lembra...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34146789436604416
+    m_Localized: você deveria me mandar aquela receita de caçarola da qual estava falando
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34147017472524288
+    m_Localized: Eu talvez tenha a chance de conseguir me imergir na ~arte da culinária~ na nova vigia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34147182417723392
+    m_Localized: wow sim!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34147236834623488
+    m_Localized: indo pra casa, te mando daqui a pouco?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37787657464053760
+    m_Localized: desculpa, acabei de chegar em casa!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37787708299018240
+    m_Localized: você não vai acreditar como é fácil montar esse aqui
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37789766922141696
+    m_Localized: já chegou?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37789828926537728
+    m_Localized: manda foto quando chegar!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37789882718486528
+    m_Localized: Jack??
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37789933746388992
+    m_Localized: ta tudo bem?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37790007796826112
+    m_Localized: espero que esteja tudo bem!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37790087786397696
+    m_Localized: me responde quando ver isso
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37791410606964736
+    m_Localized: desculpa, Kay
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37791421751230464
+    m_Localized: eu não acho que meu setor tem um serviço muito bom
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37791474943393792
+    m_Localized: vista da minha torre :)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37791480354045952
+    m_Localized: e valeu pela receita, acho que vou tentar ela hoje de noite
+    m_Metadata:
+      m_Items: []
+  - m_Id: 38116421259624448
+    m_Localized: 'Anexado: 1 imagem'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40288557969571840
+    m_Localized: nossa que inveja dessa vista!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40288648763670528
+    m_Localized: 'por sinal, olha só o que tava me esperando em casa '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40288712160575488
+    m_Localized: A mãe fez a mesma receita de caçarola hoje
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40288931673669632
+    m_Localized: NHOM NHOM KKKKKK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40289662224957440
+    m_Localized: ficar olhando essa foto faz meu estomâgo grunir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40289828260675584
+    m_Localized: na verdade, deixa eu experimentar essa receita agora
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40294963460308992
+    m_Localized: Não Enviado
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

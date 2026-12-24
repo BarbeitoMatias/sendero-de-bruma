@@ -1,0 +1,273 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: ep4_intro_ja-JP
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: ja-JP
+  m_SharedData: {fileID: 11400000, guid: 5133f523a988b7342ac0d91007cbd1f0, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 12856197120
+    m_Localized: 'FEARS TO FATHOM
+
+      エピソード4'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 271078522880
+    m_Localized: アイアンバーク・ルックアウト
+    m_Metadata:
+      m_Items: []
+  - m_Id: 696162844672
+    m_Localized: 5月12日
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751439577088
+    m_Localized: 'ねえ、私はあなたが「Fears to Fathom: Carson House」というゲームを見ている間に、あなたがストーリーの投稿をリクエストしているのに気付きました。'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 808943484928
+    m_Localized: 私が今から話すことは、私が24歳くらいの時に起こったことです。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847195537408
+    m_Localized: このことを誰かに話すのはなんだか変な感じがする。全体的に奇妙で不条理な性質のためです。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 880510894080
+    m_Localized: でも、そうすることでその思い出を整理するのに役立つかもしれないと感じています。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 922256801792
+    m_Localized: これを書いているとき、これは私の人生で一番怖い経験でした
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55131257135611904
+    m_Localized: 安全にしてください。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1011373178880
+    m_Localized: 私はジャック・ネルソン。州立公園のパークレンジャーとして小さな仕事をしていた。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1167405481984
+    m_Localized: 私は太平洋北西部の最大の森林の一つに配置された消防見張りでした
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1194148364288
+    m_Localized: 林業局が管理する何マイルもの密林
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1209923141632
+    m_Localized: 生活していけるだけの給料はあった。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1229032390656
+    m_Localized: でも、私は自分をレストランや素敵な服などでおもてなしする余裕がありませんでした。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1244316434432
+    m_Localized: これまでの最大の成果は、父親から多くの財政的な援助を受けて、自分のためにRVを購入できたことでした。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1260120571904
+    m_Localized: そのRVは当時私が持っていた唯一の「家」の感覚でした
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1363510165504
+    m_Localized: この一度、私は公式の事情により、ある前哨地から別の前哨地に転属されました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1437753540608
+    m_Localized: 私にとっては小さな不便でしたが、私はRVで生活して旅行が好きだったので
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1448776171520
+    m_Localized: 私は数人の別れの言葉を述べ、新しい場所に向かいました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1460096598016
+    m_Localized: それは約2時間のドライブでした。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1471224086528
+    m_Localized: 私はこの公園の場所を含めたいのですが、誰もが私がその森で見た恐ろしい出来事を探し求めることを望みません
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14097298355781632
+    m_Localized: 夜1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16705741986070528
+    m_Localized: 3時26分
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25691461400526848
+    m_Localized: 夜2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30480794875723776
+    m_Localized: 何かがとても間違っているという感覚を振り払うことができなかった
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30480835745021952
+    m_Localized: 私の心は、起こったかもしれないことを考えずにはいられなかった
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30480860533358592
+    m_Localized: キャンパーたちは野生動物に出会いましたか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30480875062427648
+    m_Localized: 彼らは私から隠れようとしていたのですか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30480893500588032
+    m_Localized: それか、それはもっと陰険な何かだったのだろうか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30480917131296768
+    m_Localized: どちらにせよ、私はコナーに報告しなければならなかった
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30481446184026112
+    m_Localized: 私が暗闇の中で塔に戻るためにハイキングをしている間
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37715591062749184
+    m_Localized: 次の日、目が覚めた時、昨夜が本当だったのか、ただの夢だったのか、自信が持てなかった
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37715676416835584
+    m_Localized: コナーはそれを子供たちによる無害ないたずらとして理解しようとした
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37715693718339584
+    m_Localized: でも、その夜について何かがもっと暗いと感じました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37715782050381824
+    m_Localized: その森で何か奇妙なことが起こっている
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53669340369256448
+    m_Localized: 私の不安は日々増していくようになっていた
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53669363056246784
+    m_Localized: だから、その晩オフにサインをしたときは、環境が変わっただけで、慣れる必要があるのだと自分に言い聞かせた
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53669381674762240
+    m_Localized: これまでに見た森の奇妙さはまだ警戒心を引き起こすほどではありませんでした
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53669418358145024
+    m_Localized: しかし、それはすぐに変わるだろう
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53670129154260992
+    m_Localized: 2泊後
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53670820300062720
+    m_Localized: 9:18:00 午後
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53673374832525312
+    m_Localized: 時間が過ぎていく
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53673438070046720
+    m_Localized: コナーの発電機はメンテナンス中だったので、私は過去2日間彼のエリアをカバーしなければならなかった
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53673451600871424
+    m_Localized: 火がないとき、私がする唯一のことは、1日に2回コナーの様子を確認することです
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53673463051321344
+    m_Localized: それは私が話したことがある唯一の時間かもしれません
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53673474443051008
+    m_Localized: '...私が自分自身と話している場合を除いて'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634142885347328
+    m_Localized: アドレナリンが出始めたとき
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634222048641024
+    m_Localized: 途中で一度も立ち止まらず、トレイルヘッドの小屋まで走りました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634234312785920
+    m_Localized: 息を切らして、本部に通報するために無線で連絡しました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634252276989952
+    m_Localized: 「ジャック、ここにいるとみんな少し気が狂いそうになるんだよ」とミッチが答えた
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634368425656320
+    m_Localized: 翌朝、当局はその地域で小規模な調査を行ったとされています
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634425954729984
+    m_Localized: しかしもちろん、彼らは不正行為の兆候には出会わなかった
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634456820613120
+    m_Localized: 誰も私の話を信じなかった, それは孤立の産物だとして、みんなが無視した
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634495290769408
+    m_Localized: 「ただ火事に気をつけるだけでいいよ」とミッチが提案しました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634523476492288
+    m_Localized: しかし、それが私がその森に足を踏み入れた最後の時でした
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634566950453248
+    m_Localized: まだ不安は胃に重くのしかかっている
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634590639882240
+    m_Localized: たくさんの年が経っているにもかかわらず、その経験は私の記憶にまだ鮮明に残っています
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634621967138816
+    m_Localized: 私の家族は、私がこの全てをでっち上げていると思っていました。それは私の性格とは全く違うことです
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634657299955712
+    m_Localized: でも、私は自分が見たものを知っています
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634692053958656
+    m_Localized: 本物であろうとなかろうと、夜が来ると、この森は不法活動の隠れ家になることがあります
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634719140773888
+    m_Localized: もしもあなたたちの中で誰かが近いうちにキャンプに行く予定があるなら
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54704119584571392
+    m_Localized: 私はこの話を他の場所で共有するのは愚かな考えだとわかっていました,なぜなら人々は私が嘘をついていると言うだろうからです
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

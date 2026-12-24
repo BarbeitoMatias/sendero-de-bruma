@@ -1,0 +1,379 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: ep4_chats_ru-RU
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: ru-RU
+  m_SharedData: {fileID: 11400000, guid: f1e2da9db3a730e41a104fe9d08dee00, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 1014384689152
+    m_Localized: поздравляю с переводом, ты готов?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1731887497216
+    m_Localized: кто это?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1774728118272
+    m_Localized: добро пожаловать
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1856869367808
+    m_Localized: просто пишу тебе, что ты был назначен на 11-ю вышку
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1955750084608
+    m_Localized: это Митч кстати, из Айронбарка
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2027250384896
+    m_Localized: спасибо, слышал много о тебе от Джоша, жду не дождусь с тобой встретиться :)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3248371662848
+    m_Localized: твоя смена начинается 12-го
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3296098648064
+    m_Localized: без проблем, я буду там, что-то еще?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3339421614080
+    m_Localized: у меня есть твои документы, просто принеси свой паспорт
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375031255040
+    m_Localized: Джош мне сказал, что работа не в новость для тебя, могу тебе задать один вопрос?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3418224197632
+    m_Localized: конечно
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3545760399360
+    m_Localized: почему ты выбрал именно эту работу?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3620217683968
+    m_Localized: не знаю как на это ответить
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3664232710144
+    m_Localized: я просто наслаждаюсь острыми ощущениями
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3711343132672
+    m_Localized: извини, я всегда задаю этот вопрос всем новичкам
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3958672850944
+    m_Localized: ты наверное уже знаешь, эта работа не для всех
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3995310096384
+    m_Localized: люди идут сюда в поисках убежища, или чтобы "узнать себя", но они уходят даже не сказав ничего, видимо им лучше сидеть в кабинете
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4081708564480
+    m_Localized: честно говоря, я присоединился к айронхорсу в прошлом году, не зная, чего ожидать, но одинокая жизнь мне надоела
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4180341817344
+    m_Localized: что касается меня, я не могу жить в городе, я принадлежу этому месту
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4224264568832
+    m_Localized: и я уверен что прекрасно адаптируюсь к айронбарку
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4284213755904
+    m_Localized: хорошо, надеюсь у тебя дела лучше чем у предыдущей леди
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4359937720320
+    m_Localized: где я могу припарковать свой фургон?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4407312384000
+    m_Localized: так ты приедешь в пятницу
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4460613599232
+    m_Localized: просто припаркуй свой фургон сзади в гравийном парке у ворот D.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4527999287296
+    m_Localized: понял
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4561960566784
+    m_Localized: а оттуда ты пойдешь пешком, по тропе золотого ручья
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4623713304576
+    m_Localized: и оттуда ты потратишь пару часов, пока не доберёшься до вышки
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4716185124864
+    m_Localized: ты увидишь билли у ворот, просто покажи ему паспорт
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17725989191680
+    m_Localized: хорошо, понял, спасибо
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2161199870820352
+    m_Localized: иногда я хотел бы, чтобы у меня была такая работа, как у тебя
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2161285518508032
+    m_Localized: этот новый региональный менеджер - такой гад
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2161389772128256
+    m_Localized: 'просыпаться с природой, вдали от людей и просто получать деньги за то, чтобы наблюдать за проносящимся мимо ветром '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2161554520195072
+    m_Localized: хотелось бы, чтобы моя работа была действительно такой легкой, кей :)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2161648858480640
+    m_Localized: честно говоря, меня бесит моя работа
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2161734682329088
+    m_Localized: 'я уверена, что присоединюсь к тебе в следующем сезоне, хехе '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2161834653564928
+    m_Localized: 'как я уже сказал, тебе здесь всегда рады) '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2161948604416000
+    m_Localized: 'дай мне знать, если хочешь чтобы я поговорил с джошем '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2162086718652416
+    m_Localized: 'определенно пришло время перемен '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2162306613428224
+    m_Localized: 'кстати, говоря о переменах '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2162595139600384
+    m_Localized: 'айронбарк?? '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2163750783598592
+    m_Localized: в следующем месяце они переведут меня в айронбарк
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2163891829653504
+    m_Localized: тот, что после розбурга?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2164093605036032
+    m_Localized: 'да, слышал, что у них больше комната и меньше туристов '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2164467216859136
+    m_Localized: позвони мне
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2166271598051328
+    m_Localized: 'с папой, я тебе перезвоню! '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2166722234073088
+    m_Localized: как дела?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2166833735450624
+    m_Localized: все еще в пути, из всех дней фургон решил спустить колесо именно сегодня
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2167404131434496
+    m_Localized: не поздно ли?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2167463803797504
+    m_Localized: 'если я не умру с голоду до приезда '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2167992474845184
+    m_Localized: 'у меня все будет в порядке '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2172936045117440
+    m_Localized: ты уже проехал мимо розбурга?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2173156103471104
+    m_Localized: 'нет, а что? '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2173196008079360
+    m_Localized: я помню эту закусочную, когда проезжали розбург
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2173346575204352
+    m_Localized: 'у них лучшие бургеры в городе '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2174047783141376
+    m_Localized: ты ДОЛЖЕН их попробовать
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2174106302070784
+    m_Localized: я бы вкусно поел перед новой работой, спасибо Кей :)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2174678325444608
+    m_Localized: спасибо
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31203201555808256
+    m_Localized: только что получил свой паспорт
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31207344735436800
+    m_Localized: или его отсутствие, я полагаю
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34129074281955328
+    m_Localized: как оно?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34146126367473664
+    m_Localized: так ты в итоге поехал?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34146267212201984
+    m_Localized: да, я здесь
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34146370899591168
+    m_Localized: еще ем, ну ооочень вкусно
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34146472942813184
+    m_Localized: говорил же ахах
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34146549937651712
+    m_Localized: эта еда напомнила мне
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34146789436604416
+    m_Localized: тебе нужно прислать мне рецепт запеканки, о котором говорила
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34147017472524288
+    m_Localized: 'мб у меня будет шанс погрузиться в ~искусство кухни~ на новой смотровой площадке '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34147182417723392
+    m_Localized: вау да!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34147236834623488
+    m_Localized: я еду домой, отправлю позже?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37787657464053760
+    m_Localized: извини только доехала!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37787708299018240
+    m_Localized: ты не поверишь, как легко это все сделать!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37789766922141696
+    m_Localized: ты уже приехал?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37789828926537728
+    m_Localized: кинь фотки как приедешь!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37789882718486528
+    m_Localized: джек??
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37789933746388992
+    m_Localized: все норм?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37790007796826112
+    m_Localized: надеюсь все норм!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37790087786397696
+    m_Localized: ответь как прочитаешь
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37791410606964736
+    m_Localized: извини кей
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37791421751230464
+    m_Localized: думаю что в моем секторе плохая связь
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37791474943393792
+    m_Localized: вид из моей вышки :)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37791480354045952
+    m_Localized: и спасибо за рецепт, попробую сегодня
+    m_Metadata:
+      m_Items: []
+  - m_Id: 38116421259624448
+    m_Localized: 'Файл: 1 изображение'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40288557969571840
+    m_Localized: боже такой крутой вид я завидую!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40288648763670528
+    m_Localized: кста, смотри что я получила дома
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40288712160575488
+    m_Localized: мама сегодня приготовила ту же запеканку
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40288931673669632
+    m_Localized: НЯМ НЯМ хаха
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40289662224957440
+    m_Localized: глядя на это фото, у меня урчит в животе
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40289828260675584
+    m_Localized: кстати, сейчас попробую этот рецепт
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40294963460308992
+    m_Localized: Не доставлено
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,3897 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Dialogue_zh
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: zh
+  m_SharedData: {fileID: 11400000, guid: 77902798b25dd1e448d8c5be82617a57, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 407543991418893
+    m_Localized: 欢迎来到双河餐厅，你今天过得怎么样？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418894
+    m_Localized: 不错，你呢？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418895
+    m_Localized: 还好
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418896
+    m_Localized: 请随意选择座位，我马上就过来帮你点单！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418897
+    m_Localized: 好的，谢谢
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418921
+    m_Localized: 这里真的很安静
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418922
+    m_Localized: 请问洗手间在哪里？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418923
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418924
+    m_Localized: ^exit+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418920
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418925
+    m_Localized: 是啊，已经这样好一段时间了。自从高速公路绕过这座小镇，这里就变得很冷清。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418926
+    m_Localized: 真遗憾。这里看起来是一个不错的地方。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418928
+    m_Localized: 请问洗手间在哪里？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418929
+    m_Localized: ^exit+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418930
+    m_Localized: 就在那边
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418931
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418932
+    m_Localized: 谢谢
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418933
+    m_Localized: ^exit+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418927
+    m_Localized: 以前是的。但时代变了，我想。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543974641664
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418880
+    m_Localized: 谁在那里？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418881
+    m_Localized: 出来这里
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418882
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418883
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418884
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418885
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418886
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418887
+    m_Localized: 有人在吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418888
+    m_Localized: 现身
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418889
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418890
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418891
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418892
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418898
+    m_Localized: 晚上好。我是芭芭拉，你准备好点餐了吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418899
+    m_Localized: 是的
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418900
+    m_Localized: 不是
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418901
+    m_Localized: 好的，慢慢来，先生，我会马上回来。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418902
+    m_Localized: 谢谢
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418903
+    m_Localized: 今天想吃点什么呢？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418904
+    m_Localized: 芝士汉堡配薯条
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418905
+    m_Localized: 烤芝士三明治配洋葱圈
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418906
+    m_Localized: 肉丸子三明治配鸡块
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418907
+    m_Localized: 啊，我们的汉堡在西部是最棒的！<br>你想要点什么饮料吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418908
+    m_Localized: 你想要点什么饮料吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418909
+    m_Localized: 很好。你想要点什么饮料吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418910
+    m_Localized: 大杯可乐
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418911
+    m_Localized: 咖啡
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418912
+    m_Localized: 草莓冰沙
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418913
+    m_Localized: 好的。还有别的需要吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418914
+    m_Localized: 就这些，谢谢
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418915
+    m_Localized: 就这些
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418916
+    m_Localized: 不用了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418917
+    m_Localized: 太好了，我会尽快端上来的！如果你还需要什么就告诉我。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418918
+    m_Localized: 好的
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418919
+    m_Localized: 听起来不错，非常感谢
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418934
+    m_Localized: 食物还满意吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418935
+    m_Localized: 是的，非常好吃
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418936
+    m_Localized: 你还想点别的吗，还是我给你结账？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418937
+    m_Localized: 结账吧
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418938
+    m_Localized: 好的，我马上回来。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418939
+    m_Localized: 谢谢
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418940
+    m_Localized: 这是账单，总共{0}$
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418941
+    m_Localized: '[支付{0}$]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418942
+    m_Localized: '[支付{0}$外加15%小费]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418943
+    m_Localized: '[支付{0}$外加50%小费]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418944
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418945
+    m_Localized: ^exit+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418946
+    m_Localized: 希望你旅途愉快！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418947
+    m_Localized: 谢谢
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418948
+    m_Localized: 非常感谢你慷慨的小费！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418949
+    m_Localized: 谢谢！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418950
+    m_Localized: 你看起来有点迷茫
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418951
+    m_Localized: 只是累了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418952
+    m_Localized: 这里有很棒的咖啡，如果你想要来一杯的话
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418953
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418954
+    m_Localized: 如你所见，我通常喝香草拿铁
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418955
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418956
+    m_Localized: 我只是路过这里
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418957
+    m_Localized: 那你要去哪儿呢？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418958
+    m_Localized: 去附近的一个州立公园开始我的新工作
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418959
+    m_Localized: 哦，太好了，我不知道这种工作还存在
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418960
+    m_Localized: 你做什么工作？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418961
+    m_Localized: ^exit+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418962
+    m_Localized: 这不关你的事
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418963
+    m_Localized: 我猜也是
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418964
+    m_Localized: ^exit+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418965
+    m_Localized: 我在金融领域工作，是一家市中心的大公司的财务分析师。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418966
+    m_Localized: 听起来很有趣
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418967
+    m_Localized: 你喜欢你的工作吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418968
+    m_Localized: 是的，虽然有挑战性但我觉得很有意思。它确实让我很忙，这一点我可以非常肯定。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418969
+    m_Localized: 真令人印象深刻
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418970
+    m_Localized: 是啊，我想也是吧，有时候它确实像过山车一样，但我并不讨厌我的工作
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418971
+    m_Localized: ^exit+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418972
+    m_Localized: 我觉得我应付不来那种工作
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418973
+    m_Localized: 确实不适合每个人，这一点可以确定。但我发现它令人非常有成就感。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418974
+    m_Localized: ^exit+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418975
+    m_Localized: 开了一整天车了，是吧？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418976
+    m_Localized: 你要去哪儿？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418977
+    m_Localized: 我要去北边送货。你呢？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418978
+    m_Localized: 我是铁树林州立公园的新员工
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418979
+    m_Localized: 那么，这是真的吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418980
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418981
+    m_Localized: 就在不远的道路上
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418982
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418983
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418984
+    m_Localized: 他们说发生在那几个孩子身上的事情是什么？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418985
+    m_Localized: 可能吧
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418986
+    m_Localized: 我无法想象那些家长正经历的痛苦。这是每一个家长最可怕的梦魇。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418987
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418988
+    m_Localized: 我们不能透露
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418989
+    m_Localized: 我无法想象那些家长正在经历的痛苦。这是每一个家长最可怕的梦魇。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418990
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418991
+    m_Localized: 什么？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418992
+    m_Localized: 我得走了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418993
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418994
+    m_Localized: 请不要打扰我
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418995
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418996
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418997
+    m_Localized: 食物还好吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418998
+    m_Localized: 你介意我加入吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418999
+    m_Localized: 看起来工作了一整天，是吧？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419000
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419001
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419002
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419003
+    m_Localized: 汉堡还好吃吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419004
+    m_Localized: 这块小天堂？这里基本上就是我周末的必去之地
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419005
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419006
+    m_Localized: 你是新来的吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419007
+    m_Localized: 只是路过
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419008
+    m_Localized: 一路顺风！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419009
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419010
+    m_Localized: 我是铁树林州立公园的新员工
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419011
+    m_Localized: 你要去哪儿？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419012
+    m_Localized: 我来自罗斯堡，这里基本上就是我周末的必去之地
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419013
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419014
+    m_Localized: 你呢？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419015
+    m_Localized: 只是路过而已
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419016
+    m_Localized: 一路顺风！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419017
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419018
+    m_Localized: 我是铁树林州立公园的新员工
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419019
+    m_Localized: 那你一定听说了最近的新闻吧？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419020
+    m_Localized: 什么新闻？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419021
+    m_Localized: 嗯，几周前，公园里有三个孩子失踪了。这件事已经上了所有新闻。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419022
+    m_Localized: 他们怎么了？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419023
+    m_Localized: 没有人知道...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419024
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419025
+    m_Localized: 官方报告说他们迷路了，但这里的许多人认为发生了别的事。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419026
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419027
+    m_Localized: 还有别的事？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419028
+    m_Localized: 有谣言传开，说有一种生物把他们带走了。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419029
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419030
+    m_Localized: 什么生物？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419031
+    m_Localized: 是啊，你知道的，像大脚怪或山羊人那样的东西。人们说那座森林里住着这样的东西。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419032
+    m_Localized: 你相信吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419033
+    m_Localized: ^exit+ 我该走了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419034
+    m_Localized: 很多远足者和露营者在那座森林里失踪
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419035
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419036
+    m_Localized: 有些人回来后讲了一些你无法相信的故事
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419037
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419038
+    m_Localized: 有些人永远没有回来
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419039
+    m_Localized: ^exit+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419040
+    m_Localized: '[nomarkup][STATIC][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419041
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419042
+    m_Localized: '[nomarkup][STATIC][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419043
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419044
+    m_Localized: 新来的，我还不知道你的名字，你叫什么来着？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419045
+    m_Localized: 你是谁？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419046
+    m_Localized: 我是杰克Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419047
+    m_Localized: 我看见你的灯亮了。能看到11号瞭望塔重获生机让我觉得挺新鲜的
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419048
+    m_Localized: 你是谁？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419049
+    m_Localized: 我是康纳。12号瞭望塔
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419050
+    m_Localized: 你在监视？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419051
+    m_Localized: 这不是我们的工作吗？我得监视你的区域直到你来为止。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419052
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419053
+    m_Localized: 你在监视？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419054
+    m_Localized: 这不是我们的工作吗？我得监视你的区域直到你来为止。我是康纳。12号消防瞭望塔。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419055
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419056
+    m_Localized: 我是康纳。12号消防瞭望塔。我看见你的灯亮了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419057
+    m_Localized: 我还以为我要一个人呆在这里Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419058
+    m_Localized: 你在监视？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419059
+    m_Localized: 这不是我们的工作吗？我得监视你的区域直到你来为止。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419060
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419061
+    m_Localized: 在这片树林里，你永远不会孤单，我得监视你的区域直到你来为止。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419062
+    m_Localized: 谢谢，我想吧？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419063
+    m_Localized: 那么这是什么？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419064
+    m_Localized: 什么？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419065
+    m_Localized: 你的名字？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419066
+    m_Localized: 哦，是杰克，杰克·纳尔逊Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419067
+    m_Localized: 不管怎样，是什么让你来到我们这座高塔般的天堂？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419068
+    m_Localized: 只是想要个改变Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419069
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419070
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419071
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419072
+    m_Localized: 我是调职来的，从铁马Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419073
+    m_Localized: 有经验的同事。我能理解为什么米奇选择了你
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419074
+    m_Localized: 我真的很累Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419075
+    m_Localized: 我真的很累Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419076
+    m_Localized: 你点火了吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419077
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419078
+    m_Localized: 不Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419079
+    m_Localized: 点燃它。气温就要急剧下降。你可不想在暴风雨中瑟瑟发抖。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419080
+    m_Localized: 了解，谢谢Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419081
+    m_Localized: 我看不到烟，你点燃了吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419082
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419083
+    m_Localized: 木炉应该在入口附近，把它点着。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419084
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419085
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419086
+    m_Localized: 这里没有柴火Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419087
+    m_Localized: '没有柴火吗？小屋里应该会有很多，这就是
+
+      马利做的所有事情'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419088
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419089
+    m_Localized: 汽油一定在你的小屋里，如果没有，你随时可以从储藏室拿供应
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419090
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419091
+    m_Localized: 马利？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419092
+    m_Localized: 之前在瞭望塔的员工。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419093
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419094
+    m_Localized: 她是一个坚强的女人。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419095
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419096
+    m_Localized: 不管怎样，你最好生起这火，你可不想在暴风雨中瑟瑟发抖。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419097
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419098
+    m_Localized: 汽油一定在你的小屋里，如果没有，你随时可以从储藏室拿供应
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419099
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419100
+    m_Localized: 啊！我看到了。我看到烟了。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419101
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419102
+    m_Localized: 很高兴再次看到11号瞭望塔重获生机
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419103
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419104
+    m_Localized: 你今晚汇报过了吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419105
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419106
+    m_Localized: 你今晚汇报过了吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419107
+    m_Localized: 是的完成了Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419108
+    m_Localized: 很好，不管怎样，我想我今天要签退了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419109
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419110
+    m_Localized: 12号瞭望塔签退。<br>新来的，祝你晚安。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419111
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419112
+    m_Localized: 别让床虱叮咬
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419113
+    m_Localized: '[退出] 晚安，康纳。明天聊Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419114
+    m_Localized: '[退出] 晚安。结束。Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419115
+    m_Localized: 你今晚汇报过了吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419116
+    m_Localized: 没有，让我去做Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419117
+    m_Localized: 那你最好去做，在铁树林这里你被要求每天晚上签退前汇报
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419118
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419119
+    m_Localized: 你可不想在第一天晚上就让米奇失望
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419120
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419121
+    m_Localized: '[nomarkup][Unintellegible][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419122
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419123
+    m_Localized: '[nomarkup][Unintellegible][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419124
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419125
+    m_Localized: '[nomarkup][Unintellegible][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419126
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419127
+    m_Localized: '[nomarkup][STATIC][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419128
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419129
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419130
+    m_Localized: 康纳？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419131
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419132
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419133
+    m_Localized: 你收到吗，新来的？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419134
+    m_Localized: 我在这Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419135
+    m_Localized: 11号瞭望塔，收到
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419136
+    m_Localized: 我想我今天要签退了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419137
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419138
+    m_Localized: 12号瞭望塔签退。<br>新来的，祝你晚安。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419139
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419140
+    m_Localized: 别让床虱叮咬
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419141
+    m_Localized: '[退出] 晚安，康纳。明天聊Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419142
+    m_Localized: '[退出] 晚安。结束。Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419143
+    m_Localized: '[nomarkup][STATIC][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419144
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419145
+    m_Localized: 新来的，你收到吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419146
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419147
+    m_Localized: 这里是12号瞭望塔的康纳，你收到吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419148
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419149
+    m_Localized: 11号瞭望塔，收到吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419150
+    m_Localized: 收到，康纳。什么事？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419151
+    m_Localized: 我在这里Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419152
+    m_Localized: 混蛋
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419153
+    m_Localized: 对不起，你说什么？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419154
+    m_Localized: 什么？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419155
+    m_Localized: 现如今再也没有人打算领取露营许可了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419156
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419157
+    m_Localized: 你看到你位置北边的烟了吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419158
+    m_Localized: '[退出] 让我看看Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419159
+    m_Localized: 我需要你确认
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419160
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419161
+    m_Localized: 你看到北边的烟了吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419162
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419163
+    m_Localized: 你看到北边那股白烟了吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419164
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419165
+    m_Localized: 是的，我看到了Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419166
+    m_Localized: 似乎是在莱西小径区域，那里不是注册的露营地点。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419167
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419168
+    m_Localized: 这样的人从不清理自己弄乱的地方
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419169
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419170
+    m_Localized: 而且这个季节火险很高
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419171
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419172
+    m_Localized: 你介意去查看一下吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419173
+    m_Localized: 好的，往北面去，我会汇报的Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419174
+    m_Localized: 是的，你有其他详情吗？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419175
+    m_Localized: 目前没有额外信息，就沿着莱西小径走，注意是否有篝火的迹象或沿途的任何潜在危险
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419176
+    m_Localized: 好的，往北面去，我会汇报的Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419177
+    m_Localized: 安全吗？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419178
+    m_Localized: 保持警惕，随身携带熊喷雾，你会没事的
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419179
+    m_Localized: 好的，往北面去，我会汇报的Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419180
+    m_Localized: 你有其他详情吗？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419181
+    m_Localized: 目前没有额外信息，就沿着莱西小径走，注意是否有篝火的迹象或沿途的任何潜在危险
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419182
+    m_Localized: 好的，往北面去，我会汇报的Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419183
+    m_Localized: 在那里保持安全。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419184
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419185
+    m_Localized: 别忘了在这些树林里随身携带熊喷雾，新来的。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419186
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419187
+    m_Localized: 结束。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419188
+    m_Localized: '[退出] 结束。Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419189
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419190
+    m_Localized: 康纳，你收到吗？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419191
+    m_Localized: 12号瞭望塔，你收到吗？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419192
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419193
+    m_Localized: 嘿康纳，你收到吗？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419194
+    m_Localized: 清楚，新手<br>我正在为自己煮些热......好吧，首先，你现在的状况如何？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419195
+    m_Localized: '[谈论露营地]Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419196
+    m_Localized: 你在开玩笑吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419197
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419198
+    m_Localized: 混蛋
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419199
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419200
+    m_Localized: 他们永远不会吸取教训，是吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419201
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419202
+    m_Localized: 你的意思是什么？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419203
+    m_Localized: 你在说谁Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419204
+    m_Localized: 这些混蛋让我受够了，简直令人难以置信
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419205
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419206
+    m_Localized: 这种事经常发生吗？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419207
+    m_Localized: 仅仅这个月就发生了三次！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419208
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419209
+    m_Localized: 你在那片树林里还注意到什么吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419210
+    m_Localized: 真的没有什么Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419211
+    m_Localized: 你知道吗，我听护林员说，最近很多露营者涌向那片区域，因为那里失踪了三个孩子
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419212
+    m_Localized: 孩子们在那个地方失踪了？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419213
+    m_Localized: 孩子失踪了？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419214
+    m_Localized: '[提及尖叫声]Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419215
+    m_Localized: 尖叫？<br>一定是那些红狐狸，夜晚它们的叫声听起来就像尖叫的女人。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419216
+    m_Localized: 是男性的尖叫Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419217
+    m_Localized: 我不知道你在说什么，新来的。<br>但我听护林员说，最近很多露营者涌向那片区域，因为那里失踪了三个孩子
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419218
+    m_Localized: 孩子们在那个地方失踪了？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419219
+    m_Localized: 大约一个月前。<br>他们和家人一起徒步旅行，然后偏离了小道，就消失了。从那以后就再没有他们的踪迹。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419220
+    m_Localized: 这和露营者有什么关系呢？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419221
+    m_Localized: 嗯，人们开始传播谣言说那个区域可能受到某些“实体”的闹鬼。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419222
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419223
+    m_Localized: 那些孩子发生了什么？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419224
+    m_Localized: 我们不知道，他们的父母说有口哨声把他们引离了小径，简直令人难以置信。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419225
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419226
+    m_Localized: 人们开始传播谣言说那个区域可能受到某些“实体”的闹鬼。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419227
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419228
+    m_Localized: 我知道，这很疯狂。<br>你会以为这些谣言会吓跑人们，但似乎事实正好相反。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419229
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419230
+    m_Localized: 有时候，我只希望这些都是真的
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419231
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419232
+    m_Localized: 嗯.. 至少现在你知道为什么米奇不得不“紧急”指派人员到11号瞭望塔了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419233
+    m_Localized: 这令人不安Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419234
+    m_Localized: 新来的？<br>我希望你不要相信这些谣言，对吧？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419235
+    m_Localized: 不Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419236
+    m_Localized: 当然不相信Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419237
+    m_Localized: 很高兴能提供帮助Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419238
+    m_Localized: 不错，无论如何谢谢你保持警惕。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419239
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419240
+    m_Localized: 我得联系有关部门，所以他们可以在第一时间处理这件骚乱，我们再也无法容忍这些混蛋了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419241
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419242
+    m_Localized: 如果他们找到他们，我会亲自确保他们永远不许再踏入这片森林
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419243
+    m_Localized: 同意Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419244
+    m_Localized: 保重，新来的。结束。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419245
+    m_Localized: 你也是。结束。Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419246
+    m_Localized: 随时告知我最新情况
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419247
+    m_Localized: 收到。结束。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419248
+    m_Localized: 结束。Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419249
+    m_Localized: 新来的，你在吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419250
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419251
+    m_Localized: '[nomarkup][STATIC][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419252
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419253
+    m_Localized: 新来的，你收到吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419254
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419255
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419256
+    m_Localized: 什么事？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419257
+    m_Localized: 康纳？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419258
+    m_Localized: '*哈欠*<br>刚才已经向有关部门报告了'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419259
+    m_Localized: 干得好Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419260
+    m_Localized: 他们说了什么？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419261
+    m_Localized: 别担心，森林服务机构明天一早会处理的
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419262
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419263
+    m_Localized: 这让人松了一口气Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419264
+    m_Localized: 希望他们能找到他们并让他们好好反省一下Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613184
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613185
+    m_Localized: '*哈欠* 从这里我会继续关注情况，你要继续保持警惕以防今后出现这样的烟雾'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613186
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613187
+    m_Localized: 顺便说一下，我这里没有看到你的名字，你今晚汇报过了吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613188
+    m_Localized: 我正要去报到Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613189
+    m_Localized: 我忘了Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613190
+    m_Localized: 这是我选择的责任Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613191
+    m_Localized: 说到责任，我这里没有看到你的名字，你今晚汇报过了吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613192
+    m_Localized: 我正要去报到Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613193
+    m_Localized: 我忘了Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613194
+    m_Localized: 你最好赶紧去报到，米奇今天似乎心情不太好
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613195
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613196
+    m_Localized: 收到Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613197
+    m_Localized: '*哈欠*<br>告诉你吧，我想我要去睡了'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613198
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613199
+    m_Localized: 我知道这是艰难的一天，但你在那里做得非常出色
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613200
+    m_Localized: 谢谢你，康纳Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613201
+    m_Localized: 我的荣幸Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613202
+    m_Localized: 我真的很累Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613203
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613204
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613205
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613206
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613207
+    m_Localized: '*哈欠*<br>12号瞭望塔签退，结束。'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613208
+    m_Localized: '[退出] 晚安，康纳Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613209
+    m_Localized: '[退出] 结束。Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613210
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613211
+    m_Localized: 什么事？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613212
+    m_Localized: 康纳？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613213
+    m_Localized: '*哈欠*<br>刚才已经向有关部门报告了'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613214
+    m_Localized: 干得好Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613215
+    m_Localized: 他们说了什么？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613216
+    m_Localized: 别担心，森林服务机构明天一早会处理的
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613217
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613218
+    m_Localized: 这让人宽心Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613219
+    m_Localized: 希望他们能找到他们并让他们好好反省一下Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613220
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613221
+    m_Localized: '*哈欠*<br>告诉你吧，我想我要去睡了'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613222
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613223
+    m_Localized: 我知道这是艰难的一天，但你在那里做得非常出色
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613224
+    m_Localized: 谢谢你，康纳Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613225
+    m_Localized: 晚安Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613226
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613227
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613228
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613229
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613230
+    m_Localized: '*哈欠*<br>12号瞭望塔签退，结束。'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613231
+    m_Localized: '[退出] 晚安，康纳Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613232
+    m_Localized: '[退出] 结束。Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613233
+    m_Localized: '[nomarkup][STATIC][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613234
+    m_Localized: 康纳，收到请回复？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613235
+    m_Localized: 醒醒Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613236
+    m_Localized: '[nomarkup][STATIC][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613237
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613238
+    m_Localized: '[nomarkup][STATIC][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613239
+    m_Localized: 收到吗？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613240
+    m_Localized: 我需要跟你说话，很紧急Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613241
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613242
+    m_Localized: 你好？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613243
+    m_Localized: 你在吗？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613244
+    m_Localized: 你知道现在是什么时间吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613245
+    m_Localized: 我门外有东西Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613246
+    m_Localized: 这不能等到早上再说吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613247
+    m_Localized: '[提到头骨]Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613248
+    m_Localized: 这地方有些怪异Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613249
+    m_Localized: 现在开始你听起来就像马利了，是什么事？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613250
+    m_Localized: '[提到头骨]Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613251
+    m_Localized: '*叹气*<br>告诉你吧，新来的-<br>最好别去理会这些孩子的胡闹，我怀疑这就是马利厌烦的原因。'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613252
+    m_Localized: 我觉得这不是孩子在胡闹Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613253
+    m_Localized: 如果这不是恶作剧呢？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613254
+    m_Localized: 这些孩子的恶作剧可以很有创意的。也许他们觉得吓唬你很有趣。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613255
+    m_Localized: 这感觉像某种真正的仪式Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613256
+    m_Localized: 这很严重。你不明白，对吗？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613257
+    m_Localized: 我们不要想得太多，新来的。<br>我们在荒无人烟的地方。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613258
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613259
+    m_Localized: 好的，我们这样做。我明天会派人过来看看你
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613260
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613261
+    m_Localized: 目前，只要锁好你的门，深呼吸，然后试着休息一下。在黑暗中我们无能为力。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613262
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613263
+    m_Localized: 很快就会天亮的。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613264
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613265
+    m_Localized: '*哈欠*试着睡会吧，杰克。<br>结束。'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613266
+    m_Localized: ^exit+...Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613267
+    m_Localized: ^exit+我打扰你了很抱歉Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613268
+    m_Localized: ^exit+晚安，康纳Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613269
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613270
+    m_Localized: 你刚刚把我吓了一跳Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613271
+    m_Localized: 我理解，孤独会让思维产生错觉。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613272
+    m_Localized: 你叫什么名字？Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613273
+    m_Localized: 名字会产生误导。<br>叫我赛拉斯。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613274
+    m_Localized: 你是谁？Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613275
+    m_Localized: 不用惊慌。<br>..我是个工作人员，刚在那边的无线电塔做了些例行维护。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613276
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613277
+    m_Localized: 想过来跟大家都在谈论的新人打个招呼
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613278
+    m_Localized: 很高兴见到你Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613279
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613280
+    m_Localized: 那么，你通常这个时候工作吗？Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613281
+    m_Localized: 你通常这个时候工作吗？Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613282
+    m_Localized: 你在这里做什么？Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613283
+    m_Localized: 不用惊慌。<br>..我是个工作人员，刚在那边的无线电塔做了些例行维护。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613284
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613285
+    m_Localized: 想过来跟大家都在谈论的新人打个招呼
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613286
+    m_Localized: 很高兴见到你Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613287
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613288
+    m_Localized: 那么，你通常这个时候工作吗？Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613289
+    m_Localized: 你通常这个时候工作吗？Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613290
+    m_Localized: 你是谁？Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613291
+    m_Localized: 不用惊慌。<br>..我是个工作人员，刚在那边的无线电塔做了些例行维护。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613292
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613293
+    m_Localized: 想过来跟大家都在谈论的新人打个招呼
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613294
+    m_Localized: 很高兴见到你Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613295
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613296
+    m_Localized: 那么，你通常这个时候工作吗？Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613297
+    m_Localized: 你通常这个时候工作吗？Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613298
+    m_Localized: 你在这里做什么？Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613299
+    m_Localized: 不用惊慌。<br>..我是个工作人员，刚在那边的无线电塔做了些例行维护。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613300
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613301
+    m_Localized: 想过来跟大家都在谈论的新人打个招呼
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613302
+    m_Localized: 很高兴见到你Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613303
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613304
+    m_Localized: 那么，你通常这个时候工作吗？Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613305
+    m_Localized: 你通常这个时候工作吗？Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613306
+    m_Localized: 你是谁？Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613307
+    m_Localized: 不用惊慌。<br>..我是个工作人员，刚在那边的无线电塔做了些例行维护。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613308
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613309
+    m_Localized: 想过来跟大家都在谈论的新人打个招呼
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613310
+    m_Localized: 你叫什么名字？Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613311
+    m_Localized: 名字会产生误导。<br>叫我赛拉斯。Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613312
+    m_Localized: 很高兴见到你Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613313
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613314
+    m_Localized: 那么，你通常这个时候工作吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613315
+    m_Localized: 你通常这个时候工作吗？Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613316
+    m_Localized: 你在这里做什么？Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613317
+    m_Localized: 不用惊慌。<br>..我是个工作人员，刚在那边的无线电塔做了些例行维护。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613318
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613319
+    m_Localized: 想过来跟大家都在谈论的新人打个招呼
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613320
+    m_Localized: 你叫什么名字？Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613321
+    m_Localized: 名字会产生误导。<br>叫我赛拉斯。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613322
+    m_Localized: 很高兴见到你Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613323
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613324
+    m_Localized: 那么，你通常这个时候工作吗？Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613325
+    m_Localized: 你通常这个时候工作吗？Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613326
+    m_Localized: ..每个周日。就是试图保持通信线路畅通。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613327
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613328
+    m_Localized: 我们必须确保正确的信息传递到正确的地方，你认同吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613329
+    m_Localized: 对，我们依赖有关火警发现的信息Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613330
+    m_Localized: 我同意，这个季节火险很高Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613331
+    m_Localized: 绝对正确。<br>但有些火是注定要燃烧的，任何预防措施都无法阻止。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613332
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613333
+    m_Localized: 你的意思是什么？Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613334
+    m_Localized: 大自然有自己的计划。有些事情无论我们如何努力都无法控制。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613335
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613336
+    m_Localized: 有时候，灾难只是另一种净化形式。一种大地自我净化的方式。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613337
+    m_Localized: 我现在应该回塔了Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613338
+    m_Localized: 时间不早了Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613339
+    m_Localized: 回头见，赛拉斯？Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613340
+    m_Localized: 晚安，杰克。<br>希望你睡个好觉。但记住......
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613341
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613342
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613343
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613344
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613345
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613346
+    m_Localized: 好奇心会引领你进入不想去的地方。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613347
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613348
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613349
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613350
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613351
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613352
+    m_Localized: 再见，杰克。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613353
+    m_Localized: ^退出+...Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613354
+    m_Localized: 我的天,你在里面待了那么久
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613355
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613356
+    m_Localized: 我敲了几个小时的门了，他们让我过来看看你。<br>伙计，你在忙什么呢？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613357
+    m_Localized: 我在帮一个迷路的远足者Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613358
+    m_Localized: 这个时候？<br>上帝保佑。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613359
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613360
+    m_Localized: 不管怎样，你的塔楼物资在这里，只是一些常规必需品。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613361
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613362
+    m_Localized: 只是在完成报告Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613363
+    m_Localized: 别担心，伙计。<br>你的塔楼物资在这里，只是一些常规必需品。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613364
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613365
+    m_Localized: 没有什么特别的Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613366
+    m_Localized: 不管怎样，你的塔楼物资在这里，只是一些常规必需品。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613367
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613368
+    m_Localized: 拿好<br>再拿一秒钟我感觉我就要晕倒了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613369
+    m_Localized: ^拿到供应品+Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613370
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613371
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613372
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613373
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613374
+    m_Localized: 你昨晚在那里做什么？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613375
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613376
+    m_Localized: 什么意思？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613377
+    m_Localized: 北方，你为什么在那里？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613378
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613379
+    m_Localized: 我建议你别在那里胡闹
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613380
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613381
+    m_Localized: 那里的事情可不太干净
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613382
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613383
+    m_Localized: 我被要求检查一个营火烟雾Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613384
+    m_Localized: 哦，主保佑..
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613385
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613386
+    m_Localized: 那里的事情可不太干净
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613387
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613388
+    m_Localized: 山猫和熊......
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613389
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613390
+    m_Localized: 你在那儿要小心，那片树林不正常，里面有些东西只想撕咬你。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613391
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613392
+    m_Localized: 更不用说如果出了什么事你会距离救援很远很远。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613393
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613394
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613395
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613396
+    m_Localized: 我这里有足够的事情让我忙Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613397
+    m_Localized: 没错，这是个繁忙的工作
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613398
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613399
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613400
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613401
+    m_Localized: 我听说你最近有点焦虑。<br>一切还好吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613402
+    m_Localized: 只是还在适应新的环境Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613403
+    m_Localized: 就是这种精神！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613404
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613405
+    m_Localized: 你昨天去北方远足是否注意到什么异常之处？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613406
+    m_Localized: ^提到头骨+Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613407
+    m_Localized: ^提到头骨+Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613408
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613409
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613410
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613411
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613412
+    m_Localized: 哦，主保佑..
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613413
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613414
+    m_Localized: 你在清理它之前拍了照片吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613415
+    m_Localized: 没有Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613416
+    m_Localized: 我没想到Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613417
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613418
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613419
+    m_Localized: 你知道最好别纠结在这些事情上，伙计。<br>而且没有证据我们什么也做不了。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613420
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613421
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613422
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613423
+    m_Localized: 不管怎样，时间不早了，我得走了。注意保持警惕。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613424
+    m_Localized: 谢谢你的物资Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613425
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613426
+    m_Localized: 你现在收到吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613427
+    m_Localized: 我在这里Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613428
+    m_Localized: 我是杰克Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613429
+    m_Localized: 收到得很清楚Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613430
+    m_Localized: '*叹气* 终于，我一直试图联系你好一会儿了。你在哪儿？'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613431
+    m_Localized: 下去拿柴火Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613432
+    m_Localized: 拿一点柴火用不了很长时间。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613433
+    m_Localized: 遇到无线电塔工作人员Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613434
+    m_Localized: 楼下遇到了赛拉斯Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613435
+    m_Localized: 遇到谁了？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613436
+    m_Localized: 正在维护附近无线电塔的那个人Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613437
+    m_Localized: 附近无线电塔的工作人员Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613438
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613439
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613440
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613441
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613442
+    m_Localized: '*嘲笑* 这跟昨天有关？'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613443
+    m_Localized: 什么？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613444
+    m_Localized: 什么意思？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613445
+    m_Localized: 你是不是想捉弄我？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613446
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613447
+    m_Localized: 你的意思是什么？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613448
+    m_Localized: 那座无线电塔很久以前就停用了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613449
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613450
+    m_Localized: 多年前由于雷击损坏系统，维修成本太高而关闭了。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613451
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613452
+    m_Localized: 维修日期被推迟到下一次大型资金到位，根据米奇所说要等很久。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613453
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613454
+    m_Localized: 那我刚才跟谁说话了？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613455
+    m_Localized: 听着，如果你说的属实，可能只是其他恶作剧者在跟你开玩笑。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613456
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613457
+    m_Localized: 人们有时候很奇怪。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613458
+    m_Localized: 你说的对，最好不理会Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613459
+    m_Localized: 然而，根据公园指南，伪装成工作人员是严格禁止的。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613460
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613461
+    m_Localized: 我不认为他只是一个远足者Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613462
+    m_Localized: 你想说什么？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613463
+    m_Localized: 他知道我的名字Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613464
+    m_Localized: 知道你的名字？<br>你认为他在偷听？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613465
+    m_Localized: 可能Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613466
+    m_Localized: 无论如何，根据公园指南，伪装成工作人员是严格禁止的。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613467
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613468
+    m_Localized: 我不确定Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613469
+    m_Localized: 无论如何，根据公园指南，伪装成工作人员是严格禁止的。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613470
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613471
+    m_Localized: 我不知道Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613472
+    m_Localized: 无论如何，根据公园指南，伪装成工作人员是严格禁止的。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613473
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613474
+    m_Localized: 他知道我的名字Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613475
+    m_Localized: 知道你的名字？<br>你认为他在偷听？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613476
+    m_Localized: 可能Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613477
+    m_Localized: 无论如何，根据公园指南，伪装成工作人员是严格禁止的。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613478
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613479
+    m_Localized: 我不确定Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613480
+    m_Localized: 无论如何，根据公园指南，伪装成工作人员是严格禁止的。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613481
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613482
+    m_Localized: 我不知道Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613483
+    m_Localized: 无论如何，根据公园指南，伪装成工作人员是严格禁止的。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613484
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613485
+    m_Localized: 下次你看到他，获取他的信息或拍张照片。<br>我们需要弄清楚这件事。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613486
+    m_Localized: 好的Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613487
+    m_Localized: 我会的Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613488
+    m_Localized: 另外，我看到你已经汇报过了。<br>我想我要去睡了。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613489
+    m_Localized: 晚安，康纳Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613490
+    m_Localized: 我也是Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613491
+    m_Localized: 12号塔，签退。结束。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613492
+    m_Localized: ^退出+ ...Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613493
+    m_Localized: ^退出+ 晚安。结束。Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613494
+    m_Localized: 我看到你的塔上冒烟，不要告诉我你不在那里
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613495
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613496
+    m_Localized: 新来的...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613497
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613498
+    m_Localized: 你在吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613499
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613500
+    m_Localized: 你好？里面有人吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613501
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613502
+    m_Localized: 我... 我需要帮助
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613503
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613504
+    m_Localized: 请回答，有人吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613505
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613506
+    m_Localized: 你好？<br>有人听到我说话吗？<br>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613507
+    m_Localized: 这里是11号塔的杰克Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613508
+    m_Localized: 我收到得很清楚Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613509
+    m_Localized: 你是谁？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613510
+    m_Localized: 哦，太好了...... 我迷路了，我......我真的开始害怕了。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613511
+    m_Localized: 发生什么事了？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613512
+    m_Localized: 深呼吸Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613513
+    m_Localized: 好的... 好的...*深呼吸*
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613514
+    m_Localized: 发生什么事了？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613515
+    m_Localized: 情况是什么？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613516
+    m_Localized: 我...... 我甚至不知道该从哪里开始。我出去探索这片区域然后忘了时间。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613517
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613518
+    m_Localized: 现在天黑了，我记不清回我的卡车的路了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613519
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613520
+    m_Localized: 我想... 我想我迷路了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613521
+    m_Localized: 你能描述下你的穿着吗？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613522
+    m_Localized: 我穿着红色夹克，迷彩裤子，背着一个绿色背包。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613523
+    m_Localized: 你带了什么装备？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613524
+    m_Localized: 我有手电筒、指南针、充好电的双向无线电、信号枪，还有一些露营装备
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613525
+    m_Localized: 你目前的位置是什么？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613526
+    m_Localized: 你目前的位置是什么？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613527
+    m_Localized: 你目前的位置是什么？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613528
+    m_Localized: 你带了什么装备？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613529
+    m_Localized: 我有手电筒、指南针、充好电的双向无线电、信号枪，还有一些露营装备
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613530
+    m_Localized: 你能描述下你的穿着吗？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613531
+    m_Localized: 我穿着红色夹克，迷彩裤子，背着一个绿色背包。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613532
+    m_Localized: 你目前的位置是什么？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613533
+    m_Localized: 你目前的位置是什么？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613534
+    m_Localized: 我......我在树林中间，在这条被树木包围的小径上。夜晚看起来一切都不一样了。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613535
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613536
+    m_Localized: 我想发射几枪信号弹引起别人的注意，但还没人过来。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613537
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613538
+    m_Localized: 它只是照亮了树木，让一切看起来更可怕了。我只想找到出去的路。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613539
+    m_Localized: 你能描述下周围环境吗？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613540
+    m_Localized: 我被树木包围，我记得之前经过一个小溪
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613541
+    m_Localized: 你目前面朝什么方向？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613542
+    m_Localized: 我现在向西走，因为我记得来这的路是向东的
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613543
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613544
+    m_Localized: 你记得任何地标吗？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613545
+    m_Localized: 我记得之前经过一个小溪
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613546
+    m_Localized: 你目前面朝什么方向？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613547
+    m_Localized: 我现在向西走，因为我记得来这的路是向东的
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613548
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613549
+    m_Localized: 你目前面朝什么方向？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613550
+    m_Localized: 我现在向西走，因为我记得走的是向东方向
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613551
+    m_Localized: 你记得任何地标吗？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613552
+    m_Localized: 我记得之前经过一个小溪
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613553
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613554
+    m_Localized: 哦，谢天谢地...... 我看到了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613555
+    m_Localized: 看到什么了？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613556
+    m_Localized: 是什么？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613557
+    m_Localized: 我现在在一个小径交叉口，但记不清应该走右边小径还是左边才能回到小径起点？<br>你能帮帮我吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613558
+    m_Localized: 走右边小径Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613559
+    m_Localized: 说实话，我之前怀疑应该走左边，但既然你这么说的话，就走右边吧！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613560
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613561
+    m_Localized: 走左边小径Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613562
+    m_Localized: 哈哈！我就知道！我觉得这个地方看起来很熟悉
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613563
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613564
+    m_Localized: ^exit+ 让我查看地图然后回复你Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613565
+    m_Localized: 如果没有你的帮助，我自己无法做出这个决定。谢谢你引导我度过这个难关！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613566
+    m_Localized: 不客气Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613567
+    m_Localized: 在黑暗中作决定确实很有挑战性Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613568
+    m_Localized: 希望你平安回到小径起点Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613569
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613570
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613571
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613572
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613573
+    m_Localized: 我就在这里
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613574
+    m_Localized: 什么？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613575
+    m_Localized: 你的意思是什么？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613576
+    m_Localized: 我听到了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613577
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613578
+    m_Localized: 我听到你的哨声
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613579
+    m_Localized: 那不是我Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613580
+    m_Localized: 我现在在我的瞭望塔里Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613581
+    m_Localized: 什么？我看见你在我右边的树丛中
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613582
+    m_Localized: 你确定吗？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613583
+    m_Localized: 那不是我Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613584
+    m_Localized: 现在你把我吓坏了，塔里的家伙
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613585
+    m_Localized: 就待在你所在的位置Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613586
+    m_Localized: 快跑Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613587
+    m_Localized: 它看起来像什么？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613588
+    m_Localized: 你好？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613589
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613590
+    m_Localized: 你还在吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613591
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613592
+    m_Localized: 这两条小径看起来非常相似
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613593
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613594
+    m_Localized: 我很担心犯错，走得離道路更远。请帮帮我。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613595
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613596
+    m_Localized: 我现在在一个小径交叉口，但记不清应该走右边小径还是左边才能回到小径起点？<br>你能帮帮我吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613597
+    m_Localized: 走右边小径Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613598
+    m_Localized: 说实话，我之前怀疑应该走左边，但既然你这么说的话，就走右边吧！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613599
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613600
+    m_Localized: 走左边小径Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613601
+    m_Localized: 啊哈！我就知道！我记得它看着很熟悉
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613602
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613603
+    m_Localized: ^exit+ 让我查看地图然后回复你Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613604
+    m_Localized: 如果没有你的帮助，我自己决定不了。谢谢你引导我走过这段路！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613605
+    m_Localized: 不用谢Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613606
+    m_Localized: 在黑暗中作决定确实具有挑战性Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613607
+    m_Localized: 希望你平安回到小径起点Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613608
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613609
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613610
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613611
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613612
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613613
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613614
+    m_Localized: 我就在这里
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807488
+    m_Localized: 什么？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807489
+    m_Localized: 你的意思是什么？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807490
+    m_Localized: 我听到了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807491
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807492
+    m_Localized: 我听到你的口哨声
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807493
+    m_Localized: 不是我Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807494
+    m_Localized: 我现在在我的瞭望塔里Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807495
+    m_Localized: 什么？我看见你在我右边的树丛中
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807496
+    m_Localized: 你确定吗？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807497
+    m_Localized: 不是我Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807498
+    m_Localized: 你现在吓到我了，塔里的家伙
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807499
+    m_Localized: 就待在你所在的位置Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807500
+    m_Localized: 快跑Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807501
+    m_Localized: 它看起来像什么Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807502
+    m_Localized: 新来的，你有时间吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807503
+    m_Localized: 当然Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807504
+    m_Localized: 我在听Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807505
+    m_Localized: 怎么了？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807506
+    m_Localized: 好消息，刚刚总部说我们的电脑有新的系统更新。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807507
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807508
+    m_Localized: 米奇让我告诉你，他们说这是个重要的安全更新。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807509
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807510
+    m_Localized: 再也不会有偷窥的人，我猜。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807511
+    m_Localized: ^EXIT+ 谢谢通知。Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807512
+    m_Localized: 我该如何更新电脑？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807513
+    m_Localized: 它是关于什么的？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807514
+    m_Localized: 他们说已经优化了报告软件，改进了通信系统，以及一些非常需要的安全补丁。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807515
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807516
+    m_Localized: 但如果你问我，在我看来一切还是原样
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807517
+    m_Localized: 我该如何更新电脑？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807518
+    m_Localized: 老实说，所有这些新技术...真的不是我的强项
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807519
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807520
+    m_Localized: 我敢说，有朝一日这些电脑可能会取代我们所有人的工作
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807521
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807522
+    m_Localized: 不管怎样，目前使用控制台运行新的系统更新。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807523
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807524
+    m_Localized: 像你这样的年轻人肯定能搞定的
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807525
+    m_Localized: ^EXIT+ 谢谢，我明白了。Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807526
+    m_Localized: ^EXIT+ 谢谢通知。Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807527
+    m_Localized: ^EXIT+ 收到。Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807528
+    m_Localized: ^静态噪音+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807529
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807530
+    m_Localized: 我该如何更新电脑？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807531
+    m_Localized: '*叹气* 又来了一个'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807532
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807533
+    m_Localized: 我知道现在很晚了，但你会想看看这个的，杰克
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807534
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807535
+    m_Localized: '*叹气*'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807536
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807537
+    m_Localized: 杰克？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807538
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807539
+    m_Localized: 杰克？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807540
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807541
+    m_Localized: 我需要你醒过来
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807542
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807543
+    m_Localized: 你收到吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807544
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807545
+    m_Localized: 杰克，你收到吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807546
+    m_Localized: 我在这，康纳Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807547
+    m_Localized: 你怎么还醒着Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807548
+    m_Localized: 好吧，我直接说了- 我现在没有精力处理这个
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807549
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807550
+    m_Localized: 发生什么事了？Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807551
+    m_Localized: 我在这里拼命工作，修理那台老掉牙的发电机
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807552
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807553
+    m_Localized: 然后我看到了这个..
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807554
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807555
+    m_Localized: 我看到西边又有烟雾，看起来又有个露营者。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807556
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807557
+    m_Localized: 似乎是在你的区域，你那边能看到露营地吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807558
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807559
+    m_Localized: ^退出+让我看看Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807560
+    m_Localized: 我看到西边又有烟雾，看起来又有个露营者。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807561
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807562
+    m_Localized: 似乎是在你的区域，你那边能看到露营地吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807563
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807564
+    m_Localized: ^退出+让我看看Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807565
+    m_Localized: '[nomarkup][STATIC][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807566
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807567
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807568
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807569
+    m_Localized: 你知道吗......
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807570
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807571
+    m_Localized: 我现在没心情应付这种破事。就让你来处理这个吧。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807572
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807573
+    m_Localized: 如果他们这次不跑掉，拍下他们的照片和身份证明。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807574
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807575
+    m_Localized: 如果事情变得更糟，不要犹豫直接打电话给总部求助。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807576
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807577
+    m_Localized: 明天早上更新我。<br>我要休息一下。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807578
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807579
+    m_Localized: '[nomarkup][STATIC][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807580
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807581
+    m_Localized: 你好
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807582
+    m_Localized: 嗨
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807583
+    m_Localized: 怎么了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807584
+    m_Localized: 没什么
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807585
+    m_Localized: 我的天啊！你吓到我了，我还以为你是他们中的一个-
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807586
+    m_Localized: 是你吓到我了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807587
+    m_Localized: 他们中的一个是什么意思？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807588
+    m_Localized: 你的意思是什么？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807589
+    m_Localized: 上帝保佑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807590
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807591
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807592
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807593
+    m_Localized: 不管怎样，能让我看看你的许可证吗
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807594
+    m_Localized: 哦，我不是露营者
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807595
+    m_Localized: 你是比利对吧？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807596
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807597
+    m_Localized: 我是新调来的瞭望员
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807598
+    m_Localized: 我被告知要在这里报到
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807599
+    m_Localized: 为什么？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807600
+    m_Localized: 我是新调来的瞭望员
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807601
+    m_Localized: 没错吧？我不知道我们这个季节还在招聘
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807602
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807603
+    m_Localized: 等一下，让我检查一下。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807604
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807605
+    m_Localized: 好的伙计，你可以走了，你被指派到11号消防瞭望塔
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807606
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807607
+    m_Localized: 对不起刚才弄错了，我本以为这个塔在这个季度不会有人值守的，但这里是你的钥匙
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807608
+    m_Localized: ^拿到钥匙+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807609
+    m_Localized: 让我为你打开小径门
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807610
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807611
+    m_Localized: 由于你这么晚才到达，你可能还需要这盏手电筒来走完漫长的路程到你的瞭望塔
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807612
+    m_Localized: 谢谢你，比利
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807613
+    m_Localized: 我想我可能会需要一个
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807614
+    m_Localized: 你小心，拿去吧
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807615
+    m_Localized: ^拿手电筒+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807616
+    m_Localized: 欢迎来到铁树林，伙计
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807617
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807618
+    m_Localized: 现在就业务而言，当你到达你的瞭望塔时，一定要从你的系统发出第一次天气报告，这样我们就知道你已经安全打卡了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807619
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807620
+    m_Localized: 如果有需要，你可以在上岗期间联系塔12，他是个友好的家伙
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807621
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807622
+    m_Localized: 他将是你在紧急情况下的最近联系人
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807623
+    m_Localized: 谢谢你，比利
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807624
+    m_Localized: 祝你有美好的一天
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807625
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807626
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807627
+    m_Localized: 嘿
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807628
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807629
+    m_Localized: 一点建议......<br>不要走到你的塔以北半英里以外的地方
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807630
+    m_Localized: 明白了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807631
+    m_Localized: 为什么？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807632
+    m_Localized: 那边的树林很危险，伙计
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807633
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807634
+    m_Localized: 山猫和熊......
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807635
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807636
+    m_Localized: 很糟糕
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807637
+    m_Localized: 明白了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807638
+    m_Localized: 回头见
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

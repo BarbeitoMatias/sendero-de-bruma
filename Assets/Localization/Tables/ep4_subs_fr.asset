@@ -1,0 +1,535 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: ep4_subs_fr
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: fr
+  m_SharedData: {fileID: 11400000, guid: 6c9dae80f62cf4c46a84993bb9e95800, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 10219837092134912
+    m_Localized: Il m’a juste regardé
+    m_Metadata:
+      m_Items: []
+  - m_Id: 374128377856
+    m_Localized: J'ai oublié de fermer la porte
+    m_Metadata:
+      m_Items: []
+  - m_Id: 442122240000
+    m_Localized: Je ne pouvais pas conduire avec la porte grande ouverte
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7658642220908544
+    m_Localized: Je devais aller aux toilettes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8022600396177408
+    m_Localized: J'en ai mis à côté
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8022731820498944
+    m_Localized: J'avais terminé
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10197671332151296
+    m_Localized: J'étais dans la mauvaise cabine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10216513429176320
+    m_Localized: J'étais affamé, Je devais aller chercher à manger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10216570362658816
+    m_Localized: J'ai raté le restaurant
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10231456908050432
+    m_Localized: Je vivais une vie très solitaire
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10231515070464000
+    m_Localized: Ça m'aide à calmer mon esprit, à oublier les mauvais souvenirs
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10611499027005440
+    m_Localized: J'ai laissé mon sac dehors
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10623370257891328
+    m_Localized: J'aurais dû me calmer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10623412012187648
+    m_Localized: 'Je n''étais pas très fier de ma conduite '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11615997648306176
+    m_Localized: J'ai vu le restaurant dont parlait Kayla
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11650353238507520
+    m_Localized: Je devais toujours aller aux toilettes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11661798189694976
+    m_Localized: J'ai d'abord passé le sentier en voiture
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11661901776420864
+    m_Localized: J'ai dû revenir en voiture jusqu'au sentier
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13077167496364032
+    m_Localized: Au début, j'avais laissé mon sac dans le camping-car
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13077400783552512
+    m_Localized: J'ai dû aller le chercher
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14234522909016064
+    m_Localized: La porte des toilettes était étrangement coinçée
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17053720609685504
+    m_Localized: Au début, J'avais oublié d'allumer le générateur
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19625059145089024
+    m_Localized: Il commençait à faire froid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20785406795186176
+    m_Localized: Je devais faire un rapport pour ce soir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22209774628765696
+    m_Localized: La température était
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24315145992404992
+    m_Localized: Je fermais toujours les volets avant d'aller me coucher
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24315646616141824
+    m_Localized: Je m'assurais toujours que la porte soit vérouillée avant de me coucher
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24317831852720128
+    m_Localized: J'avais besoin d'essence
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24318422557523968
+    m_Localized: J'avais besoin de l'allumer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24319108158455808
+    m_Localized: Il n'y avait pas de bois
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25112887446601728
+    m_Localized: Quelque chose n'avait pas l'air normal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31938571432017920
+    m_Localized: J'ai toujours adoré le grand air
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31939175210467328
+    m_Localized: être entouré par la nature me rendait heureux
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31945947098824704
+    m_Localized: J'avais l'impression d'être chez moi dans les bois
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31946109238034432
+    m_Localized: c'est magnifique
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32017960828059648
+    m_Localized: Une fois que tu es en haut de la tour, ton travail est de repérer des feux ou quoi que ce soit d'anormal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35154797955514368
+    m_Localized: Connor était sur la ligne radio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35168512763363328
+    m_Localized: Je me suis rendu compte que ma nouvelle tour à incendie n'avait pas de réseau
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35862664484356096
+    m_Localized: Je me suis dit qu'il me faudrait un certain temps avant de pouvoir manger de nouveau un tel repas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35882630004736000
+    m_Localized: J'ai toujours eu cette habitude d'aller aux toilettes avant de manger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35883498569596928
+    m_Localized: J'avais vraiment besoin d'aller aux toilettes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35947912379367424
+    m_Localized: C'est juste toi, le vent et le temps qui passe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35947994088603648
+    m_Localized: La fumée était blanche, donc c'était un feu de camp
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37404641113800704
+    m_Localized: J'ai laissé le répulsif à ours
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37772570758086656
+    m_Localized: Je devais l'éteindre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39504334782332928
+    m_Localized: Il faisait noir et je voulais rentrer, mais je devais aller vérifier la fumée
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39514091916230656
+    m_Localized: Je devais aller chercher de l'eau pour l'éteindre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39922990322417664
+    m_Localized: Je devais faire un rapport à Connor au sujet du campement abandonné
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40619575280795648
+    m_Localized: A ce moment-là, j'étais affamé
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40619611293089792
+    m_Localized: Je devais aller chercher tous les ingrédients nécessaires pour la recette de Kayla
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40623594069950464
+    m_Localized: Je n'étais pas sûr que je devais en mettre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40623722864443392
+    m_Localized: Je devais revérifier la liste des ingrédients
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40625425332436992
+    m_Localized: En effet, j'avais faim mais je devais d'abord faire mon rapport à Connor à propos du campement
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40626086488965120
+    m_Localized: J'avais l'impression qu'il manquait quelque chose
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40626164322664448
+    m_Localized: J'aurais dû lire attentivement la recette dès le début
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40940936100446208
+    m_Localized: Je me rappelle seulement de l'odeur de fromage frais qui grésillait
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40945929813622784
+    m_Localized: Je devais faire un rapport à Connor à propos du campement
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40945993529294848
+    m_Localized: J'avais trop faim pour aller me coucher sans manger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40946103914987520
+    m_Localized: Il commençait à faire froid, j'ai allumé le réchaud
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40946174630952960
+    m_Localized: Je devais toujours faire un rapport pour la nuit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40950323640664064
+    m_Localized: J'aimais manger dans mon lit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40967089280385024
+    m_Localized: J'étais déjà repu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40971622291210240
+    m_Localized: J'aurais pu le conserver dans le frigo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40972945250189312
+    m_Localized: Je n'arrêtais pas de vérifier le four, mais ça cuisait toujours
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40973221172477952
+    m_Localized: Je me disais que j'allais faire le rapport de la journée en attendant
+    m_Metadata:
+      m_Items: []
+  - m_Id: 42449876776779776
+    m_Localized: J'ai été reveillé par une sensation étrange qui m'a obligé à ouvrir les yeux
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45408296693792768
+    m_Localized: Je sentais la faible odeur d'un feu de bois
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45408497957470208
+    m_Localized: J'ai suivi la piste qui me menait à la fumée
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45764117948661760
+    m_Localized: Je devais parler à Connor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47226692775313408
+    m_Localized: Connor n'avait pas de sens
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47226776405540864
+    m_Localized: Mais il n'y a pas grand chose d'autre que j'aurais pu faire dans le noir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47231257998393344
+    m_Localized: Je ne savais pas trop quoi faire à ce moment-là
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47231511401463808
+    m_Localized: La seule chose logique qui me venait à l'esprit était de contacter Connor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47232161392754688
+    m_Localized: Je me sentais observé
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47232188701868032
+    m_Localized: Je sentais une présence à l'exterieur
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48663589716361216
+    m_Localized: Je passais mes journées à effectuer de la simple maintenance à l'intérieur et autour de la tour
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48663664102342656
+    m_Localized: ou à observer la densité des arbres tout autour de moi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48663752790900736
+    m_Localized: Ma paranoia à propos de ces bois ne faisait que grandir depuis la nuit dernière, ce qui m'a poussé à redoubler de vigilance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 49717499856027648
+    m_Localized: 'Je ne me sentais pas à l''aise de tourner le dos à une porte grande ouverte '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 49717625337020416
+    m_Localized: Ma paranoia me poussa à fermer la porte avant de m'asseoir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52581773968277504
+    m_Localized: La nourriture était froide
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53670533128650752
+    m_Localized: Ce type dégageait de mauvaises ondes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53689747222691840
+    m_Localized: Je devais faire mon rapport pour la nuit avant de me préparer à aller me coucher
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53689825647788032
+    m_Localized: 'J''avais trop faim '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54736120449728512
+    m_Localized: J'avais terminé
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54749737215721472
+    m_Localized: Connor était sur la ligne
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54750941706584064
+    m_Localized: La nourriture chauffait encore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54760897197506560
+    m_Localized: Je n'étais pas sûr d'avoir rentré la bonne condition météo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55897717654290432
+    m_Localized: Le générateur était à court d'essence
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56158867205783552
+    m_Localized: J'ai été trempé à cause de la pluie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56159098739752960
+    m_Localized: Le courant était coupé
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56281623717085184
+    m_Localized: Cette nuit là, il y avait quelque chose de très étrange
+    m_Metadata:
+      m_Items: []
+  - m_Id: 57357879623680000
+    m_Localized: Je ne me sentais pas en sécurité en descendant les escaliers
+    m_Metadata:
+      m_Items: []
+  - m_Id: 57365163267457024
+    m_Localized: Je ne savais pas quoi faire
+    m_Metadata:
+      m_Items: []
+  - m_Id: 57365171349880832
+    m_Localized: La seule chose qui avait du sens à ce moment-là, c'était de récolter des preuves
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58736444024283136
+    m_Localized: Je devais vérifier le campement
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63157226604986368
+    m_Localized: Il vaut mieux ne pas trop rentrer dans les détails de cette histoire
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63167546274742272
+    m_Localized: 'Je pensais qu''il voulait me faire peur mais il semblait extrêmement sérieux '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63180664589647872
+    m_Localized: La zone au delà de ce site était fermée
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63183957466415104
+    m_Localized: Je ne pouvais pas simplement faire demi-tour, je devais vérifier la source de la fumée
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63184048096935936
+    m_Localized: Je savais que je devais éteindre le feu de camp avant de retourner à la tour
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64973097200435200
+    m_Localized: Vivre dans une tour à incendie n'est pas un travail incroyable
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64973254042238976
+    m_Localized: Imaginez être seul ici pendant des semaines - ce n'est pas pour tout le monde
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64973346031714304
+    m_Localized: mais j'ai toujours adoré les activités en plein air
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64994808637603840
+    m_Localized: Je souhaite indiquer l'emplacement de ce parc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64995550949720064
+    m_Localized: mais je ne veux pas que quelqu'un découvre les horreurs que j'ai vues dans ces bois
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65620070634225664
+    m_Localized: C'était une longue randonnée et il commençait à faire froid maintenant
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65623401612050432
+    m_Localized: Le poste radio était posé sur une table en bois, c'était mon principal moyen de communication
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65623550086217728
+    m_Localized: la cabine était envahie par l'arôme de bois, ce qui me réconfortait
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65623738276249600
+    m_Localized: J'étais enfin dans ma nouvelle maison pour les prochains mois
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65960282891616256
+    m_Localized: La première nuit, sortir de ma cabine m'a procuré un sentiment étrange
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65960387011018752
+    m_Localized: Être seul ici était très déstabilisant
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65960748371279872
+    m_Localized: J'ai grimpé les escaliers pour atteindre le sommet de la tour
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65962430220075008
+    m_Localized: Le detecteur à incendies Osborne, c'est comme une énorme boussole de la taille d'une pizza
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65962513942577152
+    m_Localized: Nous l'utilisons pour repérer le feu sur la carte
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66735769763889152
+    m_Localized: J'ai conduit mon camping-car sur le sentier de randonnée
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66736114678284288
+    m_Localized: Je me souviens que Mitch m'avait dit que je devrais y aller à pied à partir d'ici
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67513801310339072
+    m_Localized: La porte était ouverte
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67517356897337344
+    m_Localized: Il faisait froid et j'avais envie d'aller aux toilettes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67518607752036352
+    m_Localized: Je devais vraiment aller aux toilettes avant de remonter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67856726842015744
+    m_Localized: J'avais les mains pleines
+    m_Metadata:
+      m_Items: []
+  - m_Id: 68588266484006912
+    m_Localized: J'étais sur la mauvaise piste
+    m_Metadata:
+      m_Items: []
+  - m_Id: 68612510056054784
+    m_Localized: J'ai dû m'enfuir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70775040640466944
+    m_Localized: J’y suis retourné
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70784527648604160
+    m_Localized: J’ai remis en question ma décision d’être transféré
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70835064016388096
+    m_Localized: Il était verrouillé
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70899750858571776
+    m_Localized: I threw it off the tower
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71839757232422912
+    m_Localized: I fell off the map
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

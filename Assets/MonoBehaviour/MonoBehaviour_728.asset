@@ -1,0 +1,545 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 244895272, guid: 116731bf196a0765561f5b41b5704c9c, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  version: 2.0.0
+  name: Road Border Right
+  id: 1523022726.7189484
+  timestamp: 1587660566.8237684
+  objectType: 2
+  gameobjectGUID:
+  textureGUID:
+  m_distance: 10
+  uvx: 0.1
+  uvy: 1
+  position: 0
+  splinePosition: 0
+  selectedRotation: 0
+  randomYAxisMinRotation: 0
+  randomYAxisMaxRotation: 0
+  nodeList:
+  - {x: 0, y: 0}
+  - {x: 0, y: 0.3}
+  - {x: -1, y: 0.3}
+  - {x: -1.0000001, y: 0}
+  uvs:
+  - 0
+  - 0.33155537
+  - 0.66842335
+  - 1
+  uvDistances:
+  - 0
+  - 0.18750001
+  - 0.8125
+  - 1
+  clampUVs: 1
+  clampUVY: 1
+  clampUVYValue: 1
+  totalDistance: 1.5999999
+  reverseUVs: 0
+  terrainUVs: 0
+  snapList:
+  snapWeightList:
+  - 0
+  - 0
+  - 0
+  - 0
+  colorList:
+  - {r: 1, g: 1, b: 1, a: 1}
+  - {r: 1, g: 1, b: 1, a: 1}
+  - {r: 1, g: 1, b: 1, a: 1}
+  - {r: 1, g: 1, b: 1, a: 1}
+  gameobjectStartGUID:
+  gameobjectEndGUID:
+  align: 2
+  alignPoint: 0
+  weld: 1
+  combine: 1
+  combineInstantiated: 1
+  markerActive: 1
+  uvType: 0
+  uv: 1
+  randomObjects: 0
+  forwardStartOffset: 0
+  sidewaysOffset: 0
+  density: 0
+  goPath:
+  startPath:
+  endPath:
+  texturePath:
+  terrainTree: 0
+  minScale: 1
+  maxScale: 1
+  childOrderActive: 0
+  childOrder: 0
+  meshBoundsAlignment: 0
+  xPosition: -0.2
+  xPosition2: 0
+  relativeTo: 2
+  yPosition: 0.03
+  yRotation: 0
+  oldSidwaysDistance: 0
+  sidewaysDistanceUpdate: 0
+  uvYRound: 0
+  adjustUV: 1
+  collider: 0
+  boxcollider: 0
+  tangents: 0
+  sourceObject: {fileID: 1547947340118606, guid: 0eaa897b9d47b1e4d84937232fdd7229, type: 2}
+  flipMesh: 0
+  startObject: {fileID: 0}
+  endObject: {fileID: 0}
+  connectionObject: {fileID: 0}
+  material: {fileID: 0}
+  meshObjects:
+  - vecsInt: 000000000100000002000000030000000400000005000000060000000700000008000000090000000a0000000b0000000c0000000d0000000e0000000f0000001000000011000000
+    vecs:
+    - {x: -0.19954214, y: 0, z: 0.74958944}
+    - {x: 0.19954261, y: 0, z: 0}
+    - {x: -0.19954214, y: 0, z: 0}
+    - {x: 0.19954261, y: 0, z: 0.74958944}
+    - {x: -0.19954225, y: 0, z: 1.4991792}
+    - {x: 0.1995425, y: 0, z: 1.4991795}
+    - {x: -0.19954231, y: 0, z: 2.2487693}
+    - {x: 0.19954243, y: 0, z: 2.2487693}
+    - {x: -0.19954237, y: 0, z: 2.9983587}
+    - {x: 0.19954237, y: 0, z: 2.9983592}
+    - {x: -0.19954243, y: 0, z: 3.7479486}
+    - {x: 0.19954231, y: 0, z: 3.7479486}
+    - {x: -0.1995425, y: 0, z: 4.4975386}
+    - {x: 0.19954225, y: 0, z: 4.4975386}
+    - {x: -0.19954261, y: 0, z: 5.2471285}
+    - {x: 0.19954214, y: 0, z: 5.2471285}
+    - {x: -0.19954261, y: 0, z: 5.996718}
+    - {x: 0.19954214, y: 0, z: 5.996718}
+    uv:
+    - {x: 0.8746171, y: 0.0036647022}
+    - {x: 0.99953103, y: 0.07016939}
+    - {x: 0.99953103, y: 0.0036647022}
+    - {x: 0.87461716, y: 0.07016939}
+    - {x: 0.74970317, y: 0.003664702}
+    - {x: 0.7497032, y: 0.07016939}
+    - {x: 0.6247893, y: 0.0036647022}
+    - {x: 0.6247893, y: 0.07016939}
+    - {x: 0.49987537, y: 0.0036647022}
+    - {x: 0.49987537, y: 0.07016939}
+    - {x: 0.3749614, y: 0.0036647022}
+    - {x: 0.37496144, y: 0.07016939}
+    - {x: 0.25004748, y: 0.0036647022}
+    - {x: 0.25004748, y: 0.07016939}
+    - {x: 0.12513354, y: 0.0036647022}
+    - {x: 0.12513354, y: 0.07016939}
+    - {x: 0.00021961331, y: 0.0036647022}
+    - {x: 0.00021961331, y: 0.07016939}
+    uv2:
+    - {x: 0.87212324, y: 0.06994092}
+    - {x: 0.9961543, y: 0.003906278}
+    - {x: 0.9961542, y: 0.06994092}
+    - {x: 0.8721233, y: 0.0039062677}
+    - {x: 0.74809223, y: 0.06994091}
+    - {x: 0.7480923, y: 0.0039062575}
+    - {x: 0.6240612, y: 0.06994092}
+    - {x: 0.6240613, y: 0.0039062533}
+    - {x: 0.5000302, y: 0.06994092}
+    - {x: 0.5000303, y: 0.003906254}
+    - {x: 0.3759992, y: 0.06994092}
+    - {x: 0.3759993, y: 0.003906254}
+    - {x: 0.2519682, y: 0.06994091}
+    - {x: 0.25196826, y: 0.0039062556}
+    - {x: 0.1279372, y: 0.0699409}
+    - {x: 0.1279373, y: 0.003906255}
+    - {x: 0.00390625, y: 0.06994089}
+    - {x: 0.0039063445, y: 0.00390625}
+    colors:
+    - {r: 1, g: 1, b: 1, a: 1}
+    - {r: 1, g: 1, b: 1, a: 1}
+    - {r: 1, g: 1, b: 1, a: 1}
+    - {r: 1, g: 1, b: 1, a: 1}
+    - {r: 1, g: 1, b: 1, a: 1}
+    - {r: 1, g: 1, b: 1, a: 1}
+    - {r: 1, g: 1, b: 1, a: 1}
+    - {r: 1, g: 1, b: 1, a: 1}
+    - {r: 1, g: 1, b: 1, a: 1}
+    - {r: 1, g: 1, b: 1, a: 1}
+    - {r: 1, g: 1, b: 1, a: 1}
+    - {r: 1, g: 1, b: 1, a: 1}
+    - {r: 1, g: 1, b: 1, a: 1}
+    - {r: 1, g: 1, b: 1, a: 1}
+    - {r: 1, g: 1, b: 1, a: 1}
+    - {r: 1, g: 1, b: 1, a: 1}
+    - {r: 1, g: 1, b: 1, a: 1}
+    - {r: 1, g: 1, b: 1, a: 1}
+    normals:
+    - {x: 0, y: 1, z: 0}
+    - {x: 0, y: 1, z: 0}
+    - {x: 0, y: 1, z: 0}
+    - {x: 0, y: 1, z: 0}
+    - {x: 0, y: 1, z: 0}
+    - {x: 0, y: 1, z: 0}
+    - {x: 0, y: 1, z: 0}
+    - {x: 0, y: 1, z: 0}
+    - {x: 0, y: 1, z: 0}
+    - {x: 0, y: 1, z: 0}
+    - {x: 0, y: 1, z: 0}
+    - {x: 0, y: 1, z: 0}
+    - {x: 0, y: 1, z: 0}
+    - {x: 0, y: 1, z: 0}
+    - {x: 0, y: 1, z: 0}
+    - {x: 0, y: 1, z: 0}
+    - {x: 0, y: 1, z: 0}
+    - {x: 0, y: 1, z: 0}
+    tangents:
+    - {x: -1, y: 0, z: 0, w: -1}
+    - {x: -1, y: 0, z: 0, w: -1}
+    - {x: -1, y: 0, z: 0, w: -1}
+    - {x: -1, y: 0, z: 0, w: -1}
+    - {x: -1, y: 0, z: 0, w: -1}
+    - {x: -1, y: 0, z: 0, w: -1}
+    - {x: -1, y: 0, z: 0, w: -1}
+    - {x: -1, y: 0, z: 0, w: -1}
+    - {x: -1, y: 0, z: 0, w: -1}
+    - {x: -1, y: 0, z: 0, w: -1}
+    - {x: -1, y: 0, z: 0, w: -1}
+    - {x: -1, y: 0, z: 0, w: -1}
+    - {x: -1, y: 0, z: 0, w: -1}
+    - {x: -1, y: 0, z: 0, w: -1}
+    - {x: -1, y: 0, z: 0, w: -1}
+    - {x: -1, y: 0, z: 0, w: -1}
+    - {x: -1, y: 0, z: 0, w: -1}
+    - {x: -1, y: 0, z: 0, w: -1}
+    triangles: 0000000001000000020000000000000003000000010000000400000003000000000000000400000005000000030000000600000005000000040000000600000007000000050000000800000007000000060000000800000009000000070000000a00000009000000080000000a0000000b000000090000000c0000000b0000000a0000000c0000000d0000000b0000000e0000000d0000000c0000000e0000000f0000000d000000100000000f0000000e00000010000000110000000f000000
+    triangles2: 0000000002000000010000000000000001000000030000000400000000000000030000000400000003000000050000000600000004000000050000000600000005000000070000000800000006000000070000000800000007000000090000000a00000008000000090000000a000000090000000b0000000c0000000a0000000b0000000c0000000b0000000d0000000e0000000c0000000d0000000e0000000d0000000f000000100000000e0000000f000000100000000f00000011000000
+    startVecsInt:
+    startVecs: []
+    startUv: []
+    startUv2: []
+    startColors: []
+    startNormals: []
+    startTangents: []
+    startTriangles:
+    startTriangles2:
+    endVecsInt:
+    endVecs: []
+    endUv: []
+    endUv2: []
+    endColors: []
+    endNormals: []
+    endTangents: []
+    endTriangles:
+    endTriangles2:
+    suVecsInt:
+    suVecs: []
+    suUv: []
+    suUv2: []
+    suColors: []
+    suNormals: []
+    suTangents: []
+    suTriangles:
+    suTriangles2:
+    sdVecsInt:
+    sdVecs: []
+    sdUv: []
+    sdUv2: []
+    sdColors: []
+    sdNormals: []
+    sdTangents: []
+    sdTriangles:
+    sdTriangles2:
+    materials:
+    - {fileID: 2100000, guid: 3950abd647dc35148af86417019704ff, type: 2}
+    sVecs: []
+    sUv: []
+    sUv2: []
+    sColors: []
+    sNormals: []
+    sTangents: []
+    sTriangles:
+    sTerrainNormals: []
+    sStartVecs: []
+    sStartUv: []
+    sStartUv2: []
+    sStartColors: []
+    sStartNormals: []
+    sStartTangents: []
+    sStartTriangles:
+    sEndVecs: []
+    sEndUv: []
+    sEndUv2: []
+    sEndColors: []
+    sEndNormals: []
+    sEndTangents: []
+    sEndTriangles:
+    sSuVecs: []
+    sSuUv: []
+    sSuUv2: []
+    sSuColors: []
+    sSuNormals: []
+    sSuTangents: []
+    sSuTriangles:
+    sSdVecs: []
+    sSdUv: []
+    sSdUv2: []
+    sSdColors: []
+    sSdNormals: []
+    sSdTangents: []
+    sSdTriangles:
+    startEndVecCount: 0
+    middleStartVecCount: 0
+    middleEndVecCount: 0
+    endStartVecCount: 0
+    middleEndVecs: []
+    startEndInts:
+    middleStartInts: 0100000002000000
+    middleEndInts: 1100000010000000
+    middleStartStartInts:
+    middleEndEndInts:
+    endStartInts:
+    startEndIntsNC:
+    middleStartStartIntsNC:
+    middleStartIntsNC:
+    middleEndIntsNC:
+    middleEndEndIntsNC:
+    endStartIntsNC:
+    OCOCOOODQDInt: 0
+    ODDQCCOQDOInt: 0
+    middleLeftInt: 0
+    middleRightInt: 0
+    endLeftInt: 0
+    endRightInt: 0
+    normalArray1:
+    normalArray2:
+    vecCount: 0
+    zValues:
+    - 0.74958944
+    - 0
+    - 1.4991792
+    - 1.4991795
+    - 2.2487693
+    - 2.9983587
+    - 2.9983592
+    - 3.7479486
+    - 4.4975386
+    - 5.2471285
+    - 5.996718
+    zValueVecIndexes:
+    - index: 0000000003000000
+    - index: 0100000002000000
+    - index: 04000000
+    - index: 05000000
+    - index: 0600000007000000
+    - index: 08000000
+    - index: 09000000
+    - index: 0a0000000b000000
+    - index: 0c0000000d000000
+    - index: 0e0000000f000000
+    - index: 1000000011000000
+    zValuesStart: []
+    zValueVecIndexesStart: []
+    zValuesEnd: []
+    zValueVecIndexesEnd: []
+    zValuesStepUp: []
+    zValueVecIndexesStepUp: []
+    zValuesStepDown: []
+    zValueVecIndexesStepDown: []
+    minZ: 10000
+    minMiddleZ: 10000
+    maxZ: -10000
+    maxMiddleZ: -10000
+    totalZDistance: 5.996718
+    offset1: 0.01
+    offset2: 0.001
+    vertexBatches:
+    triangleBatches:
+    lodIndex: 0
+    castShadows: 1
+    name: Decal_Road_Border_right
+    terrainMesh: 0
+    snapStartVertices: 0
+    snapMiddleVertices: 0
+    snapEndVertices: 0
+  boxSize: {x: 0.39908522, y: 0}
+  boxOffset: {x: 0, y: 0}
+  includeStartSegment: 0
+  startSegmentOffset: 0
+  includeStartEdgeTris: 0
+  includeEndSegment: 0
+  endSegmentOffset: 0
+  includeEndEdgeTris: 0
+  adjustToRoadWidth: 0
+  xOffset: 0
+  startOffset: 0
+  endOffset: 0
+  defaultStartOffset: 0
+  defaultEndOffset: 0
+  totalZDistance: 5.996718
+  middleZDistance: 5.996718
+  startZDistance: -2000
+  endZDistance: -2000
+  minStartZ: 1000
+  maxStartZ: -1000
+  minMiddleZ: 0
+  maxMiddleZ: 5.996718
+  minEndZ: 1000
+  maxEndZ: -1000
+  smoothStart: 0
+  smoothMiddle: 0
+  smoothEnd: 0
+  targetObject: {fileID: 1612342342430843, guid: faa8974ec7830c849ab888edbe5a0846, type: 2}
+  bridgeObject: 0
+  tunnelObject: 0
+  snapToTerrain: 0
+  layer: 0
+  deformationObject: 0
+  isStatic: 0
+  castShadows: 1
+  scaleToRoad: 0
+  splitInBatches: 0
+  instantiatedObjects: []
+  maxVertices: 0
+  doTestmesh: 0
+  testMeshPos: {x: 0, y: 0, z: 0}
+  randomRotation: {x: 0, y: 0, z: 0}
+  randomMinRotation: 0
+  randomMaxRotation: 0
+  minRandomRotationDistance: 0
+  maxRandomRotationDistance: 0
+  randomXPosition: 0
+  randomMinXPosition: 0
+  randomMaxXPosition: 0
+  minRandomXPositionDistance: 0
+  maxRandomXPositionDistance: 0
+  boxColliderScale: {x: 1, y: 1, z: 1}
+  randomYPosition: 0
+  randomMinYPosition: 0
+  randomMaxYPosition: 0
+  minRandomYPositionDistance: 0
+  maxRandomYPositionDistance: 0
+  indentController: 0
+  excludeTerrainSplats: 0
+  x1: 0
+  x2: 0
+  xf1: 0
+  xf2: 0
+  xf1Total: 0
+  xf2Total: 0
+  y1: 0.05
+  bridgeHeight: 5
+  markerSplineController: 2
+  bridgeLength: 20
+  deformationOffset: 0
+  markerIndent: 0
+  markerSurrounding: 0
+  scale: {x: 1, y: 1, z: 1}
+  indentExt: 0
+  category: 4
+  densityMap: {fileID: 0}
+  densitySize: 50
+  densitySize2: 50
+  densityStrength: 0.5
+  densityStrength2: 0.5
+  terrainNormal: 0
+  terrainNormal2: 1
+  childObjects: []
+  autoGenerate: 0
+  heightThreshold: 10
+  autogenerateStartOffset: 0
+  autogenerateEndOffset: 0
+  strictRules: 0
+  snapIndents: 0
+  snapIndentWidth: 0
+  cutHoles: 1
+  innerStartOffset: 0
+  innerEndOffset: 0
+  ignoredForRetainingWalls: 0
+  heightMaxThreshold: 100
+  heightMaxStartThreshold: 1
+  heightMaxEndThreshold: 1
+  xThresholdDistance: 2
+  angleThreshold: 10
+  doubleSidedBendFlag: 0
+  connectionRatio: 1
+  retainingWall: 0
+  surroundingControl: 0
+  indentControl: 0
+  nodeListMirrored: []
+  uvsMirrored: []
+  snapWeightListMirrored: []
+  colorListMirrored: []
+  uv4walls: 0
+  hasVertexColors: 1
+  deformationOffsetForward: 0
+  deformationOffsetSideways: 0
+  connectionObjectRotation: 0
+  subMesh: 0
+  acceptBarriers: 1
+  activeOnBridges: 1
+  dualSided: 0
+  mirrorType: 0
+  snapVertexColors: 0
+  minSnapRange: 0
+  maxSnapRange: 0
+  clampUV4: 0
+  geoStartOffset: 0
+  geoEndOffset: 0
+  startOverlapOffset: 0
+  endOverlapOffset: 0
+  lodLevels: 0
+  hardEdge:
+  hardEdgeMirrored:
+  hardEdgePadding: 0
+  startEndCaps: 0
+  endCapUVs: []
+  startCapUVs: []
+  startCapTris:
+  startCapTrisMirrored:
+  startCapUVOffset: {x: 0.5, y: 0.5}
+  endCapUVOffset: {x: 0.5, y: 0.5}
+  startCapUVScale: 1
+  endCapUVScale: 1
+  startCapUVRotation: 0
+  endCapUVRotation: 0
+  namedChilds: 0
+  startSection: 0
+  endSection: 0
+  stepDown: 0
+  stepUp: 0
+  stepDistance: 0
+  startDirZOffset: 1000
+  endDirZOffset: 0
+  buildOtherSideObject1: 0
+  defaultOtherSoId1: 0
+  buildOtherSideObject2: 0
+  defaultOtherSoId2: 0
+  buildOtherSideObjects: []
+  averageDistance: 1
+  randomUVx: 0
+  isUsedAsChild: 0
+  relativeToCenter: 0
+  shapeWeightsRelativeX: 0
+  easeInOutDistanceTerrainSnap: 0
+  startBoundsZ: 0
+  endBoundsZ: 0
+  buildOtherSideObjectChilds: []
+  minSectionLength: 50
+  maxSlope: 45
+  tag: Untagged
+  selectedTag: 0
+  recalculateNormals: 0
+  baseControllerFlag: 0
+  connectorEndOffset: {x: 0, y: 0, z: 0}
+  minBaseRotation: 0
+  maxBaseRotation: 0
+  baseChildIndex: -1
+  baseConnectorIndex: -1
+  continueOnConnections: 1
+  ignoreOffsetsOnConnections: 0

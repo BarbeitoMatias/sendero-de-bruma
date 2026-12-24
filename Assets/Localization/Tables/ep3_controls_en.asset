@@ -1,0 +1,298 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: ep3_controls_en
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: aaa6307b7277e934cb1cb054c593af74, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 176501997568
+    m_Localized: '[C] to Crouch'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4085905603608576
+    m_Localized: '[SPACE] to Get Up'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6724242063671296
+    m_Localized: '[SPACE] to Get Out'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7855080050442240
+    m_Localized: '[G] to Throw'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8995552730988544
+    m_Localized: '[ESC] to read messages'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10814857462333440
+    m_Localized: '[G] to Throw
+
+      [RMB] to Use'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11865640068890624
+    m_Localized: '[LMB] to Pet'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12580979735969792
+    m_Localized: '[G] to Throw
+
+      [F] to Use'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22173448286945280
+    m_Localized: '[SPACE] to Get Off'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 50291152055091200
+    m_Localized: '[WASD] to Ride'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54331795442155520
+    m_Localized: '[G] to Throw
+
+      [RMB] to Drink'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54593912716050432
+    m_Localized: 'Roy Carson: co-founder of BN Media claims to be receiving death threats from the angry fans of his ex-wife'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54594174654529536
+    m_Localized: <b>21 Sep 2009</b>  �  co-founder of BN Media has been allegedly reciving death threats after the very public divorce with his actress wife Allisa Brown Carson ...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54594755896983552
+    m_Localized: '- 22 hours ago'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54594966232940544
+    m_Localized: www.hunternews.com/roy-carson-divorce  �  Sep 21, 2009
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54595177596502016
+    m_Localized: 'Roy Carson: co-founder of BN Media allegedly receiving death threats from the angry fans of his ex-wife'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54595373386612736
+    m_Localized: '<b>(Hunter News)</b> - It''s not unsual for audience to be nosy about some of the celeberities'' personal matters but sometimes it''s just too overbearing.
+
+
+      We see something similar with the case of Roy Carson, the COO and co-founder of BN Media, after his very public breakup and divorce with his wife, former actress Allisa Brown Carson, has allegedly been receiving death threats from the fans of Allisa Brown for the rumoured infidelity that underwent within the said relationship.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54595924820148224
+    m_Localized: Sources say Roy Carson has had people knocking on his door to 'confront' him, Allisa hasn't been very vocal about the situation yet but hunter news is actively trying to reach out to her, so you - the reader stays updated about the situation.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54596100787978240
+    m_Localized: Subscribe to Hunter News to stay updated, latest news & more.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60931095685152768
+    m_Localized: '[ESC] to text Andy'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66271829640527872
+    m_Localized: Episodes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66271902877270016
+    m_Localized: Options
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66271882320986112
+    m_Localized: Discord
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66272083328811008
+    m_Localized: Credits
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66272113951424512
+    m_Localized: Exit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66272159572869120
+    m_Localized: Back
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66272253793714176
+    m_Localized: Pick a saved game
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66272314116194304
+    m_Localized: New Game
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66272469771010048
+    m_Localized: Convenience Store
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66272587165384704
+    m_Localized: Heavy Rain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66272912471408640
+    m_Localized: Power Out
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66273029953863680
+    m_Localized: Power Back
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66274151133265920
+    m_Localized: 'If you have a story to share, send it at:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66274327675715584
+    m_Localized: 'Fears to Fathom is an episodic psychological horror game where each episode unveils a short story narrated by the ones who survived.
+
+
+      You are playing episode four, fifth episode is coming soon.
+
+
+      Episode playtime: ~2 hour.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67333991150567424
+    m_Localized: '[Shift] to Sprint'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 102783405020282880
+    m_Localized: '[WASD] to Drive'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 118308665693962240
+    m_Localized: '[G] to Throw
+
+      [Hold RMB] to Use'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 118327997564059648
+    m_Localized: '[Scroll] to Zoom'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 120617519802875904
+    m_Localized: '[G] to Throw
+
+      [RMB] to Open/Close
+
+      [LMB] to Use'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 122362167776903168
+    m_Localized: '[G] to Throw
+
+      [LMB] to Use'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 122714124366512128
+    m_Localized: '[G] to Throw
+
+      [LMB] to Place in Stove'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 128807471308996608
+    m_Localized: '[LMB] to pee'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 128948085744861184
+    m_Localized: '[SPACE] to Get Back'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 130042921600286720
+    m_Localized: '[SPACE] to Pee'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 132613576699019264
+    m_Localized: Gamma Settings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 132619816409890816
+    m_Localized: Done
+    m_Metadata:
+      m_Items: []
+  - m_Id: 139046519755636736
+    m_Localized: '[RMB] to Sip'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 140085270556573696
+    m_Localized: '[LMB] to Take Photo'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 142684612090003456
+    m_Localized: First Night
+    m_Metadata:
+      m_Items: []
+  - m_Id: 142684632189108224
+    m_Localized: Smoke in the woods
+    m_Metadata:
+      m_Items: []
+  - m_Id: 151739625265299456
+    m_Localized: '[Hold RMB] to Use'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 151740643596173312
+    m_Localized: '[Hold LMB] to Clean
+
+      [Scroll] to Zoom'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 152836754972999680
+    m_Localized: '[Hold RMB] to Use
+
+      [Space] to Go Back'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 160760765312794624
+    m_Localized: '[Space] to Take Photo'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 163304503125868544
+    m_Localized: '[LMB] to Hide'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 169119981857538048
+    m_Localized: Something Strange
+    m_Metadata:
+      m_Items: []
+  - m_Id: 169120001440743424
+    m_Localized: Lost Hiker
+    m_Metadata:
+      m_Items: []
+  - m_Id: 169120073129787392
+    m_Localized: 'Abandoned '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 170567792125935616
+    m_Localized: '[LMB] to Sleep
+
+      [RMB] to Hide'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 170567825139302400
+    m_Localized: '[LMB] to Sleep'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 172907739785641984
+    m_Localized: Report Campsite
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

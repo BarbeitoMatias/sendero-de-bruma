@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9805367e533ac47d194cb43a459aa72f, type: 3}
+  m_Name: VLBConfigOverride
+  m_EditorClassIdentifier: 
+  geometryOverrideLayer: 1
+  geometryLayerID: 1
+  geometryTag: Untagged
+  geometryRenderQueue: 3000
+  _RenderPipeline: 0
+  _RenderingMode: 1
+  ditheringFactor: 0
+  sharedMeshSides: 24
+  sharedMeshSegments: 5
+  globalNoiseScale: 0.5
+  globalNoiseVelocity: {x: 0.07, y: 0.18, z: 0.05}
+  fadeOutCameraTag: MainCamera
+  noiseTexture3D: {fileID: 11700000, guid: 53b43a882cfe8a74fbafca38c4a235b9, type: 2}
+  dustParticlesPrefab: {fileID: 198202526784760814, guid: bd2cf057a18758b4eb7e3a0a92691657, type: 3}
+  ditheringNoiseTexture: {fileID: 2800000, guid: 149846d1970cd164baa7420d37f2bf75, type: 3}
+  featureEnabledColorGradient: 1
+  featureEnabledDepthBlend: 1
+  featureEnabledNoise3D: 1
+  featureEnabledDynamicOcclusion: 1
+  featureEnabledMeshSkewing: 1
+  featureEnabledShaderAccuracyHigh: 1
+  pluginVersion: 1960
+  _DummyMaterial: {fileID: 2100000, guid: ad701245685e9694aaed3e08f0363023, type: 2}
+  _BeamShader: {fileID: 4800000, guid: f7593d090e1e2014f922f7614b64421b, type: 3}

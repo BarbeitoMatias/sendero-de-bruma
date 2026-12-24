@@ -1,0 +1,73 @@
+{
+  "sourceScene": "C:\\Users\\Barbeitoo\\Documents\\Codex\\2026-10-28\\quiero-reconstruir-progresivamente-fears-to-fathom\\outputs\\Scratch-Creek-Recovery\\RecoveredProject\\ExcludedChapters\\ScratchCreek.unity",
+  "root": "NPCs/Deer",
+  "objects": 54,
+  "assets": [
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\Mesh\\deer_body.asset",
+      "destination": "C:\\Users\\Barbeitoo\\Sendero de Bruma\\Assets\\DeerCrossing\\Mesh\\deer_body.asset",
+      "sha256Source": "5a149a6b6d125f78c7d2b094e12f71f826dbe98bbcc7105d92bab6bd741f0224"
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\Mesh\\deer_horns.asset",
+      "destination": "C:\\Users\\Barbeitoo\\Sendero de Bruma\\Assets\\DeerCrossing\\Mesh\\deer_horns.asset",
+      "sha256Source": "8e856f8d5899a95c43d52d0c2c77a75bc749692913db508a605b442cd2964192"
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\AnimationClip\\Deer_idle.anim",
+      "destination": "C:\\Users\\Barbeitoo\\Sendero de Bruma\\Assets\\DeerCrossing\\AnimationClip\\Deer_idle.anim",
+      "sha256Source": "4f7e2d7d5b065bf838407fd3831f87b36fc1d3c3abef17f31572c64970fb4019"
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\AnimationClip\\Deer_run.anim",
+      "destination": "C:\\Users\\Barbeitoo\\Sendero de Bruma\\Assets\\DeerCrossing\\AnimationClip\\Deer_run.anim",
+      "sha256Source": "aebae6c36648c53f0b03dd9197d09cf70a5b1fb8bc1314a27cc6162b8803365b"
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\Avatar\\Deer_RigAvatar.asset",
+      "destination": "C:\\Users\\Barbeitoo\\Sendero de Bruma\\Assets\\DeerCrossing\\Avatar\\Deer_RigAvatar.asset",
+      "sha256Source": "8b921e9932f5b30bd03bbf61f2d0cb27b499e8ac21bdbb521043aab437f4772b"
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\AnimatorController\\deer_anim_controller.controller",
+      "destination": "C:\\Users\\Barbeitoo\\Sendero de Bruma\\Assets\\DeerCrossing\\AnimatorController\\deer_anim_controller.controller",
+      "sha256Source": "d5eda4aaebeb46642f2edf4037073d7588427b6f2df796d0ed153a4442ddf5dc"
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\Texture2D\\deer_ao1.png",
+      "destination": "C:\\Users\\Barbeitoo\\Sendero de Bruma\\Assets\\DeerCrossing\\Texture2D\\deer_ao1.png",
+      "sha256Source": "f8746fee0650848406be0460f686ab01e85061c08e29d182504c6d150471f81c"
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\Texture2D\\deer_col6_unity.texture2D",
+      "destination": "C:\\Users\\Barbeitoo\\Sendero de Bruma\\Assets\\DeerCrossing\\Texture2D\\deer_col6_unity.texture2D",
+      "sha256Source": "fc02e0eeb3a72f7cf721232fe55e3477b6ba5d6ae05218a55dbf58e4a1d37e2d"
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\Texture2D\\deer_col_v2_unity.texture2D",
+      "destination": "C:\\Users\\Barbeitoo\\Sendero de Bruma\\Assets\\DeerCrossing\\Texture2D\\deer_col_v2_unity.texture2D",
+      "sha256Source": "4fc883340e590de96ad57a4ef7aa715f244750c6e3ad6810a8f8a43221b75ec9"
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\Texture2D\\deer_nrml4.png",
+      "destination": "C:\\Users\\Barbeitoo\\Sendero de Bruma\\Assets\\DeerCrossing\\Texture2D\\deer_nrml4.png",
+      "sha256Source": "d28bc8d68a6b8c0b57354cd13d156fad8af5067ac7d3848d3055fba694488a68"
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\AudioClip\\deer barks.ogg",
+      "destination": "C:\\Users\\Barbeitoo\\Sendero de Bruma\\Assets\\DeerCrossing\\AudioClip\\deer barks.ogg",
+      "sha256Source": "e9652fe5e3dd7493ec17bd6fbf05d63695b1cb3dac4b64da7499ceccac904b1e"
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\AudioClip\\deer idle.ogg",
+      "destination": "C:\\Users\\Barbeitoo\\Sendero de Bruma\\Assets\\DeerCrossing\\AudioClip\\deer idle.ogg",
+      "sha256Source": "75e9939b38c602e5649268edad9368cf39392f0ab6ef9d95d5b43eba1298585a"
+    },
+    {
+      "source": "C:\\Users\\Barbeitoo\\Documents\\UnityRecovered\\ScratchCreek\\Assets\\AudioClip\\deer running.ogg",
+      "destination": "C:\\Users\\Barbeitoo\\Sendero de Bruma\\Assets\\DeerCrossing\\AudioClip\\deer running.ogg",
+      "sha256Source": "651b9d83d19a97f3293efc65316ee1f11a028641964b588fa6dd9c8c0971e9b1"
+    }
+  ],
+  "adaptation": "Recovered skeleton, skin, run/idle and audio; source scripts/audio components/colliders excluded; native compatible material will be assigned."
+}

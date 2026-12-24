@@ -1,0 +1,273 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: ep4_intro_de
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: de
+  m_SharedData: {fileID: 11400000, guid: 5133f523a988b7342ac0d91007cbd1f0, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 12856197120
+    m_Localized: 'FEARS TO FATHOM
+
+      EPISODE 4'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 271078522880
+    m_Localized: IRONBARK LOOKOUT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 696162844672
+    m_Localized: 12. Mai
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751439577088
+    m_Localized: 'Hey, ich habe mitbekommen, dass du Geschichten suchst, als ich einem YouTuber zugeschaut habe, der ''Fears to Fathom: Carson House'' gespielt hat.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 808943484928
+    m_Localized: Was ich jetzt erzähle, geschah, als ich etwa 24 Jahre alt war.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847195537408
+    m_Localized: Es fühlt sich etwas komisch an, das jemandem zu erzählen, weil die Geschichte absurd und eigenartig ist.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 880510894080
+    m_Localized: Aber ich denke, es wird mir helfen, mit den ganzen Erinnerungen besser klarzukommen.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 922256801792
+    m_Localized: Während ich dies schreibe, war dies die schrecklichste Erfahrung meines Lebens.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1011373178880
+    m_Localized: Ich bin Jack Nelson, ich hatte einen Minijob als Parkwächter im State Park.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1167405481984
+    m_Localized: Ich war als Feuerwächter in einem der größten Wälder im pazifischen Nordwesten stationiert.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1194148364288
+    m_Localized: Kilometerlange, dichte Wälder, die von der Forstverwaltung verwaltet werden.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1209923141632
+    m_Localized: Ich hatte eine Bezahlung, mit der ich über die Runden kam.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1229032390656
+    m_Localized: Aber ich konnte mir nie schicke Klamotten, eine leckere Mahlzeit, etc. leisten
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1244316434432
+    m_Localized: Meine größte Leistung bis jetzt war ein Wohnmobil, das ich mir mit der finanziellen Hilfe meines Vaters leisten konnte.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1260120571904
+    m_Localized: Das Wohnmobil war das einzige Zuhause, das ich zu der Zeit hatte.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1363510165504
+    m_Localized: Das eine Mal musste ich zu einem anderen Feuerwachturm wegen offizieller Umstände.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1437753540608
+    m_Localized: Es war nur ein kleines Problem für mich, weil ich in meinem Wohnmobil gelebt habe und Reisen geliebt habe.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1448776171520
+    m_Localized: Ich verabschiedete mich kurz und machte mich auf den Weg zum neuen Standort.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1460096598016
+    m_Localized: Es war circa eine zwei Stunden Fahrt.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1471224086528
+    m_Localized: Ich möchte den Standort dieses Parks angeben, aber ich möchte nicht, dass jemand die absoluten Schrecken, die ich in diesem Wald gesehen habe, sucht.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14097298355781632
+    m_Localized: 11:32 PM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16705741986070528
+    m_Localized: '3:26 Uhr '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25691461400526848
+    m_Localized: Nacht 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30480794875723776
+    m_Localized: Ich hatte ein Gefühl, dass irgendetwas nicht stimmte.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30480835745021952
+    m_Localized: Ich habe nur daran gedacht, was passieren hätte können.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30480860533358592
+    m_Localized: Haben die Camper ein wildes Tier getroffen?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30480875062427648
+    m_Localized: Wollten sie sich vor mir verstecken?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30480893500588032
+    m_Localized: oder war es etwas viel Schlimmeres?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30480917131296768
+    m_Localized: Jedenfalls musste ich es Connor mitteilen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30481446184026112
+    m_Localized: Als ich in der Dunkelheit zurück zu meinem Turm gewandert bin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37715591062749184
+    m_Localized: Am nächsten Tag wachte ich auf und war mir nicht sicher, ob letzte Nacht real oder nur ein Traum war
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37715676416835584
+    m_Localized: Connor versuchte Gründe zu finden, dass es nur ein harmloser Prank von irgendwelchen Kindern war
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37715693718339584
+    m_Localized: Aber da war etwas in der Nacht, das sich dunkler anfühlte
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37715782050381824
+    m_Localized: Dort draußen im Wald ist etwas komisch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53669340369256448
+    m_Localized: Mein Unbehagen wurde von Tag zu Tag größer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53669363056246784
+    m_Localized: Als ich mich an diesem Abend abmeldete, sagte ich mir, dass es nur wegen der neuen Umgebung sei, an die ich mich gewöhnen musste
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53669381674762240
+    m_Localized: Die Seltsamkeiten, die ich bisher in diesen Wäldern gesehen habe, waren noch nicht genug, um einen Alarm auszulösen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53669418358145024
+    m_Localized: Wie auch immer, das sollte sich bald ändern
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53670129154260992
+    m_Localized: 2 Nächte später
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53670820300062720
+    m_Localized: 9 Uhr 18
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53673374832525312
+    m_Localized: die Zeit verging wie im Flug
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53673438070046720
+    m_Localized: Connors Generator musste repariert werden, also musste ich auch seinen Teil beaufsichtigen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53673451600871424
+    m_Localized: Wenn es nicht brannte, habe ich nur zweimal am Tag nach Connor gesehen.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53673463051321344
+    m_Localized: Das war wahrscheinlich der einzige Zeitpunkt für ein Gespräch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53673474443051008
+    m_Localized: '... außer wenn ich Selbstgespräche führte.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634142885347328
+    m_Localized: als das Adrenalin in mir einsetzte
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634222048641024
+    m_Localized: Ich drückte aufs Gas und fuhr zur Parkranger-Hütte
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634234312785920
+    m_Localized: Außer Atem funkte ich einen Alarm ins HQ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634252276989952
+    m_Localized: Hör zu Jack, wir sind alle ein bisschen verrückt hier draußen, antwortete Mitch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634368425656320
+    m_Localized: Am nächsten Morgen haben die Behörden angeblich eine kleine Untersuchung in dem Gebiet durchgeführt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634425954729984
+    m_Localized: Aber natürlich gab es keine Anzeichen für ein Fehlverhalten
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634456820613120
+    m_Localized: Niemand glaubte mir je meine Geschichte.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634495290769408
+    m_Localized: Bleiben Sie einfach dabei, nach Bränden Ausschau zu halten, sagte Mitch.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634523476492288
+    m_Localized: Wie auch immer, das war das letzte Mal, dass ich in den Wald gegangen bin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634566950453248
+    m_Localized: Ich habe bis heute noch ein komisches Gefühl im Bauch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634590639882240
+    m_Localized: Auch wenn viele Jahre vergangen sind, habe ich das Erlebnis noch in lebhafter Erinnerung.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634621967138816
+    m_Localized: Meine Familie denkt, ich habe das alles nur erfunden, dass mir aber nicht ähnlich ist, so etwas zu erfinden
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634657299955712
+    m_Localized: Aber ich weiß, was ich gesehen habe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634692053958656
+    m_Localized: Ob echt oder nicht - nach Einbruch der Dunkelheit können diese Wälder zu einem Ort für illegale Aktivitäten werden.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634719140773888
+    m_Localized: Also, wenn irgendwer von euch bald campen will
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54704119584571392
+    m_Localized: Ich weiß, die Geschichte woanders zu teilen wäre eine dumme Idee, weil Leute sagen würden, ich würde lügen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55131257135611904
+    m_Localized: Bitte bleib vorsichtig.
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

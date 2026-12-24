@@ -1,0 +1,83 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: ep4_smiley_ja-JP
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: ja-JP
+  m_SharedData: {fileID: 11400000, guid: beeb2870a58169740898498ae954338f, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 9605611520
+    m_Localized: こんにちは！信頼できるバーチャルアシスタントのスマイリーです。今日はあなたのコンピュータを最大限に活用するためにお手伝いします。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 154581729280
+    m_Localized: コンソールでデジタルマジックを使う準備はできていますか？HELP "と入力するとコマンドリストが表示されます。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 201897672704
+    m_Localized: 見たところ、ゾンビと戦って楽しむ準備ができているようですね！幸運を祈ります。そして、頭を狙ってください！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 273779654656
+    m_Localized: ようこそ、アイアンバーク本社が開発した最新のサービス報告ソフトウェアへ。提供された装置で天候条件を測定し、正確なデータを記録して本社に評価のために送信してください。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 409704464384
+    m_Localized: これはアイアンバーク州立公園のトレイルマップです！ハイキングを計画している方、ハイカーのサポートをしている方、または画面の快適さから公園の美しさを探索したい方に役立ちます。私はここにいます助けてください。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 427920326656
+    m_Localized: 驚いた！見つけてくれたんだね！今日はどうお手伝いしましょうか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 582253936640
+    m_Localized: こんばんは、タワー11さん。今日はどのようにお過ごしですか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 603674247168
+    m_Localized: 今日は何を考えていますか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 633588023296
+    m_Localized: どうすればあなたの日をより良くすることができますか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 666404257792
+    m_Localized: クリッククリック！ここにランダムな事実があります：蜂蜜は決して腐りません。考古学者は、古代エジプトの墓で3,000年以上前の蜂蜜の壺を見つけ、それがまだ完全に食べられる状態であることを発見しました！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 695625973760
+    m_Localized: クリッククリック！ここにランダムな事実があります：アマゾンの熱帯雨林は世界の酸素の20％を生産しています。私たちが呼吸する酸素を生成するために重要な役割を果たすため、「地球の肺」としてしばしば言及されています。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 717801259008
+    m_Localized: クリッククリック！ここにランダムな事実があります：世界最高峰のエベレスト山は、テクトニックプレートの動きにより、毎年約1/4インチ（0.6センチメートル）ずつ高くなり続けています！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 748662947840
+    m_Localized: クリッククリック！ここにランダムな事実があります：アメリカのグランドキャニオンは息をのむほど美しいだけでなく、信じられないほど古いです。推定で600万年前に形成されたとされています。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803335700480
+    m_Localized: クリッククリック！ここにランダムな事実があります：南極大陸は地球上で最も風の強い大陸であり、一部の沿岸地域では時速200マイルに達する風速を経験しています。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2566097988091904
+    m_Localized: 独身ですか？あなたのためのいくつかの出会い系サイトを知っていますよ！
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

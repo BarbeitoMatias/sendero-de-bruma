@@ -1,0 +1,277 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: ep4_intro_en
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 5133f523a988b7342ac0d91007cbd1f0, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 12856197120
+    m_Localized: 'FEARS TO FATHOM
+
+      EPISODE 4'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 271078522880
+    m_Localized: IRONBARK LOOKOUT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 696162844672
+    m_Localized: May-12
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751439577088
+    m_Localized: 'hey, I noticed you were requesting story submissions while I was watching a YouTuber play ''Fears to Fathom: Carson House'''
+    m_Metadata:
+      m_Items: []
+  - m_Id: 808943484928
+    m_Localized: what I'm about to recount happened when I was 24 or so at the time
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847195537408
+    m_Localized: it feels kind of weird telling anyone about this because of the bizarre and absurd nature of the whole thing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 880510894080
+    m_Localized: but I feel like doing so might help me process my memories of it
+    m_Metadata:
+      m_Items: []
+  - m_Id: 922256801792
+    m_Localized: as im writing this, this was the scariest experience of my life
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1011373178880
+    m_Localized: I'm Jack Nelson, had a small job as a park ranger in a state park
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1167405481984
+    m_Localized: I was a fire lookout stationed in one of the largest forests in the pacific northwest
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1194148364288
+    m_Localized: 'miles and miles of dense forest managed by the forestry service '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1209923141632
+    m_Localized: I had a salary that allowed me to make ends meet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1229032390656
+    m_Localized: but I couldn't afford to treat myself to restaurants, nice clothes, etc.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1244316434432
+    m_Localized: my biggest accomplishment so far was being able to buy an RV for myself with a lot of financial help from my dad
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1260120571904
+    m_Localized: that RV was the only sense of home I had at the time.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1363510165504
+    m_Localized: this one time I was transferred from one outpost to another because of some official circumstances
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1437753540608
+    m_Localized: it was a minor inconvenience to me though since I lived out of my RV and liked traveling
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1448776171520
+    m_Localized: I said a few goodbyes and I was off to the new location
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1460096598016
+    m_Localized: it was about a two hour drive.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1471224086528
+    m_Localized: I want to include the location of this park but I dont want anyone seeking out seeking out the utter horrors ive seen in that forest
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14097298355781632
+    m_Localized: 11:32 PM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16705741986070528
+    m_Localized: 3:26 AM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25691461400526848
+    m_Localized: night 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30480794875723776
+    m_Localized: I couldn't shake the sense that something was terribly wrong
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30480835745021952
+    m_Localized: my mind couldn't help but think what might have happened
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30480860533358592
+    m_Localized: had the campers encountered an wild animal?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30480875062427648
+    m_Localized: were they trying to hide from me?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30480893500588032
+    m_Localized: or was it something far more sinister?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30480917131296768
+    m_Localized: either way I had to report back to Connor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30481446184026112
+    m_Localized: as I hiked back to my tower through the dark
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37715591062749184
+    m_Localized: 'next day I woke up not being so sure if last night was real or just a dream
+
+      '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37715676416835584
+    m_Localized: 'connor tried to reason it as a harmless prank by some kids
+
+      '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37715693718339584
+    m_Localized: but there's something about that night that just felt darker
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37715782050381824
+    m_Localized: there is something strange happening in those woods.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53669340369256448
+    m_Localized: my unease was starting to grow with each passing day
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53669363056246784
+    m_Localized: so when I signed off that night, I told myself that it was just a change of environment that I needed getting used to
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53669381674762240
+    m_Localized: the strangeness id seen so far in those woods was not enough to cause an alarm yet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53669418358145024
+    m_Localized: however, that would soon change
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53670129154260992
+    m_Localized: 2 Nights Later
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53670820300062720
+    m_Localized: 9:18 PM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53673438070046720
+    m_Localized: Connor's generator was under maintenance, which meant I had to cover his area for the past two days
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53673374832525312
+    m_Localized: time was flying by
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53673451600871424
+    m_Localized: 'when there were no fires going, the only thing I''d do is check in on connor twice a day '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53673463051321344
+    m_Localized: that might've been the only time I ever talked
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53673474443051008
+    m_Localized: .. unless I was talking to myself
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634142885347328
+    m_Localized: as adrenaline kicked in
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634222048641024
+    m_Localized: I hit the gas and drove to the nearest ranger cabin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634234312785920
+    m_Localized: out of breath, I radioed in to alert the HQ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634252276989952
+    m_Localized: '"look jack, we all get a little stir crazy out here", Mitch answered'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634368425656320
+    m_Localized: next morning, authorities allegedly ran a small investigation of the area
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634425954729984
+    m_Localized: 'but of course, they met with no signs of misconduct '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634456820613120
+    m_Localized: no one ever believed my story, dismissing it as a product of isolation
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634495290769408
+    m_Localized: '"just stick to looking out for fires", Mitch offered'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634523476492288
+    m_Localized: however, that was the last time I ever set my foot in those woods.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634566950453248
+    m_Localized: the unease still sits heavy in my stomach
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634590639882240
+    m_Localized: even though many years have passed, the experience still feels vivid in my memory
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634621967138816
+    m_Localized: my family thought I was making this whole thing up, which is really out of my character
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634657299955712
+    m_Localized: but I know what I saw.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634692053958656
+    m_Localized: 'real or not - after dark, these woods can become a haven for illegal activities. '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54634719140773888
+    m_Localized: so if any of you plan on going camping soon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54704119584571392
+    m_Localized: I knew that sharing this story anywhere else would be a dumb idea because people would say I was lying
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55131257135611904
+    m_Localized: please be safe.
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

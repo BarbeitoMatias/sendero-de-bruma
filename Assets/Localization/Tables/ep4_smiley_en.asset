@@ -1,0 +1,83 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: ep4_smiley_en
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: beeb2870a58169740898498ae954338f, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 9605611520
+    m_Localized: Hello there! It's Smiley, your trusty virtual assistant, here to help you make the most of your computer today.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 154581729280
+    m_Localized: Ready to wield some digital magic with console? Type "HELP" to get command list.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 201897672704
+    m_Localized: Looks like you're ready to take on some zombies and have a blast! Good luck, and aim for the head!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 273779654656
+    m_Localized: Welcome to the state-of-the-art service reporting software developed by the Ironbark HQ. Measure weather conditions with the provided equipment and log accurate data to be sent to the HQ for evaluation.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 409704464384
+    m_Localized: This is the Ironbark State Park trail map! Whether you're planning a hike, assisting hikers, or just want to explore the park's beauty from the comfort of your screen, I'm here to help.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 427920326656
+    m_Localized: Surprise! You found me! How can I assist you today?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 582253936640
+    m_Localized: Good Evening Tower 11, how's your day going?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 603674247168
+    m_Localized: What's on your mind today?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 633588023296
+    m_Localized: How can I make your day better?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 666404257792
+    m_Localized: 'Clickety-click! Here''s a random fact for you: Honey never spoils. Archaeologists have found pots of honey in ancient Egyptian tombs that are over 3,000 years old and still perfectly edible!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 695625973760
+    m_Localized: 'Clickety-click! Here''s a random fact for you: The Amazon Rainforest produces 20% of the world''s oxygen. It''s often referred to as the ''lungs of the Earth'' for its crucial role in generating the oxygen we breathe.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 717801259008
+    m_Localized: 'Clickety-click! Here''s a random fact for you: Mount Everest, the world''s tallest mountain, continues to grow about a quarter of an inch (0.6 centimeters) taller each year due to tectonic plate movements!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 748662947840
+    m_Localized: 'Clickety-click! Here''s a random fact for you: The Grand Canyon in the United States is not only breathtaking but also incredibly old. It''s estimated to be around 6 million years old.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803335700480
+    m_Localized: 'Clickety-click! Here''s a random fact for you: Antarctica is the windiest continent on Earth, with some coastal areas experiencing winds reaching speeds of up to 200 miles per hour'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2566097988091904
+    m_Localized: Single? i know a few dating sites just for you!
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

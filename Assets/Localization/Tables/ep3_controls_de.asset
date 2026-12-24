@@ -1,0 +1,295 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: ep3_controls_de
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: de
+  m_SharedData: {fileID: 11400000, guid: aaa6307b7277e934cb1cb054c593af74, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 176501997568
+    m_Localized: '[C] Zum Ducken
+
+      '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66271829640527872
+    m_Localized: Episoden
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66271882320986112
+    m_Localized: Discord
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66271902877270016
+    m_Localized: Optionen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66272083328811008
+    m_Localized: Credits
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66272113951424512
+    m_Localized: Schließen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66272159572869120
+    m_Localized: Zurück
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66272253793714176
+    m_Localized: 'Wähle ein gespeichertes Spiel aus
+
+      '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66272314116194304
+    m_Localized: 'Neues Spiel
+
+      '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66272469771010048
+    m_Localized: 'Mischwarenladen
+
+      '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66272587165384704
+    m_Localized: Starker Regen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66272912471408640
+    m_Localized: Ausschalten
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66273029953863680
+    m_Localized: Anschalten
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66274151133265920
+    m_Localized: 'Solltest du eine Story haben, die du teilen möchtest, sende diese bitte an:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66274327675715584
+    m_Localized: 'Fears to Fathom ist ein episodisches psychologisches Horror-Game, wo jede Episode eine Kurzgeschichte von den Überlebenden erzählt.
+
+
+      Du spielst die vierte Episode, Episode 5 kommt bald.
+
+
+      Spielzeit der Episode: ~ 2 Stunden'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67333991150567424
+    m_Localized: '[Shift] Zum Sprinten'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4085905603608576
+    m_Localized: '[LEERTASTE] Zum Aufstehen'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6724242063671296
+    m_Localized: '[LEERTASTE] Zum Aussteigen'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7855080050442240
+    m_Localized: '[G] Zum Werfen'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8995552730988544
+    m_Localized: '[ESC] Zum Lesen von Nachrichten'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10814857462333440
+    m_Localized: "[G] Zum Werfen \n[RMB Halten] Zum Verwenden"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11865640068890624
+    m_Localized: '[LMB] Zum Streicheln'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12580979735969792
+    m_Localized: "[G] Zum Werfen \n[F] Zum Verwenden"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22173448286945280
+    m_Localized: '[LEERTASTE] Zum Aussteigen'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 50291152055091200
+    m_Localized: '[WASD] Zum Fahren'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54331795442155520
+    m_Localized: '[G] Zum Werfen
+
+      [RMB] Zum Trinken'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54593912716050432
+    m_Localized: 'Roy Carson: Mitbegründer von BN Media behauptet, Morddrohungen von den wütenden Fans seiner Ex-Frau zu erhalten.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54594174654529536
+    m_Localized: <b>21. September 2009</b> - Der Mitbegründer von BN Media hat nach der sehr öffentlichen Scheidung von seiner Frau, der Schauspielerin Allisa Brown Carson, angeblich Morddrohungen erhalten ...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54594755896983552
+    m_Localized: '- vor 22 Stunden'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54594966232940544
+    m_Localized: www.hunternews.com/roy-carson-scheidung  •  21. Sept. 2009
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54595177596502016
+    m_Localized: 'Roy Carson: Mitbegründer von BN Media erhält angeblich Morddrohungen von den wütenden Fans seiner Ex-Frau'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54595373386612736
+    m_Localized: <b>(Hunter News)</b> - Es ist nicht ungewöhnlich, dass das Publikum neugierig auf die persönlichen Angelegenheiten einiger Prominenter ist, aber manchmal ist es einfach zu anmaßend. Ähnlich verhält es sich im Fall von Roy Carson, dem COO und Mitbegründer von BN Media, der nach seiner sehr öffentlichen Trennung und Scheidung von seiner Frau, der ehemaligen Schauspielerin Allisa Brown Carson, mutmaßliche Morddrohungen der Fans von Allisa Brown wegen angeblicher Untreue in ihrer Beziehung erhalten hat.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54595924820148224
+    m_Localized: Quellen sagen, dass bei Roy Carson Leute an die Tür geklopft haben, um ihn zu "trösten". Allisa hat sich bisher nicht sehr lautstark zu der Situation geäußert, aber Hunter News versucht aktiv, sie zu erreichen, damit Sie - der Leser - über die Situation auf dem Laufenden bleiben.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54596100787978240
+    m_Localized: Abonnieren Sie Hunter News, um auf dem Laufenden zu bleiben, die neuesten Nachrichten und mehr.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60931095685152768
+    m_Localized: '[ESC] um Andy zu schreiben'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 102783405020282880
+    m_Localized: '[WASD] Zum Fahren'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 118308665693962240
+    m_Localized: '[G] Zum Werfen
+
+      [RMB halten] Zum Benutzen'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 118327997564059648
+    m_Localized: '[Scroll] Zum Zoomen'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 120617519802875904
+    m_Localized: '[G] Zum Werfen
+
+      [RMB] Zum Öffnen/Schließen
+
+      [LMB] Zum Benutzen'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 122362167776903168
+    m_Localized: '[G] Zum Werfen
+
+      [LMB] Zum Benutzen'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 122714124366512128
+    m_Localized: '[G] Zum Werfen
+
+      [LMB] um die Schaufel zu platzieren'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 128807471308996608
+    m_Localized: '[LMB] Zum Pinkeln'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 128948085744861184
+    m_Localized: '[LEERTASTE] um zurückzukommen'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 130042921600286720
+    m_Localized: '[LEERTASTE] Zum Pinkeln'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 132613576699019264
+    m_Localized: Helligkeitseinstellungen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 132619816409890816
+    m_Localized: Fertig
+    m_Metadata:
+      m_Items: []
+  - m_Id: 139046519755636736
+    m_Localized: '[RMB] Um einen Schluck zu nehmen'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 140085270556573696
+    m_Localized: '[LMB] Foto machen '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 142684612090003456
+    m_Localized: Erste Nacht
+    m_Metadata:
+      m_Items: []
+  - m_Id: 142684632189108224
+    m_Localized: Rauch im Wald
+    m_Metadata:
+      m_Items: []
+  - m_Id: 151739625265299456
+    m_Localized: '[RMB halten] Zum benutzten'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 151740643596173312
+    m_Localized: '[LMB halten] Zum Reinigen [Scroll] Zum Zoomen'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 152836754972999680
+    m_Localized: '[RMB halten] Um [Space] zum Zurückgehen zu verwenden'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 160760765312794624
+    m_Localized: '[LEERTASTE] Mache ein Foto'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 163304503125868544
+    m_Localized: '[LMB] Zum Verstecken'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 169119981857538048
+    m_Localized: etwas komisch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 169120001440743424
+    m_Localized: Verirrter Wanderer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 169120073129787392
+    m_Localized: Aufgegeben
+    m_Metadata:
+      m_Items: []
+  - m_Id: 170567792125935616
+    m_Localized: '[LMB] Zum Schlafen
+
+      [RMB] Zum Verstecken'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 170567825139302400
+    m_Localized: '[LMB] Zum Schlafen'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 172907739785641984
+    m_Localized: Campingplatz melden
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

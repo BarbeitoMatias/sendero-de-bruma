@@ -1,0 +1,539 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: ep4_subs_en
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 6c9dae80f62cf4c46a84993bb9e95800, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 374128377856
+    m_Localized: forgot to close the door
+    m_Metadata:
+      m_Items: []
+  - m_Id: 442122240000
+    m_Localized: couldn't drive with the door wide open
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7658642220908544
+    m_Localized: i had to pee
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8022600396177408
+    m_Localized: I spilled
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8022731820498944
+    m_Localized: I was done with it
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10197671332151296
+    m_Localized: I was in the wrong booth
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10216513429176320
+    m_Localized: I was starving, I had to get food
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10216570362658816
+    m_Localized: I missed the diner at first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10219837092134912
+    m_Localized: he just stared at me
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10231456908050432
+    m_Localized: I lived a very solitary life
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10231515070464000
+    m_Localized: it helps quiet my mind, keep the memories at bay
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10611499027005440
+    m_Localized: I left my bag outside
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10623370257891328
+    m_Localized: I should've taken it easy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10623412012187648
+    m_Localized: I wasn't very proud of my driving
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11615997648306176
+    m_Localized: I saw the diner kayla was talking about
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11650353238507520
+    m_Localized: I still had to pee
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11661798189694976
+    m_Localized: I drove past the trail at first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11661901776420864
+    m_Localized: I had to drive back to the trail
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13077167496364032
+    m_Localized: I left my bag in the RV at first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13077400783552512
+    m_Localized: I had to get my bag
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14234522909016064
+    m_Localized: the bathroom door was strangely jammed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17053720609685504
+    m_Localized: forgot to turn the generator on at first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19625059145089024
+    m_Localized: it was getting cold
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20785406795186176
+    m_Localized: I had to report for tonight
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22209774628765696
+    m_Localized: 'the temperature was '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24315145992404992
+    m_Localized: i always closed the boards outside before heading to bed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24315646616141824
+    m_Localized: I always made sure the door is locked before i head to bed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24317831852720128
+    m_Localized: needed gasoline
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24318422557523968
+    m_Localized: needed to light it up
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24319108158455808
+    m_Localized: there was no firewood
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25112887446601728
+    m_Localized: something didn't look right
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31938571432017920
+    m_Localized: 'I''ve always loved the great outdoors
+
+      '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31939175210467328
+    m_Localized: 'just being surrounded by nature gave me happiness
+
+      '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31945947098824704
+    m_Localized: I felt like I was at home in the woods
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31946109238034432
+    m_Localized: it's beautiful
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32017960828059648
+    m_Localized: once you're on top of the tower your job is to look for fires or anything out of the ordinary
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35154797955514368
+    m_Localized: connor was on the radio line
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35168512763363328
+    m_Localized: i realized my new fire tower area had no phone reception
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35862664484356096
+    m_Localized: i figured it'd be while before i had a meal like this again
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35882630004736000
+    m_Localized: I've always had this habit of peeing before eating
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35883498569596928
+    m_Localized: I really had to pee
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35947912379367424
+    m_Localized: it's just you and the wind and the time just melts away
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35947994088603648
+    m_Localized: the smoke was white, indicative of a campfire
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37404641113800704
+    m_Localized: I left the bear spray
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37772570758086656
+    m_Localized: I had to put it out
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39504334782332928
+    m_Localized: it was dark and i wanted to go back but I had to check up on the smoke
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39514091916230656
+    m_Localized: had to get water to put it out
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39922990322417664
+    m_Localized: I had to report to Connor about the vacant campsite
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40619575280795648
+    m_Localized: at this point I was starving
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40619611293089792
+    m_Localized: I had to get all the ingredients kayla's recipe asked for
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40623594069950464
+    m_Localized: I wasn't sure that when in
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40623722864443392
+    m_Localized: I needed to checked the ingredients list again
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40625425332436992
+    m_Localized: indeed I was hungry but I had to report to Connor about the campsite first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40626086488965120
+    m_Localized: I had a feeling it was still missing something
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40626164322664448
+    m_Localized: I should've read the recipe carefully the first time
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40940936100446208
+    m_Localized: I just remember the smell of the fresh sizzling cheese
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40945929813622784
+    m_Localized: I had to report to connor about the campsite
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40945993529294848
+    m_Localized: I was too hungry to go to bed without food
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40946103914987520
+    m_Localized: it was getting cold, thought I'd get wood stove lit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40946174630952960
+    m_Localized: I still had to report for the night
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40950323640664064
+    m_Localized: I liked eating in bed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40967089280385024
+    m_Localized: I was already full
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40971622291210240
+    m_Localized: I could've kept it in the refrigerator
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40972945250189312
+    m_Localized: I kept checking the oven but it was still cooking
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40973221172477952
+    m_Localized: thought I'd report for the day in the meantime
+    m_Metadata:
+      m_Items: []
+  - m_Id: 42449876776779776
+    m_Localized: I was woken by some feeling that caused my eyes to drift open
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45408296693792768
+    m_Localized: I smelled the faint scent of a wood fire
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45408497957470208
+    m_Localized: I followed the trail that lead me to the smoke
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45764117948661760
+    m_Localized: I had to talk to connor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47226692775313408
+    m_Localized: Connor didn't make any sense
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47226776405540864
+    m_Localized: but there's not much else I could've done in the dark
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47231257998393344
+    m_Localized: I didn't know what to make of it at the moment
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47231511401463808
+    m_Localized: the only logical thing I could think of was to contact connor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47232161392754688
+    m_Localized: I felt as if I was being watched
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47232188701868032
+    m_Localized: I felt a presence outside
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48663589716361216
+    m_Localized: I occupied most of my days either with a simple maintenance in and around the tower
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48663664102342656
+    m_Localized: or by scanning the densities of trees all around me
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48663752790900736
+    m_Localized: my paranoia for these woods only grew after last night which led me to be extra vigilant moving forward
+    m_Metadata:
+      m_Items: []
+  - m_Id: 49717499856027648
+    m_Localized: I didn't feel comfortable facing my back to an open door
+    m_Metadata:
+      m_Items: []
+  - m_Id: 49717625337020416
+    m_Localized: my paranoia urged me to close the door before sitting down
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52581773968277504
+    m_Localized: The food was cold
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53670533128650752
+    m_Localized: the guy gave out the creepiest vibes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53689747222691840
+    m_Localized: I had to report for the night before preparing for sleep
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53689825647788032
+    m_Localized: I was too hungry
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54736120449728512
+    m_Localized: i was done with it
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54749737215721472
+    m_Localized: connor was on the line
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54750941706584064
+    m_Localized: food was still heating up
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54760897197506560
+    m_Localized: I wasn't sure if i had put in the right weather condition
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55897717654290432
+    m_Localized: generator ran out of gas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56158867205783552
+    m_Localized: I got drenched in the rain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56159098739752960
+    m_Localized: power was out
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56281623717085184
+    m_Localized: there was something very strange about that night
+    m_Metadata:
+      m_Items: []
+  - m_Id: 57357879623680000
+    m_Localized: didn't feel safe going downstairs
+    m_Metadata:
+      m_Items: []
+  - m_Id: 57365163267457024
+    m_Localized: I didn't know what to make of it
+    m_Metadata:
+      m_Items: []
+  - m_Id: 57365171349880832
+    m_Localized: only thing that made sense at the time was to take evidence of it
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58736444024283136
+    m_Localized: I had to check the camp
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63157226604986368
+    m_Localized: it's best if we don't go into too much detail about the story
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63167546274742272
+    m_Localized: i thought he was trying to scare me, but he looked dead serious
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63180664589647872
+    m_Localized: the area beyond that site was closed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63183957466415104
+    m_Localized: I couldn't just turn around, I had to check the source of smoke
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63184048096935936
+    m_Localized: I knew I needed put out campfire before heading back to the tower
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64973097200435200
+    m_Localized: living in a fire tower is not a glamorous job
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64973254042238976
+    m_Localized: imagine being out here alone for weeks at a time - it's not for everyone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64973346031714304
+    m_Localized: but I've always had a fondness for the outdoors
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64994808637603840
+    m_Localized: I want to include the location of this park
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64995550949720064
+    m_Localized: but I dont want anyone seeking out the utter horrors I've seen in these woods
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65620070634225664
+    m_Localized: it was a long hike and it was starting to get cold now
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65623401612050432
+    m_Localized: radio equipment was sitting on a wooden table
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65623550086217728
+    m_Localized: cabin was filled with the aroma of wood, giving me a sense of comfort
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65623738276249600
+    m_Localized: I was finally in my new home for the next few months
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65960282891616256
+    m_Localized: on my first night, being out of my cabin gave me a strange feeling
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65960387011018752
+    m_Localized: being left here alone was somewhat unsettling
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65960748371279872
+    m_Localized: I ascended the stairs to the top of the tower
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65962430220075008
+    m_Localized: osborne fire finder, it's like a giant compass size of a pizza
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65962513942577152
+    m_Localized: we use it to spot the fire on the map
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66735769763889152
+    m_Localized: I drove my RV onto the foot trail
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66736114678284288
+    m_Localized: I remembered mitch said I was going to be on foot from here
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67513801310339072
+    m_Localized: the door was open
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67517356897337344
+    m_Localized: it was getting cold and I had to pee
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67518607752036352
+    m_Localized: I really had to pee before going back up
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67856726842015744
+    m_Localized: my hands were full
+    m_Metadata:
+      m_Items: []
+  - m_Id: 68588266484006912
+    m_Localized: I was on the wrong trail
+    m_Metadata:
+      m_Items: []
+  - m_Id: 68612510056054784
+    m_Localized: I had to make a run
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70775040640466944
+    m_Localized: I went back
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70784527648604160
+    m_Localized: I was second guess my decision to transfer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70835064016388096
+    m_Localized: it was locked
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70899750858571776
+    m_Localized: I threw it off the tower
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71839757232422912
+    m_Localized: I fell off the map
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

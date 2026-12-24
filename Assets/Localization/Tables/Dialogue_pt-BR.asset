@@ -1,0 +1,3887 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Dialogue_pt-BR
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: pt-BR
+  m_SharedData: {fileID: 11400000, guid: 77902798b25dd1e448d8c5be82617a57, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 407543991418893
+    m_Localized: Bem-vindo ao Restaurante Twin River, como você está hoje?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418894
+    m_Localized: Bem, e você?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418895
+    m_Localized: Nada mal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418896
+    m_Localized: Fique à vontade para sentar onde quiser e eu vou te acompanhar!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418897
+    m_Localized: Tudo bem, obrigado.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418921
+    m_Localized: Está bem calmo aqui
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418922
+    m_Localized: Poderia me dizer onde é o banheiro?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418923
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418924
+    m_Localized: ^sair+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418920
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418925
+    m_Localized: Sim, tem sido assim há algum tempo. Desde que a rodovia contornou essa cidade as coisas têm sido bastante lentas.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418926
+    m_Localized: É uma pena. Esse lugar parece legal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418928
+    m_Localized: Poderia me dizer onde é o banheiro?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418929
+    m_Localized: ^sair+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418930
+    m_Localized: É logo ali
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418931
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418932
+    m_Localized: Obrigado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418933
+    m_Localized: ^sair+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418927
+    m_Localized: Costumava ser. Mas os tempos mudam, eu suponho.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543974641664
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418880
+    m_Localized: Quem tá aí?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418881
+    m_Localized: Saia daí
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418882
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418883
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418884
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418885
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418886
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418887
+    m_Localized: Tem alguém aí?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418888
+    m_Localized: Apareça
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418889
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418890
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418891
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418892
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418898
+    m_Localized: Boa noite. Sou a Barbara, você está pronto para pedir?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418899
+    m_Localized: Sim
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418900
+    m_Localized: Não
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418901
+    m_Localized: Ok, sem pressa senhor. Já volto.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418902
+    m_Localized: Obrigado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418903
+    m_Localized: O que você gostaria hoje?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418904
+    m_Localized: Um cheeseburguer com batata fritas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418905
+    m_Localized: Sanduíche de queijo grelhado com anéis de cebola
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418906
+    m_Localized: Um sanduba de almôndega com nuggets de frango
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418907
+    m_Localized: Aha, o nosso hambúrguer é o melhor do Oeste! <br>Gostaria de beber alguma coisa?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418908
+    m_Localized: Gostaria de beber alguma coisa?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418909
+    m_Localized: Muito bem. Gostaria de beber alguma coisa?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418910
+    m_Localized: 'Uma coca grande '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418911
+    m_Localized: Um café
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418912
+    m_Localized: Uma raspadinha de morango
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418913
+    m_Localized: Perfeito. Mais alguma coisa?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418914
+    m_Localized: Só isso mesmo, obrigado.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418915
+    m_Localized: Só isso
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418916
+    m_Localized: Não
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418917
+    m_Localized: Ótimo, vou trazer a comida assim que estiver pronta! Me chame se precisar de mais alguma coisa.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418918
+    m_Localized: Chamo sim
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418919
+    m_Localized: Entendi, muito obrigado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418934
+    m_Localized: Você gostou da comida?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418935
+    m_Localized: Sim, estava ótima
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418936
+    m_Localized: Você gostaria de pedir mais alguma coisa ou eu posso trazer a conta ?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418937
+    m_Localized: 'A conta, por favor '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418938
+    m_Localized: Ok, já volto.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418939
+    m_Localized: Obrigado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418940
+    m_Localized: Aqui está a conta, seu total é {0}$
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418941
+    m_Localized: '[PAGAR {0}$]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418942
+    m_Localized: '[PAGAR {0}$ E 15% DE GORJETA]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418943
+    m_Localized: '[PAGAR {0}$ E 50% DE GORJETA]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418944
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418945
+    m_Localized: ^sair+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418946
+    m_Localized: Espero que você aproveite o resto da sua viagem!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418947
+    m_Localized: Obrigado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418948
+    m_Localized: Obrigado pela gorjeta generosa!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418949
+    m_Localized: Isso ai!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418950
+    m_Localized: Você parece meio perdido
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418951
+    m_Localized: Só cansado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418952
+    m_Localized: Esse lugar tem um café muito bom, se tiver com vontade de tomar um
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418953
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418954
+    m_Localized: Como você pode ver, geralmente prefiro café com leite de baunilha
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418955
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418956
+    m_Localized: Só estou de passagem
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418957
+    m_Localized: E para onde você está indo?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418958
+    m_Localized: Começar no meu novo emprego num parque estadual próximo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418959
+    m_Localized: Ah isso é ótimo, eu não sabia que esses trabalhos ainda existiam
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418960
+    m_Localized: O que você faz ?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418961
+    m_Localized: ^sair+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418962
+    m_Localized: 'Isso não é da sua conta '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418963
+    m_Localized: Eu acho que não
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418964
+    m_Localized: ^sair+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418965
+    m_Localized: Eu trabalho com finanças, sou um analista financeiro de uma grande empresa no centro da cidade
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418966
+    m_Localized: Isso parece interessante
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418967
+    m_Localized: Você gosta do seu trabalho?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418968
+    m_Localized: Sim, é desafiador mas eu gosto. Me mantêm ocupado, disso eu tenho certeza
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418969
+    m_Localized: Isso é impressionante
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418970
+    m_Localized: Sim, eu acho, pode ser uma montanha russa às vezes, mas eu não odeio o que faço
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418971
+    m_Localized: ^sair+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418972
+    m_Localized: Não acho que eu aguentaria um trabalho desses
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418973
+    m_Localized: Não é pra todo mundo, com certeza. Mas acho muito gratificante.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418974
+    m_Localized: ^sair+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418975
+    m_Localized: Longo dia diringindo hein?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418976
+    m_Localized: Para onde você está indo?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418977
+    m_Localized: Estou indo para o norte fazer uma entrega, e você?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418978
+    m_Localized: Sou um funcionário do Parque Estatudal de Ironbark
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418979
+    m_Localized: Então é verdade?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418980
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418981
+    m_Localized: Logo ao fim da estrada
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418982
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418983
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418984
+    m_Localized: Seja lá o que disseram que aconteceu com aquelas crianças naquele dia?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418985
+    m_Localized: Possivelmente
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418986
+    m_Localized: Eu não consigo nem imaginar o que os pais devem estar passando. É o pior pesadelo de qualquer pai.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418987
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418988
+    m_Localized: Não podemos falar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418989
+    m_Localized: Eu não consigo nem imaginar o que os pais devem estar passado. É o pior pesadelo de qualquer pai.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418990
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418991
+    m_Localized: Que?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418992
+    m_Localized: Eu preciso ir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418993
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418994
+    m_Localized: Por favor me deixa em paz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418995
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418996
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418997
+    m_Localized: Como está a comida?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418998
+    m_Localized: Você se importa se eu me juntar a você?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991418999
+    m_Localized: Longo dia no trabalho né?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419000
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419001
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419002
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419003
+    m_Localized: Como está o hambúrger?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419004
+    m_Localized: Esse pequeno pedaço de ceú? Esse lugar é basicamente meu lugar de finais de semana
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419005
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419006
+    m_Localized: Você é novo nessa área?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419007
+    m_Localized: Estou só de passagem
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419008
+    m_Localized: Tenha uma boa viagem!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419009
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419010
+    m_Localized: Eu sou um novo funcionário do Parque Estadual Ironbark
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419011
+    m_Localized: Onde está indo?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419012
+    m_Localized: Sou de Roseburg, esse lugar é meu ponto para o final de semana.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419013
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419015
+    m_Localized: Só passando.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419016
+    m_Localized: Tenha uma boa viagem!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419017
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419018
+    m_Localized: Eu sou um novo funcionário do Parque Estadual Ironbark
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419019
+    m_Localized: Voce deve ter ouvido as notícias então?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419020
+    m_Localized: Quais notícias?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419021
+    m_Localized: Bem, há algumas semanas atrás, três crianças desapareceram no parque. Está em todos os canais.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419022
+    m_Localized: O que aconteceu com elas?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419023
+    m_Localized: Ninguém sabe...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419024
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419025
+    m_Localized: O relatório oficial diz que elas se perderam, mas muitas pessoas aqui acham que aconteceu alguma coisa a mais.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419026
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419027
+    m_Localized: Algo a mais?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419028
+    m_Localized: Tem um boato espalhando que uma criatura pegou elas.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419029
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419030
+    m_Localized: Uma criatura?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419031
+    m_Localized: Sim, você sabe, tipo pé grande ou chupa cabra. As pessoas dizem que tem algo assim vivendo na floresta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419032
+    m_Localized: Você acredita nisso?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419033
+    m_Localized: ^exit+ Eu tenho que ir.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419034
+    m_Localized: 'Um monte de pessoas que vão caminhar ou acampar naquela floresta e acabam desaparecidas '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419035
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419036
+    m_Localized: Alguns voltam com histórias que você nem acredita
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419037
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419038
+    m_Localized: Alguns nunca voltaram
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419039
+    m_Localized: ^exit+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419040
+    m_Localized: '[nomarkup][STATIC][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419041
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419042
+    m_Localized: '[nomarkup][STATIC][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419043
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419044
+    m_Localized: Novato, eu ainda não memorizei seu nome, qual é mesmo?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419045
+    m_Localized: Quem é você?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419046
+    m_Localized: Eu sou JackGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419047
+    m_Localized: Eu vi sua luz acender. Devo dizer que ver a Torre 11 viva de novo é revigorante
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419048
+    m_Localized: Quem é você?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419049
+    m_Localized: Sou Connor. Torre de Incêndio 12.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419050
+    m_Localized: Você estava olhando?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419051
+    m_Localized: Esse não é o seu trabalho? Eu tive que cobrir a sua área até você chegar.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419052
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419053
+    m_Localized: Você estava olhando? Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419054
+    m_Localized: Esse não é seu trabalho? Eu tive que cobrir sua área até você chegar. Sou Connor. Torre de Incêndio 12
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419055
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419056
+    m_Localized: Me chamo Connor. Torre de incêndio 12. Eu vi sua luz acender.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419057
+    m_Localized: Achei que eu ia estar sozinho por aquiGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419058
+    m_Localized: Você estava olhando?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419059
+    m_Localized: 'Não é esse o trabalho? Eu tive que cobrir sua área até você chegar. '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419060
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419061
+    m_Localized: Você nunca está sozinho nessa floresta, eu tive que cobrir sua área até você chegar.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419062
+    m_Localized: Obrigado, eu acho?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419063
+    m_Localized: Então, qual é?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419064
+    m_Localized: O que?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419065
+    m_Localized: Seu nome?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419066
+    m_Localized: Ah, é Jack, Jack NelsonGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419067
+    m_Localized: De qualquer forma, o que traz você a este nosso paraíso imponente?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419068
+    m_Localized: Apenas buscando alguma mudançaGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419069
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419070
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419071
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419072
+    m_Localized: Fui transferido, da IronHorseGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419073
+    m_Localized: Um cara experiente. Posso ver porque o Mitch escolheu você
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419074
+    m_Localized: Estou muito cansadoGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419075
+    m_Localized: Estou muito cansadoGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419076
+    m_Localized: Você tem uma fogueira acesa?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419077
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419078
+    m_Localized: NãoGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419079
+    m_Localized: É melhor acender alguma. A temperatura logo vai cair. Você não quer ficar tremendo durante a tempestade.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419080
+    m_Localized: Entendi, obrigado Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419081
+    m_Localized: Não estou vendo a fumaça, você já acendeu?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419082
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419083
+    m_Localized: O fogão a lenha deve estar perto da entrada, acenda-o
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419084
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419085
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419086
+    m_Localized: Não tem lenhaGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419087
+    m_Localized: Não tem lenha? Deve ter bastante na cabine, foi só o que Marley fez
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419088
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419089
+    m_Localized: A gasolina deve estar na sua cabine, mas se não estiver, você pode sempre pegar suprimentos no armazém
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419090
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419091
+    m_Localized: Marley?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419092
+    m_Localized: O funcionário que estava no posto de vigia antes de você.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419093
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419094
+    m_Localized: Ela era uma mulher corajosa.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419095
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419096
+    m_Localized: De qualquer forma, é melhor você acender a fogueira, pois não vai querer ficar sem ela durante a tempestade.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419097
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419098
+    m_Localized: Deve ter gasolina na sua cabine, mas se não tiver, você sempre pode pegar suprimentos no barraco de armazenamento
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419099
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419100
+    m_Localized: Aha! Estou vendo. Estou vendo a fumaça.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419101
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419102
+    m_Localized: É bom ver a Torre 11 viva de novo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419103
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419104
+    m_Localized: Você já se apresentou para a noite?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419105
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419106
+    m_Localized: Você já se apresentou para a noite?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419107
+    m_Localized: Sim, tá feitoGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419108
+    m_Localized: Muito bem, de qualquer forma, acho que vou encerrar o dia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419109
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419110
+    m_Localized: Torre 12 desligando. <br>Tenha uma boa noite, Novato.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419111
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419112
+    m_Localized: Não deixe os pernilongos te picarem
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419114
+    m_Localized: '[EXIT] Boa noite. Câmbio e desligo.Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419115
+    m_Localized: Você já se apresentou para a noite?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419116
+    m_Localized: Não, deixa eu fazer isso aquiGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419117
+    m_Localized: É melhor você começar então, aqui no Ironbark você é OBRIGADO a se apresentar todas as noites antes de ir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419118
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419119
+    m_Localized: Você não vai querer desapontar o Mitch na sua primeira noite
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419120
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419121
+    m_Localized: '[nomarkup][Unintellegible][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419122
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419123
+    m_Localized: '[nomarkup][Unintellegible][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419124
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419125
+    m_Localized: '[nomarkup][Unintellegible][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419126
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419127
+    m_Localized: '[nomarkup][STATIC][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419128
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419129
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419130
+    m_Localized: Connor?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419131
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419132
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419133
+    m_Localized: Você está ouvindo, Novato?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419134
+    m_Localized: To aquiGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419135
+    m_Localized: Torre 11, câmbio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419136
+    m_Localized: Acho que vou encerrar por hoje
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419137
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419138
+    m_Localized: Torre 12 encerrando. <br> Tenha uma boa noite, Novato
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419139
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419140
+    m_Localized: Não deixe os pernilongos te picarem
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419141
+    m_Localized: '[EXIT] Boa noite, Connor. Falo com você amanhãGreen'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419143
+    m_Localized: '[nomarkup][STATIC][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419144
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419145
+    m_Localized: Novato, você está ouvindo?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419146
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419147
+    m_Localized: É o Connor da Torre 12, você está ouvindo?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419148
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419149
+    m_Localized: Torre 11, tá na escuta?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419150
+    m_Localized: Entendido, Connor. O que está acontecendo?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419151
+    m_Localized: Estou aqui Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419152
+    m_Localized: FILHO DA PUTA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419153
+    m_Localized: Com licença?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419154
+    m_Localized: O quê?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419155
+    m_Localized: Ninguém se preocupa mais em conseguir uma licença para acampar hoje em dia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419156
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419157
+    m_Localized: Você está vendo a fumaça ao norte de sua posição?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419159
+    m_Localized: Preciso que você confirme
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419160
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419161
+    m_Localized: Está vendo aquela fumaça no norte?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419162
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419163
+    m_Localized: Você vê aquela fumaça branca no norte?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419164
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419165
+    m_Localized: Sim, estou vendoGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419166
+    m_Localized: Parece estar no setor Lacey Trail, que NÃO está registrado como um local de acampamento.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419167
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419168
+    m_Localized: Pessoas assim não se preocupam em limpar a própria sujeira
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419169
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419170
+    m_Localized: E os riscos de incêndio são altos nessa temporada
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419171
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419172
+    m_Localized: Se importa de dar uma checada?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419173
+    m_Localized: Ok, estou indo para o norte, vou relatar o que aconteceuGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419174
+    m_Localized: Sim, você tem mais algum detalhe?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419175
+    m_Localized: Não tem mais informações agora, apenas siga a Lacey Trail e fique atento a qualquer sinal de fogueira ou qualquer perigo em potencial ao longo do caminho
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419176
+    m_Localized: Certo, to indo para o norte e depois relato o que aconteceu.Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419177
+    m_Localized: É seguro?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419178
+    m_Localized: Fique alerta e leve seu spray para ursos que você ficará bem
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419179
+    m_Localized: Certo, to indo para o norte e depois relato o que aconteceu.Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419180
+    m_Localized: Você tem mais algum detalhe?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419181
+    m_Localized: Não tem mais informações agora, apenas siga a Lacey Trail e fique atento a qualquer sinal de fogueira ou qualquer perigo em potencial ao longo do caminho
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419182
+    m_Localized: Certo, to indo para o norte e depois relato o que aconteceu.Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419183
+    m_Localized: Toma cuidado lá fora
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419184
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419185
+    m_Localized: Não se esqueça de levar seu spray para ursos nessa floresta, Novato.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419186
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419187
+    m_Localized: Câmbio e desligo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419189
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419190
+    m_Localized: Connor, tá na escuta?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419191
+    m_Localized: Torre 12, na escuta?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419192
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419193
+    m_Localized: Ei Coonor, tá na escuta?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419194
+    m_Localized: Alto e claro, Novato<br>Eu tava cozinhando um quentin-.. primeiro, qual o seu status?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419195
+    m_Localized: '[FALAR SOBRE O ACAMPAMENTO]Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419196
+    m_Localized: Ta brincando comigo?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419197
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419198
+    m_Localized: Filho da puta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419199
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419200
+    m_Localized: Eles nunca aprendem, né?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419201
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419202
+    m_Localized: O que você quer dizer?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419203
+    m_Localized: De quem você ta falando?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419204
+    m_Localized: Eu to cansado desses arrombados, é inecreditável
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419205
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419206
+    m_Localized: Isso vem acontecendo muito?VerdeGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419207
+    m_Localized: Essa é a terceira vez só nesse mês!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419208
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419209
+    m_Localized: Notou mais alguma coisa nessa floresta?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419210
+    m_Localized: Não, nadaGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419211
+    m_Localized: Sabe, ouvi dos guardas florestais que muitos acampantes têm ido para aquela área ultimamente por causa do desaparecimento das três crianças
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419212
+    m_Localized: Crianças desapareceram naquela área?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419213
+    m_Localized: Desaparecimento de crianças?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419214
+    m_Localized: '[MENCIONAR O GRITO]Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419215
+    m_Localized: Um grito?<br>Deve ter sido uma dessas  raposas vermelhas, elas sooam praticamente como uma mulher gritando à noite.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419216
+    m_Localized: Foi um grito de homemGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419217
+    m_Localized: Eu não sei do que você está falando, Novato.<br>Mas eu escutei dos guardas que muitos acampantes andam se reunindo naquela área por causa dos desaparecimentos das três crianças
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419218
+    m_Localized: Crianças desapareceram naquela área?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419219
+    m_Localized: Faz mais ou menos um mês.<br> Elas estavam caminhando com as suas famílias. Elas sairam da tilha e simplesmente sumiraram. Nenhum rastro delas desde então.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419220
+    m_Localized: O que isso tem a ver com os acampantes?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419221
+    m_Localized: Bem, as pessoas começaram a espalhar rumores de que a área pode estar sendo assombrada por algumas "entidades"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419222
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419223
+    m_Localized: O que aconteceu com aquelas crianças?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419224
+    m_Localized: A gente não sabe, os pais delas disseram que alguns assobios fizeram com que elas fossem para fora da trilha, é inecreditável.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419225
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419226
+    m_Localized: O pessoal começou a espalhar rumores de que a área talvez seja assombrada por algumas "entidades".
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419227
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419228
+    m_Localized: É uma loucura, eu sei. <br> Seria de se esperar que esses rumores assustassem as pessoas, mas aparentemente é o contrário.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419229
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419230
+    m_Localized: Às vezes, eu só queria que fossem verdadeiras
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419231
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419232
+    m_Localized: Bem... pelo menos agora você sabe por que o Mitch teve que ocupar a Torre 11 com "urgência"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419233
+    m_Localized: Isso é perturbadorGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419234
+    m_Localized: Novato?<br>Eu espero que você não acredite nesses boatos, ou acredita?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419235
+    m_Localized: NãoGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419236
+    m_Localized: Ah, com certeza nãoGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419237
+    m_Localized: Feliz em ajudarGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419238
+    m_Localized: Ótimo, de qualquer forma, obrigado por vigiar.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419239
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419240
+    m_Localized: 'Eu preciso contatar as autoridades para que eles possam cuidar desse tumulto logo pela manhã, a gente não pode mais tolerar esses panacas '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419241
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419242
+    m_Localized: Se eles encontrarem eles eu vou pessoalmente garantir de que eles nunca mais pisem na floresta de novo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419243
+    m_Localized: ConcordoGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419244
+    m_Localized: Se cuida, novato. Câmbio e desligo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419245
+    m_Localized: Você também. Câmbio e desligoGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419246
+    m_Localized: Me mantenha atualizado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419247
+    m_Localized: Beleza. Câmbio e desligo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419248
+    m_Localized: Câmbio e desligoGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419249
+    m_Localized: Novato, ta aí?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419250
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419251
+    m_Localized: '[nomarkup][STATIC][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419252
+    m_Localized: ..Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419253
+    m_Localized: Novato, ta na escuta?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419254
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419255
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419256
+    m_Localized: O que foi?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419257
+    m_Localized: Connor?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419258
+    m_Localized: '*BOCEJO*<br>Acabei de reportar a bunda deles para as autoridades'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419259
+    m_Localized: Bom trabalhoGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419260
+    m_Localized: O que eles falaram?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419261
+    m_Localized: Não se preocupe, a agência de serviço florestal vai lidar com isso assim que amanhecer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419262
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419263
+    m_Localized: Que alívioGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419264
+    m_Localized: Espero que eles consigam encontra-los e que puxem a orelha deles
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613184
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613185
+    m_Localized: '*Bocejo* Vou ficar de olho nas coisas agora, você fica cuidando das fumaças daqui para frente.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613186
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613187
+    m_Localized: A propósito, não vi seu nome aqui, você já se apresentou pra essa noite?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613188
+    m_Localized: Eu estava começando a fazer issoGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613189
+    m_Localized: Eu esqueciGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613190
+    m_Localized: Foi oque escolhi fazerGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613191
+    m_Localized: Falando de dever, não estou vendo seu nome aqui, você já se apresentou pra essa noite?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613192
+    m_Localized: Eu já ia fazer isso Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613193
+    m_Localized: Eu esqueciGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613194
+    m_Localized: É melhor fazer logo, Mitch não está com um bom humor hoje.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613195
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613196
+    m_Localized: Você consegue Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613197
+    m_Localized: '*BOCEJO*<br> Sabe de uma coisa? Acho que vou para a cama agora.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613198
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613199
+    m_Localized: Eu sei que tem sido um dia duro, mas você tá fazendo um bom trabalho aí.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613200
+    m_Localized: Obrigad, ConnorGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613201
+    m_Localized: O prazer é todo meuGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613202
+    m_Localized: Estou cansando pra carambaGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613203
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613204
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613205
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613206
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613207
+    m_Localized: '*BOCEJO*<br>Torre 12 encerrando, câmbio e desligo'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613208
+    m_Localized: Boa noite, ConnerGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613209
+    m_Localized: Câmbio e desligoGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613210
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613211
+    m_Localized: O que foi?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613212
+    m_Localized: Connor?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613213
+    m_Localized: '*BOCEJO*<br>Acabei de relatar a bunda deles para as autoridades'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613214
+    m_Localized: Bom trabalho Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613215
+    m_Localized: O que eles te disseram?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613216
+    m_Localized: Não se preocupe, a agência do serviço da floresta vai cuidar disso no primeiro horário da manhã
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613217
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613218
+    m_Localized: Que alívioGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613219
+    m_Localized: Espero que eles consigam encontrar eles e briguem com eles
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613220
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613221
+    m_Localized: '*BOCEJO*<br>Vou te dizer uma coisa, acho que vou dormir agora'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613222
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613223
+    m_Localized: Eu sei que tem sido um dia difícil mas você esta fazendo um excelente trabalho aí em cima
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613224
+    m_Localized: Valeu, ConnorGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613225
+    m_Localized: Boa noiteGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613226
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613227
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613228
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613229
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613230
+    m_Localized: '*BOCEJO*Torre 12 encerrando, câmbio e desligo'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613231
+    m_Localized: '[SAIR] Boa noite, ConnorGreen'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613232
+    m_Localized: '[SAIR] Câmbio e desligoGreen'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613233
+    m_Localized: '[nomarkup][STATIC][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613234
+    m_Localized: Connor, tá na escuta?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613235
+    m_Localized: AcordaGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613236
+    m_Localized: '[nomarkup][STATIC][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613237
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613238
+    m_Localized: '[nomarkup][STATIC][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613239
+    m_Localized: Tá na escuta?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613240
+    m_Localized: Preciso falar com você, é urgenteGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613241
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613242
+    m_Localized: Olá?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613243
+    m_Localized: Tá ai?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613244
+    m_Localized: Você tem ideia de que horas são?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613245
+    m_Localized: Tem algo do lado de fora da minha portaGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613246
+    m_Localized: E isso não pode esperar até de manhã?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613247
+    m_Localized: '[MENCIONAR A CAVEIRA]Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613248
+    m_Localized: Tem algo de estranho nesse lugarGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613249
+    m_Localized: Agora você está começando a parecer como Marley, o que foi?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613250
+    m_Localized: '[MENCIONAR A CAVEIRA]Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613251
+    m_Localized: '*SUSPIRO*<br>Vou te dizer uma coisa, Novato-<br>Provavelmente é melhor ignorar essas crianças brincando, acho que foi por isso que Marley se cansou.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613252
+    m_Localized: Eu não acho que sejam crianças brincandoGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613253
+    m_Localized: E se isso não for uma pegadinha?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613254
+    m_Localized: Essas crianças podem ser muito criativas com essas pegadinhas. Eles assistem muitos filmes de terror, talvez tenham pensado que seria engraçado.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613255
+    m_Localized: isso parece um verdadeiro ritualGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613256
+    m_Localized: Isso é sério. você não entende, não é?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613257
+    m_Localized: Não vamos nos deixar levar, Novato.<br>Estamos no meio do nada.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613258
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613259
+    m_Localized: Tudo bem, aqui está o que vamos fazer. Vou mandar alguém ver você amanhã
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613260
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613261
+    m_Localized: Por enquanto, só tranca sua porta, respira fundo e tenta dar uma descansada. A gente não tem muito o que fazer no escuro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613262
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613263
+    m_Localized: A manhã vai chegar antes de você perceber
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613264
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613265
+    m_Localized: '*BOCEJO* Tenta dar uma dormida, Jack.<br>Câmbio e desligo.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613266
+    m_Localized: ^sair+...Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613267
+    m_Localized: ^sair+. Desculpa incomodarGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613268
+    m_Localized: ^sair+Boa noite, ConnorGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613269
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613270
+    m_Localized: Você acabou de me dar um ataque cardíacoYellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613271
+    m_Localized: Eu entendo que a solidão pode fazer com que sua mente faça pegadinhas com você
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613272
+    m_Localized: Qual o seu nome?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613273
+    m_Localized: Nomes podem ser enganosos.<br>Me chame de Silas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613274
+    m_Localized: Quem é você?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613275
+    m_Localized: Não precisa ficar alarmado.<br>..Eu sou um trabalhador, só estava fazendo uma manutenção de rotina na torre de rádio logo ali.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613276
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613277
+    m_Localized: Pensei em dar Oi pro novato que todo mundo ta falando a respeito
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613278
+    m_Localized: Prazer em te conhecerYellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613279
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613280
+    m_Localized: Então, você costuma trabalhar até tarde assim?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613281
+    m_Localized: Você costuma trabalhar até tarde assim?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613282
+    m_Localized: O que você está fazendo aqui?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613283
+    m_Localized: Não precisa ficar alarmado.<br>..Eu sou um trabalhador, só estava fazendo uma manutenção de rotina na torre de rádio logo ali.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613284
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613285
+    m_Localized: Pensei em dar Oi pro novato que todo mundo ta falando a respeito
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613286
+    m_Localized: Prazer em te conhecerYellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613287
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613288
+    m_Localized: Você geralmente trabalha até tarde assim?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613289
+    m_Localized: Você geralmente trabalha até tarde assim?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613290
+    m_Localized: Quem é você?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613291
+    m_Localized: Não precisa ficar alarmado.<br>..Eu sou um trabalhador, só estava fazendo uma manutenção de rotina na torre de rádio logo ali.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613292
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613293
+    m_Localized: Pensei em dar Oi pro novato que todo mundo ta falando a respeito
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613294
+    m_Localized: Prazer em te conhecerYellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613295
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613296
+    m_Localized: Então, você costuma trabalhar até tarde assim?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613297
+    m_Localized: Você costuma trabalhar até tarde assim?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613298
+    m_Localized: O que você está fazendo aqui?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613299
+    m_Localized: Não precisa se preocupar.<br>..Eu sou um trabalhador, só estava fazendo uma manutenção de rotina na torre de rádio bem ali.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613300
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613301
+    m_Localized: Pensei em dar Oi pro novato que todo mundo ta falando a respeito
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613302
+    m_Localized: Prazer te conhecerYellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613303
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613304
+    m_Localized: Então, você costuma trabalhar até tarde assim?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613305
+    m_Localized: Você costuma trabalhar até tarde assim?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613306
+    m_Localized: Quem é você?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613307
+    m_Localized: Não precisa se preocupar.<br>..Eu sou um trabalhador, só estava fazendo uma manutenção de rotina na torre de rádio bem ali.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613308
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613309
+    m_Localized: Pensei em dar Oi pro novato que todo mundo ta falando a respeito
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613310
+    m_Localized: Qual o seu nome?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613311
+    m_Localized: Nomes podem enganar.<br>Pode me chamar de Silas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613312
+    m_Localized: Prazer em te conhecerYellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613313
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613314
+    m_Localized: Então, você costuma trabalhar até tarde assim?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613315
+    m_Localized: Você costuma trabalhar até tarde assim?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613316
+    m_Localized: O que você está fazendo aqui?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613317
+    m_Localized: Não precisa se preocupar.<br>..Eu sou um trabalhador, só estava fazendo uma manutenção de rotina na torre de rádio bem ali.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613318
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613319
+    m_Localized: Pensei em dar Oi pro novato que todo mundo ta falando a respeito
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613320
+    m_Localized: Qual o seu nome?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613321
+    m_Localized: Nomes podem enganar.<br>Pode me chamar de Silas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613322
+    m_Localized: Prazer em te conhecerYellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613323
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613324
+    m_Localized: Então, você costuma trabalhar até tarde assim?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613325
+    m_Localized: Você costuma trabalhar até tarde assim?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613326
+    m_Localized: ..Todo domingo. Só to tentando manter as linhas de comunicação abertas.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613327
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613328
+    m_Localized: A gente precisa garantir que as mensagens certas cheguem nos lugares certos, não concorda?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613329
+    m_Localized: Certo, dependemos das informações sobre os avistamentos de incêndiosYellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613330
+    m_Localized: Eu concordo, riscos de incêndios são altos nessa temporadaYellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613331
+    m_Localized: Sem dúvidas.<br>Mas alguns incêndios são feitos para queimar, e nenhuma precaução podem pará-los.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613332
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613333
+    m_Localized: O que você quer dizer?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613334
+    m_Localized: A natureza tem seus próprios planos. Algumas coisas não podem ser controladas, não importa o quanto tentamos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613335
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613336
+    m_Localized: E algumas vezes, desastres são apenas uma forma de limpeza. Uma forma da terra se auto purificar.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613337
+    m_Localized: Eu preciso voltar para a torre agoraYellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613338
+    m_Localized: Já tá ficando tardeYellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613339
+    m_Localized: Te vejo por aí, Silas?Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613340
+    m_Localized: Tenha uma boa noite, Jack.<br>Espero que durma bem. Mas lembre-se...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613341
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613342
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613343
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613344
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613345
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613346
+    m_Localized: A curiosidade pode te levar a lugares que você não quer ir.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613347
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613348
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613349
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613350
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613351
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613352
+    m_Localized: Adeus, Jack.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613353
+    m_Localized: ^SAIR+...Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613354
+    m_Localized: Minha nossa senhora por que você demorou tanto aí?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613355
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613356
+    m_Localized: 'Eu fiquei batendo na porta por horas, me pediram pra checar você.<br>O que você ta fazendo, meu chapa? '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613357
+    m_Localized: 'Eu tava ajudando um cara que se perdeu na trilhaYellow '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613358
+    m_Localized: A essa hora?<br>Que Deus seja piedoso
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613359
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613360
+    m_Localized: Enfim, consegui seus suprimentos para a torre, só o essencial
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613361
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613362
+    m_Localized: Só terminando o relatatórioYellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613363
+    m_Localized: Não se preocupa, mano.<br>Consegui seus suprimentos pra torre, só o essencial
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613364
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613365
+    m_Localized: Nada de maisYellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613366
+    m_Localized: Enfim, consegui seus suprimentos para a torre, só o essencial
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613367
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613368
+    m_Localized: Aqui está<br>Acho que vou desmaiar se continuar segurando isso por mais um segundo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613369
+    m_Localized: ^PEGAR SUPRIMENTOS+Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613370
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613371
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613372
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613373
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613374
+    m_Localized: O que você estava fazendo lá, na noite passada?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613375
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613376
+    m_Localized: O que você quer dizer?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613377
+    m_Localized: No Norte, o que você estava fazendo lá?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613378
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613379
+    m_Localized: Eu não ficaria lá de bobeira amigo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613380
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613381
+    m_Localized: Tem coisas sinistras lá, mano
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613382
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613383
+    m_Localized: Me pediram para investigar a fumaça de uma fogueira
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613384
+    m_Localized: Jesus amado tenha piedade..
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613385
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613386
+    m_Localized: Tem coisas sinistras lá, mano
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613387
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613388
+    m_Localized: Linces e ursos...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613389
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613390
+    m_Localized: Você precisa tomar cuidado lá fora mano, essa floresta não é normal e tem coisas por lá que adorariam tirar um pedaço seu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613391
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613392
+    m_Localized: Sem mencionar que você estaria bem longe de qualquer ajuda, caso algo aconteça
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613393
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613394
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613395
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613396
+    m_Localized: Tenho o suficiente para me manter ocupado aquiYellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613397
+    m_Localized: Com certeza, é um trabalho que não para
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613398
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613399
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613400
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613401
+    m_Localized: Escutei que você anda meio inquieto. <br>Ta tudo certo?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613402
+    m_Localized: Só estou me acostumando com o novo ambienteYellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613403
+    m_Localized: Esse é o espírito!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613404
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613405
+    m_Localized: Você notou alguma coisa fora do comum na sua caminhada pro Norte ontem?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613406
+    m_Localized: ^MENCIONAR A CAVEIRA+Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613407
+    m_Localized: ^MENCIONAR A CAVEIRA+Yellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613408
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613409
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613410
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613411
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613412
+    m_Localized: Porra, que Deus tenha piedade...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613413
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613414
+    m_Localized: Você tirou uma foto antes de limpar?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613415
+    m_Localized: NãoYellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613416
+    m_Localized: Eu não pensei nissoYellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613417
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613418
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613419
+    m_Localized: Você sabe que é melhor que a gente não pense sobre nessas coisas, né mano.<br>Além disso, não tem nada que a gente possa fazer sem evidências.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613420
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613421
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613422
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613423
+    m_Localized: Enfim, está ficando tarde, é melhor eu ir indo. Só fique de vigia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613424
+    m_Localized: Obrigado pelos suprimentosYellow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613425
+    m_Localized: '...Yellow'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613426
+    m_Localized: Você ta na escuta agora?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613427
+    m_Localized: Estou aquiGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613428
+    m_Localized: Aqui é o jackGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613429
+    m_Localized: Alto e claroGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613430
+    m_Localized: '*SUSPIRO*Finalmente. Eu venho tentado falar com você há um tempo já. Onde você tava?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613431
+    m_Localized: Desci para pegar lenhaGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613432
+    m_Localized: Não demore tanto assim só para pegar umas lenhas.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613433
+    m_Localized: Encontrei o cara que trabalha na torre de rádioGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613434
+    m_Localized: Encontrei o Silas lá embaixoGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613435
+    m_Localized: Encontrou quem?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613436
+    m_Localized: O cara que cuida daquela torre de rádio aqui pertoGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613437
+    m_Localized: O trabalhador da torre de rádioGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613438
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613439
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613440
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613441
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613442
+    m_Localized: '*DESDÉM* Isso sobre ontem?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613443
+    m_Localized: Que?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613444
+    m_Localized: O que você quer dizer?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613445
+    m_Localized: Ta me tirando agora?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613446
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613447
+    m_Localized: O que você quer dizer?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613448
+    m_Localized: Aquela torre de rádio ta fora de serviço faz anos já
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613449
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613450
+    m_Localized: 'Foi fechada anos atrás, depois que um raio fritou todo os sistemas, e o preço de reparo foi considerado muito alto. '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613451
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613452
+    m_Localized: A data de reparo foi adiada até a próxima grande verba, algo que não vai acontecer muito cedo, segundo o Mitch.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613453
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613454
+    m_Localized: então com quem eu acabei de falar?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613455
+    m_Localized: Olha, se o que você ta dizendo é verdade, pode ser algum outro desses idiotas pregando alguma peça em você
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613456
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613457
+    m_Localized: As pessoas podem ser estranhas as vezes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613458
+    m_Localized: Você tá certo, é melhor ignorarGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613459
+    m_Localized: Mas, se disfarçar de funcionário é estritamente proibido de acordo com a política do parque.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613460
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613461
+    m_Localized: Eu não acho que ele era só um visitanteGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613462
+    m_Localized: O que você tá querendo dizer?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613463
+    m_Localized: Ele sabia meu nomeGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613464
+    m_Localized: Sabia seu nome?<br>Você acha que ele anda escutando?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613465
+    m_Localized: É possivelGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613466
+    m_Localized: De qualquer modo, se disfarçar de funcionário é estritamente proibido de acordo com a política do parque.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613467
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613468
+    m_Localized: Eu não tenho certezaGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613469
+    m_Localized: De qualquer modo, se disfarçar de funcionário é estritamente proibido de acordo com a política do parque.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613470
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613471
+    m_Localized: Eu não seiGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613472
+    m_Localized: De qualquer modo, se disfarçar de funcionário é estritamente proibido de acordo com a política do parque.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613473
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613474
+    m_Localized: Ele sabia meu nomeGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613475
+    m_Localized: Sabia seu nome?<br>Você acha que ele anda escutando?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613476
+    m_Localized: É possivelGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613477
+    m_Localized: De qualquer modo, se disfarçar de funcionário é estritamente proibido de com acordo com a política do parque.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613478
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613479
+    m_Localized: Eu não tenho certezaGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613480
+    m_Localized: De qualquer modo, se disfarçar de funcionário é estritamente proibido de acordo com a política do parque.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613481
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613482
+    m_Localized: Eu não seiGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613483
+    m_Localized: De qualquer modo, se disfarçar de funcionário é estritamente proibido de acordo com a política do parque.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613484
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613485
+    m_Localized: Na próxima vez que ver ele, pega as informações dele ou tira uma foto.<br> A gente precisa entender isso.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613486
+    m_Localized: BelezaGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613487
+    m_Localized: Deixa comigoGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613488
+    m_Localized: 'Enfim, to vendo que você já '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613489
+    m_Localized: Boa noite, ConnorGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613490
+    m_Localized: 'É, eu tambémGreen '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613491
+    m_Localized: Torre 12, encerrando. Câmbio e desligo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613492
+    m_Localized: ^SAIR+...Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613493
+    m_Localized: ^SAIR+ Boa noite. Câmbio e desligoGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613494
+    m_Localized: Estou vendo uma fumaça saindo da sua torre, não me diga que você não esta lá
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613495
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613496
+    m_Localized: Novato...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613497
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613498
+    m_Localized: Está ai?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613499
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613500
+    m_Localized: Alô? Alguém está aí?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613501
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613502
+    m_Localized: Eu... Eu preciso de ajuda
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613503
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613504
+    m_Localized: Por favor, alguém responda
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613505
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613506
+    m_Localized: Alô?<br>Alguém consegue me ouvir?<br>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613507
+    m_Localized: Aqui é o Jack, Torre 11Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613508
+    m_Localized: Te ouço alto e claroGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613509
+    m_Localized: Quem é?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613510
+    m_Localized: Ah, graças a deus... estou perdido e eu... eu estou começando a surtar.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613511
+    m_Localized: O que está acontecendo?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613512
+    m_Localized: Respire profundamenteGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613513
+    m_Localized: Ok... Ok... *RESPIRAÇAO PROFUNDA*
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613514
+    m_Localized: O que está acontecendo?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613515
+    m_Localized: Qual é a situação?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613516
+    m_Localized: Eu.. Eu nem sei por onde começar. Eu sai para explorar a area.. e perdi a noção do tempo.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613517
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613518
+    m_Localized: E agora tá escuro, e eu não consigo lembrar o caminho de volta pro meu caminhão
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613519
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613520
+    m_Localized: Eu acho... Eu acho que estou perdido.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613521
+    m_Localized: Pode descrever suas roupas?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613522
+    m_Localized: Estou vestindo uma jaqueta vermelha, calças de camuflagem e uma mochila verde.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613523
+    m_Localized: Que equipamentos você tem com você?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613524
+    m_Localized: Eu tenho uma lanterna, uma bússola, um rádio completamente carregado, um sinalizador e um pouco do meu equipamento de acampamento
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613525
+    m_Localized: Qual é a sua localização atual?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613526
+    m_Localized: Qual é a sua localização atual?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613527
+    m_Localized: Qual é a sua localização atual?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613528
+    m_Localized: Que equipamentos você tem com você?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613529
+    m_Localized: Eu tenho uma lanterna, uma bússola, um rádio completamente carregado, um sinalizador e um pouco do meu equipamento de acampamento
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613530
+    m_Localized: Pode descrever suas roupas?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613531
+    m_Localized: Estou vestindo uma jaqueta vermelha, calças de camuflagem e uma mochila verde.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613532
+    m_Localized: Qual é a sua localização atual?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613533
+    m_Localized: Qual é a sua localização atual?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613534
+    m_Localized: E-Estou no meio da floresta, nessa trilha cercada por árvores. Tudo parece diferente a noite.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613535
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613536
+    m_Localized: Eu achava que atirando alguns sinalizadores chamaria a atenção de alguem, mas ninguém veio ate agora.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613537
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613538
+    m_Localized: Tudo que isso fez foi iluminar as árvores e fazer tudo ficar mais assustador. Eu so quero achar um caminho pra fora daqui.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613539
+    m_Localized: Pode descrever o que tem ao seu redor?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613540
+    m_Localized: Estou cercado de árvores e eu lembro ter passado por um riacho mais cedo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613541
+    m_Localized: Pra que direção você tá olhando agora?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613542
+    m_Localized: Tô indo pra Oeste agora, porque lembro que fui pro Leste quando eu cheguei
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613543
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613544
+    m_Localized: Você lembra de algum ponto de referência?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613545
+    m_Localized: Eu lembro de ter passado por um riacho mais cedo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613546
+    m_Localized: Pra que direção você tá olhando agora?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613547
+    m_Localized: Tô indo pra Oeste agora, porque lembro que fui pro Leste quando eu cheguei
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613548
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613549
+    m_Localized: Pra que direção você tá olhando agora?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613550
+    m_Localized: Tô indo pra Oeste agora, porque lembro que fui pro Leste quando eu cheguei
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613551
+    m_Localized: Você lembra de algum ponto de referência?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613552
+    m_Localized: Eu lembro de ter passado por um riacho mais cedo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613553
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613554
+    m_Localized: Oh graças a Deus.. Eu estou vendo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613555
+    m_Localized: Vendo o quê?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613556
+    m_Localized: O que foi?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613557
+    m_Localized: Eu estou na interseção das trilhas agora, mas não consigo lembrar se eu devo pegar o caminho da direita ou da esquerda para voltar para o início da trilha?<br>Pode me ajudar?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613558
+    m_Localized: Pega a trilha da direitaGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613559
+    m_Localized: Eu vou ser honesto, eu estava achando que era a trilha da esquerda, mas se você disse - vou pra direita!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613560
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613561
+    m_Localized: Pega a trilha da esquerdaGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613562
+    m_Localized: Aha! Eu sabia! Parecia familiar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613563
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613564
+    m_Localized: ^sair+ deixa eu dar uma olhada no mapa e já te faloGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613565
+    m_Localized: Eu não conseguiria confiar em mim mesmo para tomar essa decisão. Obrigado por me ajudar com isso!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613566
+    m_Localized: De nadaGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613567
+    m_Localized: Tomar decisões no escuro pode ser desafianteGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613568
+    m_Localized: Espero que você chegue ao início da trilha em segurançaGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613569
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613570
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613571
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613572
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613573
+    m_Localized: ESTOU BEM AQUI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613574
+    m_Localized: O que?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613575
+    m_Localized: O que você quer dizer?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613576
+    m_Localized: Eu consigo te ouvir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613577
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613578
+    m_Localized: Eu consigo ouvir seus assobios
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613579
+    m_Localized: Esse não é euGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613580
+    m_Localized: Estou na minha torreGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613581
+    m_Localized: O quê? EU ESTOU TE VENDO atrás das árvores à minha direita
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613582
+    m_Localized: Tem certeza?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613583
+    m_Localized: Esse não é euGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613584
+    m_Localized: Voce está me assustando, cara da torre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613585
+    m_Localized: Fique onde você estáGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613586
+    m_Localized: CorreGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613587
+    m_Localized: Como que ele pareceGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613588
+    m_Localized: Alô?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613589
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613590
+    m_Localized: Ainda está ai?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613591
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613592
+    m_Localized: Ambas as trilhas se parecem
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613593
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613594
+    m_Localized: Eu to muito ansioso com o receio de errar e acabar indo pra mais longe da estrada. Por favor me ajuda.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613595
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613596
+    m_Localized: Eu estou na interseção das trilhas agora, mas não consigo lembrar se eu devo pegar o caminho da direita ou da esquerda para voltar para o início da trilha?<br>Pode me ajudar?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613597
+    m_Localized: Pega a trilha da direitaGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613598
+    m_Localized: Eu vou ser honesto, eu estava achando que era a trilha da esquerda, mas se você disse - vou pra direita!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613599
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613600
+    m_Localized: Pega a trilha da esquerdaGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613601
+    m_Localized: Aha! Eu sabia! Parecia familiar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613602
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613603
+    m_Localized: ^sair+ deixa eu olhar o mapa e já volto com vocêGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613604
+    m_Localized: Eu não conseguiria confiar em mim mesmo para tomar essa decisão. Obrigado por me ajudar com isso!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613605
+    m_Localized: De nadaGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613606
+    m_Localized: Tomar decisões no escuro pode ser desafianteGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613607
+    m_Localized: Espero que você chegue ao início da trilha em segurançaGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613608
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613609
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613610
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613611
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613612
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613613
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543995613614
+    m_Localized: ESTOU BEM AQUI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807488
+    m_Localized: O que?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807489
+    m_Localized: O que você quer dizer?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807490
+    m_Localized: Eu consigo te ouvir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807491
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807492
+    m_Localized: Eu consigo ouvir seus assobios
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807493
+    m_Localized: Esse não é euGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807494
+    m_Localized: Estou na minha torre agoraGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807495
+    m_Localized: O quê? EU ESTOU TE VENDO atrás das árvores à minha direita
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807496
+    m_Localized: Tem certeza?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807497
+    m_Localized: Esse não é euGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807498
+    m_Localized: Voce está me assustando, cara da torre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807499
+    m_Localized: Fique onde você estáGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807500
+    m_Localized: CorreGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807501
+    m_Localized: Como que ele pareceGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807502
+    m_Localized: Novato, tem um minuto?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807503
+    m_Localized: ClaroGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807504
+    m_Localized: Tô ouvindoGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807505
+    m_Localized: O que é?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807506
+    m_Localized: Então, boas noticias, o QG acabou de me falar que nós temos uma atualização do sistema do computador.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807507
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807508
+    m_Localized: Mitch queria que eu te avisasse, eles falaram que é uma atualização importante de segurança.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807509
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807510
+    m_Localized: Chega de curiosos, eu acho.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807511
+    m_Localized: ^SAIR+ Obrigado por me avisar.Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807512
+    m_Localized: Como atualizo o computador?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807513
+    m_Localized: Sobre o que é?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807514
+    m_Localized: Bem, eles disseram que otimizaram o software de relatórios, melhoraram o sistema de comunicação e alguns patchs de segurança muito necessários.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807515
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807516
+    m_Localized: Mas se você me perguntar, parece que continua o mesmo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807517
+    m_Localized: Como atualizo o computador?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807518
+    m_Localized: Bem, para ser honesto - Essa tecnologia nova.. não é muito na minha praia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807519
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807520
+    m_Localized: Ouso dizer que esses computadores provavelmente vão tirar todos os nossos empregos um dia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807521
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807522
+    m_Localized: De qualquer forma, por enquanto use o console para executar a nova atualização do sistema.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807523
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807524
+    m_Localized: Eu tenho certeza que um jovem como você entender isso
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807525
+    m_Localized: ^EXIT+ Obrigado, eu resolvo isso.Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807526
+    m_Localized: ^EXIT+ Obrigado por me informar.Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807527
+    m_Localized: ^EXIT+ Considere feito.Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807528
+    m_Localized: ^ESTÁTICA+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807529
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807530
+    m_Localized: Como eu faço para atualizar o computador?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807531
+    m_Localized: '*SUSPIRO* Temos outro'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807532
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807533
+    m_Localized: Eu sei que é tarde, mas você vai querer ver isso, Jack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807534
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807535
+    m_Localized: '*SUSPIRO*'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807536
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807537
+    m_Localized: Jack?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807538
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807539
+    m_Localized: JACK?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807540
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807541
+    m_Localized: Eu preciso que você acorde
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807542
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807543
+    m_Localized: Tá na escuta?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807544
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807545
+    m_Localized: Jack, você me escutou?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807546
+    m_Localized: bem aqui, ConnorGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807547
+    m_Localized: porque você ainda está acordadoGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807548
+    m_Localized: 'Ok, vou te dizer uma coisa: não tenho energia para fazer isso agora'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807549
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807550
+    m_Localized: O que aconteceu?Green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807551
+    m_Localized: Eu tava arrasando aqui, trabalhando naquele velho gerador de lixo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807552
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807553
+    m_Localized: E agora estou vendo isso..
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807554
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807555
+    m_Localized: Estou vendo outra fumaça, ao meu Oeste, parece que nós temos outro acampante.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807556
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807557
+    m_Localized: Parece que é no seu setor. Você consegue ver o acampamento do seu lado?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807558
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807559
+    m_Localized: ^SAIR+ Deixa eu verGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807560
+    m_Localized: Estou vendo outra fumaça, ao meu Oeste, parece que nós temos outro acampante.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807561
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807562
+    m_Localized: Parece que é no seu setor. Você consegue ver o acampamento do seu lado?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807563
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807564
+    m_Localized: ^SAIR+ Deixa eu verGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807565
+    m_Localized: '[nomarkup][STATIC][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807566
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807567
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807568
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807569
+    m_Localized: Quer saber...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807570
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807571
+    m_Localized: Não tenho coragem de cuidar disso nessa noite de merda. Vou deixar você resolver isso.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807572
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807573
+    m_Localized: Se eles não fugirem desta vez, pega as fotos e os documentos de identidade deles.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807574
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807575
+    m_Localized: E se as coisas piorarem, não hesita em pedir ajuda pro QG.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807576
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807577
+    m_Localized: Me atualiza amanhã de manhã.<br> Vou ir dormir.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807578
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807579
+    m_Localized: '[nomarkup][STATIC][/nomarkup]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807580
+    m_Localized: '...Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807581
+    m_Localized: Olá
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807582
+    m_Localized: Oi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807583
+    m_Localized: E ae
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807584
+    m_Localized: Esquece
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807585
+    m_Localized: Meu Deus, você me assustou, pensava que você era um deles
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807586
+    m_Localized: VOCÊ ME ASSUSTOU
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807587
+    m_Localized: Um deles quem?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807588
+    m_Localized: O que quer dizer?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807589
+    m_Localized: Que o senhor tenha piedade
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807590
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807591
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807592
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807593
+    m_Localized: De qualquer forma, posso ver sua licença por favor?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807594
+    m_Localized: Ah, eu não sou um acampante
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807595
+    m_Localized: você é o Billy né?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807596
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807597
+    m_Localized: Eu sou o novo vigia de incêndio que foi transferido
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807598
+    m_Localized: Me falaram pra informar aqui
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807599
+    m_Localized: Para quê?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807600
+    m_Localized: Eu sou o novo funcionário transferido para a vigia de incêndio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807601
+    m_Localized: Isso tá certo? Eu não sabia que estávamos contratando nesta temporada
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807602
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807603
+    m_Localized: Espera aí, deixa eu checar isso.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807604
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807605
+    m_Localized: Ok mano, você ta pronto pra ir, vai pra Torre 11
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807606
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807607
+    m_Localized: Peço desculpas pela confusão, tive a impressão de que a torre ficaria sem pessoal durante a temporada, mas aqui estão suas chaves
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807608
+    m_Localized: ^PEGAR CHAVES+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807609
+    m_Localized: Deixa eu abrir o portão da trilha para você
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807610
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807611
+    m_Localized: Já que você está chegando tão tarde, talvez precise dessa lanterna para a longa trilha ate seu ponto de vigia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807612
+    m_Localized: Obrigado, Billy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807613
+    m_Localized: Achava que eu iria precisar de uma
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807614
+    m_Localized: Toma cuidado, pega isso
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807615
+    m_Localized: ^PEGAR LANTERNA+
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807616
+    m_Localized: Bem vindo a Ironbark, amigo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807617
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807618
+    m_Localized: Agora, se tratando de nossas funções - quando você chegar à sua torre, certifique-se de fazer seu primeiro boletim meteorológico no seu sistema, apenas para que possamos saber que você chegou em segurança
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807619
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807620
+    m_Localized: Se for preciso, pode contatar a Torre 12 durante o trabalho, ele é gente boa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807621
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807622
+    m_Localized: Ele vai ser seu contato mais próximo em caso de alguma emergência
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807623
+    m_Localized: Obrigado, Billy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807624
+    m_Localized: tenha um bom dia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807625
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807626
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807627
+    m_Localized: Olá
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807628
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807629
+    m_Localized: Só um conselho.. <br>Não vá muito para o Norte da sua torre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807630
+    m_Localized: Entendido
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807631
+    m_Localized: Por quê?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807632
+    m_Localized: A floresta é perigosa por aí, mano
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807633
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807634
+    m_Localized: Linces e ursos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807635
+    m_Localized: '...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807636
+    m_Localized: Animais selvagens
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807637
+    m_Localized: Entendido
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543999807638
+    m_Localized: A gente se vê
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419113
+    m_Localized: '[EXIT] Boa noite, Connor. Falo com você amanhãGreen'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419142
+    m_Localized: '[EXIT] Boa noite. Câmbio e desligo.Green'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 407543991419158
+    m_Localized: ^SAIR+ Deixa eu verGreen
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

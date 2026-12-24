@@ -1,0 +1,535 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: ep4_subs_pt
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: pt
+  m_SharedData: {fileID: 11400000, guid: 6c9dae80f62cf4c46a84993bb9e95800, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 10219837092134912
+    m_Localized: Ele simplesmente olhou para mim
+    m_Metadata:
+      m_Items: []
+  - m_Id: 374128377856
+    m_Localized: Esqueci-me de fechar a porta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 442122240000
+    m_Localized: Não podia conduzir com a porta aberta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7658642220908544
+    m_Localized: Eu tinha dir mijar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8022600396177408
+    m_Localized: Mijei tudo à volta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8022731820498944
+    m_Localized: Eu estava farto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10197671332151296
+    m_Localized: Eu estava na cabine errada
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10216513429176320
+    m_Localized: Eu estava esfomeado, tinha que comer alguma coisa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10216570362658816
+    m_Localized: De início não vi o restaurante
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10231456908050432
+    m_Localized: Eu vivi uma vida muito solitária
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10231515070464000
+    m_Localized: Ajuda-me a acalmar psicologicamente, manter as memórias escondidas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10611499027005440
+    m_Localized: Deixei a minha mala lá fora
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10623370257891328
+    m_Localized: Eu devia ter tido mais calma
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10623412012187648
+    m_Localized: Conduzir nunca foi o meu forte
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11615997648306176
+    m_Localized: Eu vi o restaurante de que a kayla estava a falar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11650353238507520
+    m_Localized: Ainda tinha que ir mijar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11661798189694976
+    m_Localized: Eu passei pelo trilho primeiro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11661901776420864
+    m_Localized: Tinha que conduzir de volta para a  trilho
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13077167496364032
+    m_Localized: Inicialmente deixei a minha mala na autocaravana
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13077400783552512
+    m_Localized: Tinha que ir buscar a minha mala
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14234522909016064
+    m_Localized: A porta da casa de banho estava estranhamente perra
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17053720609685504
+    m_Localized: Esqueci-me de ligar o gerador inicialmente
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19625059145089024
+    m_Localized: Estava a começar a ficar frio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20785406795186176
+    m_Localized: Eu tinha que fazer o relatório do dia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22209774628765696
+    m_Localized: A temperatura estava
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24315145992404992
+    m_Localized: Eu fechava sempre as janelas antes de ir dormir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24315646616141824
+    m_Localized: Assegurava-me sempre de que a porta estava trancada antes de ir dormir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24317831852720128
+    m_Localized: Precisava de gasolina
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24318422557523968
+    m_Localized: Precisava de acender
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24319108158455808
+    m_Localized: Não havia lenha
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25112887446601728
+    m_Localized: Algo não estava certo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31938571432017920
+    m_Localized: Sempre gostei de grandes espaços exteriores
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31939175210467328
+    m_Localized: Só de estar rodeado de natureza fazia-me feliz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31945947098824704
+    m_Localized: Sentia-me como se estivesse em casa na floresta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31946109238034432
+    m_Localized: É lindo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32017960828059648
+    m_Localized: Quando estiveres no topo da torre o teu trabalho é procurar por icêndios ou alguma coisa fora do normal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35154797955514368
+    m_Localized: O Connor estava na linha de rádio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35168512763363328
+    m_Localized: Eu apercebi-me de que a área da minha torre de vigia não tinha rede
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35862664484356096
+    m_Localized: Eu percebi que ia demorar até comer uma refeição como esta outra vez
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35882630004736000
+    m_Localized: Sempre tive o hábito de mijar antes de comer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35883498569596928
+    m_Localized: Eu precisava mesmo de ir mijar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35947912379367424
+    m_Localized: És só tu e o vento e o tempo simplesmente voa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35947994088603648
+    m_Localized: O fumo era branco, o que indicava que era de uma fogueira
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37404641113800704
+    m_Localized: Eu deixei o spray de urso
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37772570758086656
+    m_Localized: Eu tinha que apagar aquilo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39504334782332928
+    m_Localized: Estava escuro e eu queria voltar, mas eu tinha que ir averiguar o fumo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39514091916230656
+    m_Localized: Precisei de ir buscar água para o apagar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39922990322417664
+    m_Localized: Eu tinha que informar o Connor do acampamento vazio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40619575280795648
+    m_Localized: A esta altura estava esfomeado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40619611293089792
+    m_Localized: Precisava de arranjar todos os ingredientes que a receita da Kayla pedia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40623594069950464
+    m_Localized: 'Eu não tinha a certeza de que quando entrasse '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40623722864443392
+    m_Localized: Tinha que verificar a lista dos ingredientes de novo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40625425332436992
+    m_Localized: Estava esfomeado mas tinha que informar o Connor do acampamento primeiro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40626086488965120
+    m_Localized: Eu estava com um pressentimento de que ainda estava a faltar alguma coisa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40626164322664448
+    m_Localized: Eu devia ter lido a receita cuidadosamente à primeira
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40940936100446208
+    m_Localized: Eu apenas me lembro do cheiro do queijo fresco a ferver
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40945929813622784
+    m_Localized: Eu tinha de informar o Connor acerca do acampamento
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40945993529294848
+    m_Localized: Eu estava com demasiada fome para ir para a cama sem comer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40946103914987520
+    m_Localized: Estava a ficar frio, pensei em acender a lareira
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40946174630952960
+    m_Localized: Eu ainda tinha que fazer o relatório
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40950323640664064
+    m_Localized: Eu gostava de comer enquanto estava na cama
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40967089280385024
+    m_Localized: Eu já estava cheio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40971622291210240
+    m_Localized: Eu podia ter deixado no frigorifico
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40972945250189312
+    m_Localized: Eu continuava a verificar o forno mas ainda estava a cozer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40973221172477952
+    m_Localized: Enquanto isso pensei em fazer o relatório do dia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 42449876776779776
+    m_Localized: Tive um presentimento que fez com que eu acordasse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45408296693792768
+    m_Localized: Pareceu-me sentir o cheiro a queimado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45408497957470208
+    m_Localized: Eu segui o caminho que me levou ao fumo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45764117948661760
+    m_Localized: Eu precisava de falar com o Connor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47226692775313408
+    m_Localized: O Connor não disse coisa com coisa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47226776405540864
+    m_Localized: Mas não havia muito mais que eu pudesse ter feito no escuro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47231257998393344
+    m_Localized: Eu não sabia o que fazer sobre isso naquele momento
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47231511401463808
+    m_Localized: A coisa que me mais fazia sentido fazer era contactar o Connor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47232161392754688
+    m_Localized: Eu senti-me como se estivesse a ser observado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47232188701868032
+    m_Localized: Pareceu-me estar alguém lá fora
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48663589716361216
+    m_Localized: Eu ocupava maior parte dos meus dias com uma manutenção simples tanto dentro como à volta da torre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48663664102342656
+    m_Localized: Ou analisando a densidade florestal à minha volta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48663752790900736
+    m_Localized: A minha paranóia por esta floresta apenas aumentou após a noite passada o que me levou a estar mais alerta dali para a frente
+    m_Metadata:
+      m_Items: []
+  - m_Id: 49717499856027648
+    m_Localized: Não me sentia confortável com as minhas costas viradas para uma porta aberta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 49717625337020416
+    m_Localized: A minha paranóia incentivou-me a fechar a porta antes de me sentar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52581773968277504
+    m_Localized: A comida estava fria
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53670533128650752
+    m_Localized: O tipo tinha um ar bastante assustador
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53689747222691840
+    m_Localized: Eu precisava de fazer o relatório antes de me preparar para dormir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53689825647788032
+    m_Localized: Estava com demasiada fome
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54736120449728512
+    m_Localized: Eu estava farto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54749737215721472
+    m_Localized: O Connor estava na linha
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54750941706584064
+    m_Localized: A comida ainda estava a aquecer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54760897197506560
+    m_Localized: Eu não tinha a certeza se tinha indicado a informação meteorológica correta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55897717654290432
+    m_Localized: O gerador ficou sem combustivel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56158867205783552
+    m_Localized: Eu fiquei encharcado à custa da chuva
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56159098739752960
+    m_Localized: A energia foi abaixo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56281623717085184
+    m_Localized: Havia algo bastante estranho sobre aquela noite
+    m_Metadata:
+      m_Items: []
+  - m_Id: 57357879623680000
+    m_Localized: Não parecia seguro ir lá abaixo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 57365163267457024
+    m_Localized: 'Eu não sabia o que fazer sobre isso '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 57365171349880832
+    m_Localized: A única coisa que fazia sentido na altura era guardar evidências
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58736444024283136
+    m_Localized: Eu precisava verificar o acampamento
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63157226604986368
+    m_Localized: É melhor não irmos muito a fundo sobre a história
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63167546274742272
+    m_Localized: 'Pensei que ele estivesse a tentar assustar-me, mas o olhar dele dizia-me o contrário '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63180664589647872
+    m_Localized: A área depois daquele local tinha sido fechada
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63183957466415104
+    m_Localized: Eu não podia apenas virar as costas, eu tinha que investigar a origem do fumo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63184048096935936
+    m_Localized: Eu tinha que extinguir a fogueira antes de voltar para a torre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64973097200435200
+    m_Localized: Viver numa torre de vigia não é um trabalho pêra doce
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64973254042238976
+    m_Localized: Imagina o que é ficar aqui sozinho por semanas a fio - não é para qualquer um
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64973346031714304
+    m_Localized: Mas eu sempre tive um carinho pelo ar livre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64994808637603840
+    m_Localized: Eu quero incluir a localização deste parque
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64995550949720064
+    m_Localized: Mas eu não quero que ninguém vá à procura dos horrores com os quais me deparei nesta floresta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65620070634225664
+    m_Localized: Era uma caminhada longa e estava a começar a ficar frio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65623401612050432
+    m_Localized: O equipamento de rádio estava em cima da mesa de madeira, era o meu meio de comunicação principal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65623550086217728
+    m_Localized: A cabine estava coberta pelo aroma da madeira, o que me dava um sentimento de conforto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65623738276249600
+    m_Localized: Eu estava finalmente na minha nova casa onde ia passar os próximos meses
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65960282891616256
+    m_Localized: Na minha primeira noite, estar fora da cabine fez-me sentir estranho
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65960387011018752
+    m_Localized: Estar aqui sozinho era de certa forma arrepiante
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65960748371279872
+    m_Localized: Eu subi as escadas até ao topo da torre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65962430220075008
+    m_Localized: Osborne fire finder, é como uma bússola gigante do tamanho de uma pizza
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65962513942577152
+    m_Localized: Nós usamo-lo para encontrar o fogo no mapa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66735769763889152
+    m_Localized: Eu conduzi a minha autocaravana até à trilha
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66736114678284288
+    m_Localized: Eu lembrei-me que o Mitch disse que eu tinha que andar a pé a partir daqui
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67513801310339072
+    m_Localized: A porta estava aberta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67517356897337344
+    m_Localized: Estava a ficar frio e eu precisava de ir mijar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67518607752036352
+    m_Localized: Eu precisava mesmo de ir à casa de banho antes de subir outra vez
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67856726842015744
+    m_Localized: As minhas mãos estavam cheias
+    m_Metadata:
+      m_Items: []
+  - m_Id: 68588266484006912
+    m_Localized: Eu estava no caminho errado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 68612510056054784
+    m_Localized: Eu tive de correr
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70775040640466944
+    m_Localized: Voltei
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70784527648604160
+    m_Localized: Fiquei sabendo que decidi me transferir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70835064016388096
+    m_Localized: Estava trancado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70899750858571776
+    m_Localized: I threw it off the tower
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71839757232422912
+    m_Localized: I fell off the map
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

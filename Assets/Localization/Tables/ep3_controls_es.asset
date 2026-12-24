@@ -1,0 +1,294 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: ep3_controls_es
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: es
+  m_SharedData: {fileID: 11400000, guid: aaa6307b7277e934cb1cb054c593af74, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 176501997568
+    m_Localized: '[C] para Agacharse'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66271829640527872
+    m_Localized: Episodios
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66271882320986112
+    m_Localized: Discord
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66271902877270016
+    m_Localized: Opciones
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66272083328811008
+    m_Localized: Créditos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66272113951424512
+    m_Localized: Salir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66272159572869120
+    m_Localized: Atrás
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66272253793714176
+    m_Localized: 'Elige una partida guardada
+
+      '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66272314116194304
+    m_Localized: Partida nueva
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66272469771010048
+    m_Localized: Tienda
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66272587165384704
+    m_Localized: Fuertes lluvias
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66272912471408640
+    m_Localized: Apagar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66273029953863680
+    m_Localized: Encender
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66274151133265920
+    m_Localized: 'Si tienes una historia para compartir, envíala a:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66274327675715584
+    m_Localized: 'Fears to Fathom es un juego de terror psicológico episódico donde cada episodio desvela una historia corta narrada por quienes sobrevivieron.
+
+
+      Estás jugando el episodio cuatro, el quinto episodio llegará pronto.
+
+
+      Tiempo de juego del episodio: ~2 horas.
+
+
+
+
+      '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67333991150567424
+    m_Localized: '[Shift] para Correr'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4085905603608576
+    m_Localized: '[ESPACIO] para Levantarse'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6724242063671296
+    m_Localized: '[ESPACIO] para Salir'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7855080050442240
+    m_Localized: '[G] para Lanzar'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8995552730988544
+    m_Localized: '[ESC] para Leer mensajes'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10814857462333440
+    m_Localized: "[G] para Lanzar \n[Mantener RMB] para Usar"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11865640068890624
+    m_Localized: '[LMB] para Acariciar'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12580979735969792
+    m_Localized: "[G] para Lanzar \n[F] para usar"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22173448286945280
+    m_Localized: '[ESPACIO] para Bajarse'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 50291152055091200
+    m_Localized: '[WASD] para Conducir'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54331795442155520
+    m_Localized: '[G] para Lanzar
+
+      [RMB] para Beber'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54593912716050432
+    m_Localized: 'Roy Carson: el cofundador de BN Media denuncia recibir amenazas de muerte por parte de los fans enfadados de su ex esposa'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54594174654529536
+    m_Localized: <b>21 de Septiembre del 2009</b>  •  El cofundador de BN Media ha alegado que recibe amenazas de muerte tras el divorcio público con su esposa, la actriz Allisa Brown Carson ...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54594755896983552
+    m_Localized: '- 22 horas antes'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54594966232940544
+    m_Localized: www.hunternews.com/divorcio-roy-carson  •  21 Sep, 2009
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54595177596502016
+    m_Localized: 'Roy Carson: el cofundador de BN Media alega que recibe amenazas de muerte por parte de los fans enfadados de su ex esposa'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54595373386612736
+    m_Localized: <b>(Hunter News)</b> - No es inusual para la audiencia ser cotillas sobre algunos de los asuntos personales de las celebridades, pero a veces eso puede ser muy abrumador. Vemos algo similar con el caso de Roy Carson, el jefe de operaciones y cofundador de BN Media, después de su ruptura y divorcio público con su mujer, la antigua actriz Allisa Brown Carson, presuntamente ha estado recibiendo amenazas de muerte por parte de los fans de Allisa Brown por la rumoreada infidelidad que estaba presente en dicha relación.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54595924820148224
+    m_Localized: Las fuentes dicen que Roy Carson ha tenido gente llamándole a su puerta para ´confrontarle´, Allisa todavía no ha dicho nada sobre la ante la situación pero Hunter News está en estos momentos tratando de llegar hasta ella, para que así, usted - el lector quede al tanto de lo último de la situación.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54596100787978240
+    m_Localized: Suscríbete a Hunter News para estar al tanto, saber las últimas noticias y más.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60931095685152768
+    m_Localized: '[ESC] para Enviarle un mensaje a Andy'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 102783405020282880
+    m_Localized: '[WASD] para Conducir'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 118308665693962240
+    m_Localized: '[G] para lanzar
+
+      [Mantener RMB] para Usar'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 118327997564059648
+    m_Localized: '[Scroll] para Hacer zoom'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 120617519802875904
+    m_Localized: "[G] para Lanzar \n[RMB] para Abrir/Cerrar \n[LMB] para Usar"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 122362167776903168
+    m_Localized: '[G] para Lanzar
+
+      [LMB] para Usar'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 122714124366512128
+    m_Localized: '[G] para Lanzar
+
+      [LMB] para Colocar en la estufa'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 128807471308996608
+    m_Localized: '[LMB] para Orinar'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 128948085744861184
+    m_Localized: '[ESPACIO] para Regresar'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 130042921600286720
+    m_Localized: '[ESPACIO] para Orinar'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 132613576699019264
+    m_Localized: Ajuste de Gamma
+    m_Metadata:
+      m_Items: []
+  - m_Id: 132619816409890816
+    m_Localized: Hecho
+    m_Metadata:
+      m_Items: []
+  - m_Id: 139046519755636736
+    m_Localized: '[RMB] para Beber un sorbo'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 140085270556573696
+    m_Localized: '[LMB] para Tomar Foto'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 142684612090003456
+    m_Localized: Primera Noche
+    m_Metadata:
+      m_Items: []
+  - m_Id: 142684632189108224
+    m_Localized: Humo en el bosque
+    m_Metadata:
+      m_Items: []
+  - m_Id: 151739625265299456
+    m_Localized: '[Mantener RMB] para Interactuar'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 151740643596173312
+    m_Localized: '[Mantener LMB] para Limpiar
+
+      [Scroll] para Hacer zoom'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 152836754972999680
+    m_Localized: '[Mantener RMB] para Usar
+
+      [Space] para Regresar'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 160760765312794624
+    m_Localized: '[ESPACIO] para Tomar Foto'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 163304503125868544
+    m_Localized: '[LMB] para Esconderse'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 169119981857538048
+    m_Localized: Algo extraño
+    m_Metadata:
+      m_Items: []
+  - m_Id: 169120001440743424
+    m_Localized: Senderista perdido
+    m_Metadata:
+      m_Items: []
+  - m_Id: 169120073129787392
+    m_Localized: Abandonado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 170567792125935616
+    m_Localized: '[LMB] para Dormir
+
+      [RMB] para Esconderse'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 170567825139302400
+    m_Localized: '[LMB] para Dormir'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 172907739785641984
+    m_Localized: Informe Camping
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

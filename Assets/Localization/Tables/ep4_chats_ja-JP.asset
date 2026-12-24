@@ -1,0 +1,379 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: ep4_chats_ja-JP
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: ja-JP
+  m_SharedData: {fileID: 11400000, guid: f1e2da9db3a730e41a104fe9d08dee00, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 1014384689152
+    m_Localized: お転校おめでとうございます、変化に備えて準備はできていますか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1731887497216
+    m_Localized: これは誰ですか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1774728118272
+    m_Localized: 乗船歓迎
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1856869367808
+    m_Localized: タワー11があなたに割り当てられたことをお知らせするために連絡しました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1955750084608
+    m_Localized: アイアンバークのミッチだ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2027250384896
+    m_Localized: ジョシュからあなたについてたくさん聞いていました。早くお会いできることをとても楽しみにしています。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3248371662848
+    m_Localized: あなたのシフトは12日に始まります
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3296098648064
+    m_Localized: いいですね、私も行きます - 知っておくべきことはありますか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3339421614080
+    m_Localized: あなたの書類は持っています、IDを持ってきてください
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375031255040
+    m_Localized: ジョシュからこの仕事は初めてではないと聞いたが、ひとつ質問してもいいかな？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3418224197632
+    m_Localized: もちろん
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3545760399360
+    m_Localized: 最初になぜこの仕事を選んだのですか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3620217683968
+    m_Localized: それにどう答えればいいかわかりません。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3664232710144
+    m_Localized: 私はただスリルを楽しんでいます。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3711343132672
+    m_Localized: 申し訳ありませんが、この仕事に参加する皆さんにこの質問をするだけです。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3958672850944
+    m_Localized: おそらくあなたはもう知っているかもしれませんが、この仕事は誰にでも向いているわけではありません。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3995310096384
+    m_Localized: 人々は逃避を求めたり、「自分自身を見つける」ために参加しますが、予告なく去ってしまいます。おそらく、彼らはオフィスの中の方が良いのでしょう。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4081708564480
+    m_Localized: 正直に言うと、去年Ironhorseに参加し、何を期待しているのかわからなかったが、孤独な生活が私に合ってきた
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4180341817344
+    m_Localized: 私にとって、都会の生活はできません,ここが私の居場所です
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4224264568832
+    m_Localized: そして、私はIronbarkにもうまく適応できると確信しています
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4284213755904
+    m_Localized: 良かったです、前の女性よりもうまくやってほしいです
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4359937720320
+    m_Localized: 私のバンをどこに駐車できますか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4407312384000
+    m_Localized: それでは、あなたは金曜日にご
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4460613599232
+    m_Localized: Dゲートのそばの砂利敷きの駐車場にトラックを停めてください
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4527999287296
+    m_Localized: わかりました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4561960566784
+    m_Localized: そしてそこから徒歩で進み、ゴールドクリークトレイルに入ります
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4623713304576
+    m_Localized: そこから数時間かかるでしょうが、あなたの塔に到着します
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4716185124864
+    m_Localized: おそらくゲートでビリーに会うでしょう、ただ彼にあなたのIDを見せてください
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17725989191680
+    m_Localized: わかりました、ありがとうございます
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2161199870820352
+    m_Localized: 正直なところ、時々あなたのような仕事が欲しいと思います
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2161285518508032
+    m_Localized: この新しい地域マネージャーは本当に嫌な奴だ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2161389772128256
+    m_Localized: 自然と共に目を覚まし、人々から遠ざかり、ただ風が通り過ぎるのを見守りながら給与を受けること
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2161554520195072
+    m_Localized: 僕の仕事がそんなに簡単だったらいいんだけどケイ:)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2161648858480640
+    m_Localized: 私は正直に言うと完了これ仕事
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2161734682329088
+    m_Localized: 来シーズンは間違いなく君と合流するへへ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2161834653564928
+    m_Localized: 私が言ったように、いつでもここへ歓迎されています
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2161948604416000
+    m_Localized: もしジョシュと話す必要があれば、私に知らせてください
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2162086718652416
+    m_Localized: 間違いなく変化の時です
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2162306613428224
+    m_Localized: 変化について言うと
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2162595139600384
+    m_Localized: アイアンバーク？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2163750783598592
+    m_Localized: 来月、彼らは私をアイアンバークに配置する予定です
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2163891829653504
+    m_Localized: ローズバーグの後？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2164093605036032
+    m_Localized: うん、聞いたことある。スタッフのキャビンが大きくなって、キャンパーが少なくなったって
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2164467216859136
+    m_Localized: 電話私
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2166271598051328
+    m_Localized: お父さんと一緒にいます。後でかけ直しますね！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2166722234073088
+    m_Localized: どう見えていますか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2166833735450624
+    m_Localized: まだ途中ですが、バンが今日中にパンクしてしまいました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2167404131434496
+    m_Localized: それは遅くないですか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2167463803797504
+    m_Localized: 到着前に餓死しなければね
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2167992474845184
+    m_Localized: 私は大丈夫だ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2172936045117440
+    m_Localized: もうローズバーグを通過しましたか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2173156103471104
+    m_Localized: いいえ、なぜですか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2173196008079360
+    m_Localized: 私はローズブールを通り過ぎる間に、あるダイナーがあることを覚えています。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2173346575204352
+    m_Localized: 彼らは町で最高のバーガーを持っています
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2174047783141376
+    m_Localized: 絶対に試してみなければいけません。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2174106302070784
+    m_Localized: スタッフの仕事が始まる前に、おいしい食事が食べたいんだ。ありがとう、ケイ :)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2174678325444608
+    m_Localized: ありがとう
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31203201555808256
+    m_Localized: 今日、IDを手に入れました。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31207344735436800
+    m_Localized: それか、それがないことかな
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34129074281955328
+    m_Localized: どうだった？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34146126367473664
+    m_Localized: それで、行くことになりましたか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34146267212201984
+    m_Localized: 私はここにいます
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34146370899591168
+    m_Localized: まだ食べている、これはとても美味しいです。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34146472942813184
+    m_Localized: 教えたよ、へへ！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34146549937651712
+    m_Localized: この食べ物は私に思い出させる
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34146789436604416
+    m_Localized: 話していたあのキャセロールのレシピを送ってくれるべきです。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34147017472524288
+    m_Localized: 新しい見張り所で料理の芸術に没頭する機会が得られるかもしれません。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34147182417723392
+    m_Localized: わぁ、はい！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34147236834623488
+    m_Localized: 帰宅途中です、後で連絡しますか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37787657464053760
+    m_Localized: ごめん、ちょうど帰宅しました！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37787708299018240
+    m_Localized: これを一緒に作るのがどれほど簡単か、信じられないでしょう！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37789766922141696
+    m_Localized: もう着きましたか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37789828926537728
+    m_Localized: 着いたら写真を送ってね！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37789882718486528
+    m_Localized: ジャック？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37789933746388992
+    m_Localized: 大丈夫ですか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37790007796826112
+    m_Localized: すべてが大丈夫であることを願っています！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37790087786397696
+    m_Localized: これを見たら返信してください。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37791410606964736
+    m_Localized: ごめんなさい、ケイ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37791421751230464
+    m_Localized: 私の地域のサービスはあまり良くないようです。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37791474943393792
+    m_Localized: 私の塔からの景色
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37791480354045952
+    m_Localized: そして、レシピをありがとう、今夜試してみるかもしれません。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 38116421259624448
+    m_Localized: 添付ファイル：1枚の画像
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40288557969571840
+    m_Localized: その景色、めっちゃ羨ましい！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40288648763670528
+    m_Localized: ところで、家に帰ったらこれを見ました。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40288712160575488
+    m_Localized: 今日、母は同じキャセロールのレシピを作りました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40288931673669632
+    m_Localized: "NOM NOM へへ\r\n\r\n\r\n\r\n\r\n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40289662224957440
+    m_Localized: その写真を見ると、おなかがグーグー言います
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40289828260675584
+    m_Localized: 実際のところ、今そのレシピを試してみましょう
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40294963460308992
+    m_Localized: 配達されていません
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

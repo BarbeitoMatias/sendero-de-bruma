@@ -1,0 +1,535 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: ep4_subs_ja-JP
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: ja-JP
+  m_SharedData: {fileID: 11400000, guid: 6c9dae80f62cf4c46a84993bb9e95800, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 10219837092134912
+    m_Localized: 彼はただ私をじっと見つめていた
+    m_Metadata:
+      m_Items: []
+  - m_Id: 374128377856
+    m_Localized: ドアを閉めるのを忘れた
+    m_Metadata:
+      m_Items: []
+  - m_Id: 442122240000
+    m_Localized: ドアを広げたまま運転できませんでした
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7658642220908544
+    m_Localized: 私はおしっこをしなければならなかった
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8022600396177408
+    m_Localized: こぼした
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8022731820498944
+    m_Localized: 私はもう終わった
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10197671332151296
+    m_Localized: 私は間違ったブースにいました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10216513429176320
+    m_Localized: 私はお腹がすいていたので、食べ物を手に入れなければならなかった
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10216570362658816
+    m_Localized: 最初、私はディナーを逃してしまいました。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10231456908050432
+    m_Localized: 私は非常に孤独な生活を送っていました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10231515070464000
+    m_Localized: それは私の心を静め、思い出を遠ざけるのに役立ちます。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10611499027005440
+    m_Localized: 私はバッグを外に置いてきました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10623370257891328
+    m_Localized: 私はゆっくりとしているべきだった
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10623412012187648
+    m_Localized: 私の運転にはあまり自慢できなかった
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11615997648306176
+    m_Localized: カイラが話していたレストランを見たよ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11650353238507520
+    m_Localized: まだおしっこがしたかった
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11661798189694976
+    m_Localized: 最初、私はトレイルを通り過ぎました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11661901776420864
+    m_Localized: 私はトレイルに戻るために車を運転しなければなりませんでした。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13077167496364032
+    m_Localized: 最初、私はRVにバッグを置き忘れました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13077400783552512
+    m_Localized: 私は私のバッグを取らなければならなかった
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14234522909016064
+    m_Localized: トイレのドアが奇妙に詰まっていました。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17053720609685504
+    m_Localized: 最初に発電機をオンにするのを忘れました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19625059145089024
+    m_Localized: 寒くなっていた
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20785406795186176
+    m_Localized: 今夜のために報告しなければならなかった
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22209774628765696
+    m_Localized: 気温はだった
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24315145992404992
+    m_Localized: 寝る前はいつもボードを閉めていた
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24315646616141824
+    m_Localized: いつも寝る前にドアが施錠されていることを確認していました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24317831852720128
+    m_Localized: 必要なガソリン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24318422557523968
+    m_Localized: 点火する必要がありました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24319108158455808
+    m_Localized: 薪がありませんでした
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25112887446601728
+    m_Localized: 何かがおかしかった
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31938571432017920
+    m_Localized: 私はいつも大自然を愛してきた
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31939175210467328
+    m_Localized: 自然に囲まれるだけで、私は幸せを感じました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31945947098824704
+    m_Localized: 私は森の中で自宅にいるような気持ちになりました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31946109238034432
+    m_Localized: それは美しいです
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32017960828059648
+    m_Localized: 一度タワーの上にいると、あなたの仕事は火事や普通ではないものを探すことです。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35154797955514368
+    m_Localized: コナーはラジオのラインにいました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35168512763363328
+    m_Localized: 新しい消防タワーエリアには電話の受信がないことに気づきました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35862664484356096
+    m_Localized: このような食事ができるのは、もうしばらく先だと思った
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35882630004736000
+    m_Localized: 私はいつも食事の前におしっこをする癖がある
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35883498569596928
+    m_Localized: 本当におしっこがしたくなった
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35947912379367424
+    m_Localized: あなたと風だけで、時が流れていく
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35947994088603648
+    m_Localized: 煙は白く、キャンプファイヤーを示している。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37404641113800704
+    m_Localized: 熊スプレーを忘れてきました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37772570758086656
+    m_Localized: 私はそれを消さなければならなかった
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39504334782332928
+    m_Localized: 暗くて戻りたかったけど、煙を確認しなければならなかった
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39514091916230656
+    m_Localized: 水を取って消さなければならなかった
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39922990322417664
+    m_Localized: 私は空いているキャンプサイトについてコナーに報告しなければならなかった
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40619575280795648
+    m_Localized: この時点で私はお腹がすいていました。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40619611293089792
+    m_Localized: 私はカイラのレシピで必要な全ての材料を手に入れなければなりませんでした。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40623594069950464
+    m_Localized: 私は、いつの時点であるかを確信していませんでした。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40623722864443392
+    m_Localized: 再び材料リストを確認する必要がありました。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40625425332436992
+    m_Localized: 実際にはお腹が空いていたが、まずはキャンプ場についてコナーに報告しなければならなかった
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40626086488965120
+    m_Localized: 感じがした、まだ何かが足りないと
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40626164322664448
+    m_Localized: 最初にレシピをよく読むべきだった
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40940936100446208
+    m_Localized: 私はただ新鮮なシューと音を立てるチーズの匂いを思い出すだけです
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40945929813622784
+    m_Localized: 私はキャンプ場についてコナーに報告しなければならなかった
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40945993529294848
+    m_Localized: 私は食べ物がないまま寝るにはあまりにもお腹が空いていました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40946103914987520
+    m_Localized: 寒くなってきたので、薪ストーブを点火しようと思った
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40946174630952960
+    m_Localized: まだ夜勤に報告しなければなりませんでし
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40950323640664064
+    m_Localized: ベッドで食事するのが好きでした
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40967089280385024
+    m_Localized: もうお腹いっぱいでした
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40971622291210240
+    m_Localized: 冷蔵庫に入れておけばよかったです
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40972945250189312
+    m_Localized: オーブンを何度も確認しましたが、まだ調理中でした
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40973221172477952
+    m_Localized: その間、日中の報告をしようと思っていました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 42449876776779776
+    m_Localized: 私は何かの感覚で目が開くように目を覚まされました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45408296693792768
+    m_Localized: 薄く木の火の香りを嗅ぎました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45408497957470208
+    m_Localized: 私はその煙を導く足跡を辿りました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45764117948661760
+    m_Localized: コナーと話す必要がありました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47226692775313408
+    m_Localized: コナーの言っていることはまったく理解できなかった
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47226776405540864
+    m_Localized: でも暗闇の中で私ができることは他にはあまりなかった
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47231257998393344
+    m_Localized: その瞬間、それについてどう思ったらいいかわからなかった
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47231511401463808
+    m_Localized: 考えられる唯一の論理的なことは、コナーに連絡を取ることでした
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47232161392754688
+    m_Localized: 自分が監視されているかのように感じました。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47232188701868032
+    m_Localized: 外に何か存在を感じました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48663589716361216
+    m_Localized: 私はほとんどの日を、塔内外の簡単な保守作業に費やしていました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48663664102342656
+    m_Localized: または周りの木々の密度をスキャンすることで日々を過ごしていました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48663752790900736
+    m_Localized: この森への不安感は、昨夜の出来事の後ますます増し、これからの行動で特に用心深くなるように導いた
+    m_Metadata:
+      m_Items: []
+  - m_Id: 49717499856027648
+    m_Localized: 開いているドアに背を向けるのは気が引けた
+    m_Metadata:
+      m_Items: []
+  - m_Id: 49717625337020416
+    m_Localized: 不安感から、座る前に扉を閉めるよう促されました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52581773968277504
+    m_Localized: 食べ物は冷たかった。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53670533128650752
+    m_Localized: その男は最も不気味な雰囲気を出していました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53689747222691840
+    m_Localized: 寝る前に、夜間の報告をしなければなりませんでした
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53689825647788032
+    m_Localized: お腹が空きすぎました。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54736120449728512
+    m_Localized: 私だった完了それ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54749737215721472
+    m_Localized: コナーはライン上にいた
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54750941706584064
+    m_Localized: 食べ物はまだ温めていました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54760897197506560
+    m_Localized: 正しい天候条件を設定したかどうか確信が持てませんでした
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55897717654290432
+    m_Localized: 発電機がガス切れしました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56158867205783552
+    m_Localized: 雨にずぶ濡れになりました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56159098739752960
+    m_Localized: 停電
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56281623717085184
+    m_Localized: あの夜は何かとても奇妙だった
+    m_Metadata:
+      m_Items: []
+  - m_Id: 57357879623680000
+    m_Localized: 下に降りるのは安全ではないと感じました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 57365163267457024
+    m_Localized: 私はそれをどう思えばいいのかわからなかった。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 57365171349880832
+    m_Localized: 当時、唯一意味があったのは、その証拠を取ることだった
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58736444024283136
+    m_Localized: キャンプをチェックしなければならなかった
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63157226604986368
+    m_Localized: あまり詳しい話はしないほうがいい
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63167546274742272
+    m_Localized: 彼は私を怖がらせようとしていると思ったが、彼は本気の表情をしていた
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63180664589647872
+    m_Localized: そのサイトの向こう側のエリアは閉鎖されていました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63183957466415104
+    m_Localized: 私はただ振り向くことができなかった、煙の出所を確認しなければならなかった
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63184048096935936
+    m_Localized: タワーに戻る前にキャンプファイヤーを消す必要があるとわかっていました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64973097200435200
+    m_Localized: 火の塔に住んでいることは、魅力的な仕事ではありません
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64973254042238976
+    m_Localized: 想像してみてください、数週間も一人でここにいることを - それは誰にでも向いているわけではありません。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64973346031714304
+    m_Localized: しかし、私は常に野外を好んでいました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64994808637603840
+    m_Localized: この公園の場所を含めたいです
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64995550949720064
+    m_Localized: でも、私は誰もがこの森で見た恐ろしい光景を探し求めることを望んでいません
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65620070634225664
+    m_Localized: 長いハイキングで、今寒くなり始めていた。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65623401612050432
+    m_Localized: 無線機器は木製のテーブルの上に置かれていました,それは私の主要なコミュニケーション手段でした。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65623550086217728
+    m_Localized: キャビンは木の香りに包まれ、安らぎを与えてくれた
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65623738276249600
+    m_Localized: 私はついに次の数ヶ月間の新しい家にいました。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65960282891616256
+    m_Localized: 初めての夜、キャビンから出ることで奇妙な感覚が生まれました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65960387011018752
+    m_Localized: ここに一人取り残されるのは、いささか不安だった
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65960748371279872
+    m_Localized: 私は塔の頂上まで階段を上った
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65962430220075008
+    m_Localized: オズボーンのファイヤーファインダーは、ピザの大きさの巨大なコンパスのようなものだ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65962513942577152
+    m_Localized: 私たちはそれを地図上の火災を見つけるために使用します
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66735769763889152
+    m_Localized: 私はRVを歩道に乗り入れました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66736114678284288
+    m_Localized: ミッチがここから徒歩で行くと言ったのを思い出した。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67513801310339072
+    m_Localized: ドアは開いていました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67517356897337344
+    m_Localized: 寒くなってきて、トイレに行かなければならなかった
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67518607752036352
+    m_Localized: 本当にトイレに行きたかったんだけど、戻る前に。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67856726842015744
+    m_Localized: 私の手はいっぱいでした
+    m_Metadata:
+      m_Items: []
+  - m_Id: 68588266484006912
+    m_Localized: 私は間違ったトレイルを辿っていました。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 68612510056054784
+    m_Localized: 私は走らなければならなかった。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70775040640466944
+    m_Localized: 私は戻ってきました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70784527648604160
+    m_Localized: 私は転勤の決断を二番目に推測しました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70835064016388096
+    m_Localized: ロックされていました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70899750858571776
+    m_Localized: I threw it off the tower
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71839757232422912
+    m_Localized: I fell off the map
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []
